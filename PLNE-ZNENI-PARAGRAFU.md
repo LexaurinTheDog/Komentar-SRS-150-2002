@@ -657,6 +657,13 @@ Zákon má 143 očíslovaných paragrafů (§ 1 až § 135 včetně písmenných
 > *- f) jejichž přezkoumání vylučuje zvláštní zákon.*
 >
 
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [Pl.ÚS 15/12](https://nalus.usoud.cz/Search/GetText.aspx?sz=Pl-15-12_1) — nález, 15. 1. 2013
+  > „napadené ustanovení nejenže lze, ale je přímo nutno interpretovat tak, že v něm zakotvená výluka, byť v mnohých jiných případech opodstatněná, nesmí dopadat s ohledem na ustanovení čl. 36 odst. 2 Listiny na taková rozhodnutí, která se dotýkají základních práv Listinou garantovaných. … výklad konkrétního pojmu užitého v napadeném ustanovení doplňuje pravidlem plynoucím z předpisu vyšší právní síly"
+- *ÚS* [Pl.ÚS 23/11](https://nalus.usoud.cz/Search/GetText.aspx?sz=Pl-23-11_1) — nález, 24. 4. 2012
+  > „ochrana veřejných subjektivních práv se uskutečňuje za podmínek stanovených zákony, přičemž však platí, že některým veřejným subjektivním právům soudní ochrana poskytnuta není; jak soudní řád správní formou kompetenčních výluk (§ 70 zákona č. 150/2002 Sb., soudní řád správní), tak i zvláštní zákony identifikují ,některé úkony správního orgánu', jež jsou z přezkumu ve správním soudnictví vyloučeny"
+
 ## § 71
 
 > *Náležitosti žaloby*
@@ -703,6 +710,11 @@ Zákon má 143 očíslovaných paragrafů (§ 1 až § 135 včetně písmenných
 > *(2) Soud přezkoumá v mezích žalobních bodů napadené výroky rozhodnutí. Byl-li závazným podkladem přezkoumávaného rozhodnutí jiný úkon správního orgánu, přezkoumá soud k žalobní námitce také jeho zákonnost, není-li jím sám vázán. Před rozhodnutím o námitce soud umožní správnímu orgánu, o jehož úkon jde, aby se k námitce vyjádřil. Shledá-li soud žalobní námitku důvodnou, zruší přezkoumávaný úkon samostatným výrokem pro nezákonnost.*
 > *(3) K vadám řízení, o nichž nelze mít důvodně za to, že mohly mít vliv na zákonnost, popřípadě správnost napadeného rozhodnutí, se nepřihlíží.*
 >
+
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [I.ÚS 294/06](https://nalus.usoud.cz/Search/GetText.aspx?sz=1-294-06_1) — nález, 24. 6. 2008
+  > „Při přezkoumání správního rozhodnutí vychází správní soudy ze skutkového a právního stavu, který tu byl v době rozhodování správního orgánu (§ 75 odst. 1 zákona č. 150/2002 Sb., soudní řád správní). Přezkoumává-li následně Ústavní soud rozhodnutí správního soudu, musí i on nutně vycházet z takto vymezeného časového hlediska"
 
 ## § 76
 
@@ -767,6 +779,11 @@ Zákon má 143 očíslovaných paragrafů (§ 1 až § 135 včetně písmenných
 > *Žalobní legitimace*
 > *Každý, kdo tvrdí, že byl přímo zkrácen na svých právech nezákonným zásahem, pokynem nebo donucením (dále jen „zásah“) správního orgánu, který není rozhodnutím, a byl zaměřen přímo proti němu nebo v jeho důsledku bylo proti němu přímo zasaženo, může se žalobou u soudu domáhat ochrany proti němu nebo určení toho, že zásah byl nezákonný.*
 >
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [10 A 116/2025 - 86](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/769619) — 29. 1. 2026
+  > „Judikatura správních soudů je ustálená v názoru, že obrana proti zahájení kontroly je přípustná právě formou žaloby na ochranu před nezákonným zásahem podle § 82 zákona č. 150/2002 Sb., soudní řád správní (dále „s. ř. s.“)"
 
 ## § 83
 

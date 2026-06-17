@@ -43,6 +43,13 @@ Sídlem je **Brno** — stejně jako u Nejvyššího soudu a Ústavního soudu. 
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [5 As 71/2006 - 86](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/251076) — 31. 7. 2007
+  > „Podle ustanovení § 12 odst. 1 zákona č. 150/2002 Sb. Nejvyšší správní soud jako vrcholný soudní orgán ve věcech patřících do pravomoci soudů ve správním soudnictví zajišťuje jednotu a zákonnost rozhodování tím, že rozhoduje o kasačních stížnostech v případech stanovených tímto zákonem… Podle ustanovení § 12 odst. 3 zákona č. 150/2002 Sb. v zájmu zákonného a jednotného rozhodování správních orgánů se Nejvyšší správní soud v případech a postupem v tomto zákoně stanoveným může při své rozhodovací činnosti usnést na zásadním usnesení. Podle citovaného ustanovení (ani jiného ustanovení s. ř. s.) tedy Nejvyšší správní soud nevydává ani nepřijímá „závazné stanovisko“"
+- *NSS* [5 Ads 45/2014 - 23](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/636251)
+  > „…sjednocení této nejednotné judikatury, což je také jedním ze stěžejních úkolů Nejvyššího správního soudu (§ 12 odst. 1 zákona č. 150/2002 Sb., soudní řád správní…), byla otázka možností soudního přezkumu správních rozhodnutí… předložena k posouzení rozšířenému senátu Nejvyššího správního soudu…"
+
 #### NSS jako vrcholný soudní orgán (odst. 1)
 
 Klíčové ustanovení vymezuje **dvojí funkci** NSS:
@@ -92,6 +99,11 @@ Specifický nástroj směřující **vně justice — ke správním orgánům**.
 > *(4) Rozhodovací činnost Nejvyššího správního soudu vykonávají soudci. Předseda a místopředseda Nejvyššího správního soudu vykonávají kromě rozhodovací činnosti také státní správu Nejvyššího správního soudu v rozsahu stanoveném tímto zákonem. Předsedové kolegií kromě rozhodovací činnosti též organizují a řídí činnost kolegií. Předsedové senátů kromě rozhodovací činnosti též organizují a řídí činnost senátů.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [Pl.ÚS 87/06](https://nalus.usoud.cz/Search/GetText.aspx?sz=Pl-87-06_1) — nález, 12. 9. 2007
+  > „Z uvedených principů vycházel ostatně zákonodárce i ve vztahu ke jmenování předsedy a místopředsedy Nejvyššího správního soudu (podle § 13 odst. 2 zákona č. 150/2002 Sb., soudní řád správní, „předsedu a místopředsedu Nejvyššího správního soudu jmenuje a odvolává z řad soudců tohoto soudu prezident republiky.“)"
 
 #### Personální složení (odst. 1)
 
@@ -299,6 +311,11 @@ Postupovat **netřeba**, byl-li odlišný právní názor **již vysloven ve sta
 > *(4) Jednací řád Nejvyššího správního soudu (dále jen „jednací řád“) stanoví, ve kterých dalších případech může předseda Nejvyššího správního soudu předložit rozšířenému senátu k posouzení jiné právní otázky.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [5 As 71/2006 - 86](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/251076) — 31. 7. 2007
+  > „Podle ustanovení § 18 odst. 1 zákona č. 150/2002 Sb. dospěl-li senát Nejvyššího správního soudu při svém rozhodování opětovně k právnímu názoru, který je odlišný od právního názoru o téže právní otázce, o nějž se opírá rozhodnutí správního orgánu, může předložit tuto právní otázku rozšířenému senátu k posouzení. … Podle citovaného ustanovení (ani jiného ustanovení s. ř. s.) tedy Nejvyšší správní soud nevydává ani nepřijímá „závazné stanovisko“"
 
 #### Sjednocování výkladu pro správní orgány (odst. 1)
 
@@ -839,6 +856,11 @@ a to ze strany **místopředsedy, předsedů senátů, soudců, asistentů i dal
 > *(3) Stanoví-li tak zákon, rozhoduje a činí jednotlivé úkony předseda senátu; rozhodováním nebo činěním těchto úkonů může předseda senátu pověřit jiného člena senátu. Práva a povinnosti předsedy senátu má i specializovaný samosoudce.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [5 As 232/2024 - 35](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/737529) — 18. 12. 2024
+  > „Ustanovení § 31 odst. 1 s. ř. s. stanoví obecné pravidlo, podle něhož „[k]rajský soud ve věcech správního soudnictví, nestanoví-li zákon jinak, rozhoduje ve specializovaných senátech složených z předsedy a dvou soudců“. Výjimky z tohoto pravidla jsou možné pouze v taxativně stanovených případech uvedených v § 31 odst. 2 s. ř. s. Složení, v jakém měl krajský soud rozhodnout, se tak odvíjí právě od toho, v jaké „věci“ bylo rozhodnuto ve správním řízení, z něhož vzešlo žalobou napadené rozhodnutí. … Rozhodoval-li ve věci krajský soud specializovaným samosoudcem, ačkoli podle zákona měl rozhodovat ve specializovaném senátu, jde o důvod zmatečnosti řízení před ním ve smyslu § 103 odst. 1 písm. c) s. ř. s"
 
 #### Pravidlo: specializovaný senát (odst. 1)
 

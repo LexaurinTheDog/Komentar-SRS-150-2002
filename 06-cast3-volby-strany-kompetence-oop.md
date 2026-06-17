@@ -112,6 +112,13 @@ Registrace kandidátní listiny je „vstupenkou" do volebního klání. Pochybe
 >
 > *(5) Za podmínek stanovených zvláštním zákonem se může volební strana, která navrhla kandidáta na funkci prezidenta republiky, domáhat rozhodnutí soudu o neplatnosti volby. V řízení o neplatnosti volby jsou účastníky navrhovatel, příslušný volební orgán, volební strana, na jejíž kandidátní listině byl uveden kandidát, jehož volba byla napadena, a ten, jehož volba byla napadena. Soud rozhodne usnesením, a to do patnácti dnů poté, kdy návrh došel soudu. Jednání není třeba nařizovat. Rozhodne-li soud o neplatnosti části volby prezidenta republiky, určí v usnesení, od kterého úkonu se volba prezidenta republiky bude opakovat. Pokud soud shledá chybu ve výpočtu volebního orgánu při zjišťování výsledku hlasování, uloží povinnost příslušným volebním orgánům upravit zápis o výsledku volby prezidenta republiky a ten vyhlásit.*
 
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [III.ÚS 887/06](https://nalus.usoud.cz/Search/GetText.aspx?sz=3-887-06) — nález, 10. 1. 2007
+  > „Smyslem a účelem institutu volebního soudnictví v demokratickém právním státě je nezávislý přezkum regulérnosti průběhu a výsledků voleb, garance legitimity moci dodržením legality jejího utváření. (…) Úprava ověřování voleb je přitom alternativně založena na předpokladu objektivní příčinné souvislosti mezi volební vadou a složením zastupitelského sboru nebo alespoň možné příčinné souvislosti (princip potenciální kauzality ve volebním soudnictví). Tuto možnou příčinnou souvislost je však třeba vykládat nikoli jako pouhou abstraktní možnost"
+- *ÚS* [III.ÚS 885/06](https://nalus.usoud.cz/Search/GetText.aspx?sz=3-885-06) — nález, 10. 1. 2007
+  > „Smyslem a účelem institutu volebního soudnictví v demokratickém právním státě je nezávislý přezkum regulérnosti průběhu a výsledků voleb, garance legitimity moci dodržením legality jejího utváření. Žalobní tituly dle soudního řádu správního, jakož i zákona č. 491/2001 Sb., ve znění pozdějších předpisů, umožňují přezkum organizačně přípravného stadia voleb, přezkum hlasování, jakož i přezkum zjištění volebních výsledků a jejich vyhlášení"
+
 #### Tři předměty napadení
 
 Jde o **jádro volebního soudnictví** — přezkum samotného výsledku voleb. Zákon rozlišuje tři vzájemně odstupňované předměty:
@@ -194,6 +201,11 @@ Mandát člena zastupitelstva může zaniknout z různých zákonem stanovených
 > *(2) Účastníky řízení jsou přípravný výbor a příslušná obec, městská část nebo městský obvod územně členěného statutárního města, městská část hlavního města Prahy nebo hlavní město Praha a navrhovatel.*
 >
 > *(3) Soud rozhodne usnesením do 30 dnů. Jednání není třeba nařizovat.*
+
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [IV.ÚS 223/04](https://nalus.usoud.cz/Search/GetText.aspx?sz=4-223-04) — nález, 9. 2. 2005
+  > „Dle přesvědčení Ústavního soudu je tedy přípravný výbor, za nějž zmocněnec jedná, oprávněn ke všem procesním úkonům, které jsou spojeny s místním referendem, tedy nejen k těm úkonům, jež přímo zakotvuje zákon o místním referendu, ale i k případnému podání ústavní stížnosti, má-li za to, že v průběhu soudního přezkumu rozhodnutí zastupitelstva obce místní referendum nevyhlásit byla porušena ústavně zaručená základní práva nebo svobody"
 
 #### Čtyři návrhové typy podle fáze referenda
 
@@ -362,6 +374,11 @@ Okruh účastníků určuje **zvláštní zákon** (zákon o sdružování v pol
 >
 > *K řízení o návrhu podle ustanovení § 94 odst. 1 písm. b) je příslušný Nejvyšší správní soud.*
 
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [I.ÚS 140/03](https://nalus.usoud.cz/Search/GetText.aspx?sz=1-140-03) — usnesení, 18. 3. 2003
+  > „K návrhu na rozpuštění KSČM Ústavní soud uvádí, že o rozpuštění politické strany rozhoduje Nejvyšší správní soud [§ 94 odst. 1 písm. b) ve spojení s § 95 zákona č. 150/2002 Sb., soudní řád správní]. Návrh na rozpuštění politické strany je Nejvyššímu správnímu soudu oprávněna podat toliko vláda nebo prezident (§ 15 odst. 1 zákona č. 424/1991 Sb., o sdružování v politických stranách a v politických hnutích ve znění pozdějších předpisů)"
+
 #### Věcná příslušnost NSS
 
 Pro nejcitlivější věci — **rozpuštění, pozastavení a znovuobnovení činnosti** strany — je v prvním (a jediném) stupni příslušný **Nejvyšší správní soud**. Důvody:
@@ -418,6 +435,11 @@ Toto pravidlo odráží **povahu zásahu pro futuro**: soud nehodnotí minulé p
 > *(3) Záporným kompetenčním sporem je spor, ve kterém správní orgány popírají svou pravomoc vydat rozhodnutí o tomtéž právu nebo povinnosti téhož účastníka řízení před správním orgánem.*
 >
 > *(4) K řízení je příslušný Nejvyšší správní soud.*
+
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [Pl.ÚS 5/04](https://nalus.usoud.cz/Search/GetText.aspx?sz=Pl-5-04_1) — nález, 25. 9. 2007
+  > „Podle § 97 odst. 2 a 3 s. ř. s. jde o spor, ve kterém si správní orgány osobují (kladný kompetenční spor), popř. popírají (negativní kompetenční spor) pravomoc vydat rozhodnutí o tomtéž právu nebo povinnosti téhož účastníka řízení před správním orgánem"
 
 #### Strany a typy sporů
 
@@ -591,6 +613,11 @@ OOP definuje § 171 správního řádu (zák. č. 500/2004 Sb.) jako **závazné
 > *(4) Návrh na zrušení opatření obecné povahy nebo jeho částí, vydaného krajem, může podat též obec.*
 >
 > *(5) Odpůrcem je ten, kdo vydal opatření obecné povahy, jehož zrušení nebo zrušení jeho části je navrhováno.*
+
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [IV.ÚS 1639/07](https://nalus.usoud.cz/Search/GetText.aspx?sz=4-1639-07_1) — nález, 16. 6. 2010
+  > „Ve výše citovaném plenárním nálezu dospěl Ústavní soud k závěru, že nový stavební zákon materiální chápání institutu opatření obecné povahy nevyloučil. Při posuzování toho, jestli lze určitý správní akt považovat za opatření obecné povahy, je dle náhledu Ústavního soudu nutno vycházet z toho, zda jsou naplněny všechny pojmové znaky tohoto právního institutu, tj. konkrétnost předmětu a obecnost adresátů"
 
 #### Aktivní legitimace — čtyři okruhy navrhovatelů
 

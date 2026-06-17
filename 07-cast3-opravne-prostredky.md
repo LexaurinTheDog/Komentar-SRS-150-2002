@@ -65,6 +65,11 @@ Kasační stížnost je **mimořádným** opravným prostředkem, protože smě�
 >
 > *(2) Ustanovení odstavce 1 se užije přiměřeně také pro důvody kasační stížnosti směřující proti rozhodnutí krajského soudu o pořádkové pokutě.*
 
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [III.ÚS 1420/07](https://nalus.usoud.cz/Search/GetText.aspx?sz=3-1420-07_1) — nález, 1. 7. 2008
+  > „Nezákonnost je dána, jestliže je napadeným rozhodnutím založena kolize se zákonem stanovenými podmínkami. Zde může být důvodem k nezákonnosti nesprávná interpretace ustanovení § 103 odst. 1 písm. d) zákona č. 150/2002 Sb., soudní řád správní, tedy jiná vada řízení před soudem spočívající v tom, že soud nepřihlédl ex offo k prekluzi práva správního orgánu dodatečně vyměřit daň"
+
 #### Taxativní výčet důvodů (odst. 1)
 
 Kasační stížnost lze podat **POUZE** z důvodů uvedených v § 103 odst. 1. Jde o **taxativní** (uzavřený) výčet — opírá-li se stížnost jen o jiné důvody, je nepřípustná (§ 104 odst. 4). Slovo „**tvrzené**" znamená, že pro přípustnost postačí, aby stěžovatel důvod **tvrdil**; zda je dán skutečně, je otázkou důvodnosti (meritorní), nikoli přípustnosti.
@@ -121,6 +126,13 @@ Ustanovení odstavce 1 se užije **přiměřeně** také na kasační stížnost
 >
 > *(4) Kasační stížnost není přípustná, opírá-li se jen o jiné důvody, než které jsou uvedeny v § 103, nebo o důvody, které stěžovatel neuplatnil v řízení před soudem, jehož rozhodnutí má být přezkoumáno, ač tak učinit mohl.*
 
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [I.ÚS 1138/08](https://nalus.usoud.cz/Search/GetText.aspx?sz=1-1138-08_1) — nález, 31. 3. 2009
+  > „[U]platnění dispoziční zásady ve správním soudnictví nemůže být v rozporu s povahou práv, jimž je poskytována ochrana, a se samotným účelem řízení, jímž je spravedlivá ochrana subjektivních veřejných práv. V tomto smyslu je nutno interpretovat i jednotlivá ustanovení s. ř. s., v nichž se dispoziční zásada promítá"
+- *ÚS* [II.ÚS 35/05](https://nalus.usoud.cz/Search/GetText.aspx?sz=2-35-05) — nález, 20. 12. 2005
+  > „[D]le ustanovení § 104 odst. 3 písm. a) zákona č. 150/2002 Sb., soudní řád správní, platí, že kasační stížnost je nepřípustná proti rozhodnutí, jímž soud rozhodl znovu poté, kdy jeho původní rozhodnutí bylo zrušeno Nejvyšším správním soudem (to neplatí, je-li důvodem kasační stížnosti to, že se soud neřídil závazným právním názorem)"
+
 #### Koncept nepřípustnosti
 
 **Nepřípustnost** je překážkou věcného projednání kasační stížnosti. Je-li kasační stížnost nepřípustná, NSS ji **odmítne** (nezabývá se jejím meritem). Nepřípustnost je třeba odlišit od:
@@ -169,6 +181,11 @@ Druhá část je vyjádřením **zásady subsidiarity a koncentrace**: kasační
 > *(1) Jestliže kasační stížnost ve věcech, v nichž před krajským soudem rozhodoval specializovaný samosoudce, svým významem podstatně nepřesahuje vlastní zájmy stěžovatele, odmítne ji Nejvyšší správní soud pro nepřijatelnost.*
 >
 > *(2) K přijetí usnesení podle odstavce 1 je třeba souhlasu všech členů senátu.*
+
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [I.ÚS 2313/07](https://nalus.usoud.cz/Search/GetText.aspx?sz=1-2313-07_1) — usnesení, 18. 6. 2008
+  > „Rozdíl oproti přípustnosti dovolání je tedy očividný – úlohu zde nehraje pouze obecný přesah a judikatorní význam, ale za splnění určitých podmínek (excesivní postup prvostupňového soudu) procházejí sítem přijatelnosti ve věcech mezinárodní ochrany i případy nemající žádný judikatorní přesah. Je-li tedy institut přijatelnosti kasační stížnosti kromě sjednocování judikatury schopen zajistit ochranu práv i v jednotlivém případě, není zde důvod, aby Ústavní soud netrval na vyčerpání kasační stížnosti i ve věcech mezinárodní ochrany …"
 
 #### Institut nepřijatelnosti
 
@@ -325,6 +342,11 @@ NSS může odkladný účinek **na návrh stěžovatele přiznat**. Použije se 
 >
 > *(5) Ke skutečnostem, které stěžovatel uplatnil poté, kdy bylo vydáno napadené rozhodnutí, Nejvyšší správní soud nepřihlíží.*
 
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [II.ÚS 470/04](https://nalus.usoud.cz/Search/GetText.aspx?sz=2-470-04) — usnesení, 5. 5. 2005
+  > „O kasační stížnosti rozhoduje Nejvyšší správní soud dle ustanovení § 109 odst. 1 zákona č. 150/2002 Sb., soudního řádu správního, zásadně bez jednání. … Povinnost jednání nařizovat má jen tehdy, pokud provádí dokazování. Právo být přítomen projednání věci má vazbu právě na dokazování, jehož průběh a rozsah účastník může – na rozdíl od interpretace a aplikace právních předpisů, které jsou publikovány – svou přítomností ovlivnit"
+
 #### Příprava řízení a odstraňování vad (odst. 1)
 
 Má-li kasační stížnost **vady** (a není **zjevně opožděná** ani podaná **zjevně neoprávněnou** osobou), NSS **zajistí jejich odstranění** (výzva k doplnění podle § 106 odst. 3, výzva k doložení zastoupení podle § 105 odst. 2 apod.). Nejsou-li důvody pro jiný postup (typicky odmítnutí), NSS:
@@ -376,6 +398,13 @@ Ke **skutečnostem, které stěžovatel uplatnil teprve poté, co bylo vydáno n
 > *(4) Zruší-li Nejvyšší správní soud rozhodnutí krajského soudu a vrátí-li mu věc k dalšímu řízení, je krajský soud vázán právním názorem vysloveným Nejvyšším správním soudem ve zrušovacím rozhodnutí.*
 >
 > *(5) Rozhoduje-li Nejvyšší správní soud o kasační stížnosti v obdobné věci, která již byla předmětem řízení před tímto soudem, může v odůvodnění svého rozhodnutí poukázat už jen na svá dřívější rozhodnutí, jejichž převzatou část v odůvodnění uvede.*
+
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [IV.ÚS 158/04](https://nalus.usoud.cz/Search/GetText.aspx?sz=4-158-04) — nález, 4. 4. 2005
+  > „[P]rincip platný v kasačním řízení, podle kterého zruší-li Nejvyšší správní soud rozhodnutí krajského soudu a vrátí mu věc k dalšímu řízení, je krajský soud vázán právním názorem vysloveným Nejvyšším správním soudem ve zrušovacím rozhodnutí (§ 110 odst. 3 zákona č. 150/2002 Sb., soudní řád správní), nemá své pokračování v řízení před Ústavním soudem"
+- *ÚS* [IV.ÚS 3256/10](https://nalus.usoud.cz/Search/GetText.aspx?sz=4-3256-10_1) — usnesení, 4. 1. 2011
+  > „[P]rincip platný v kasačním řízení, že zruší-li Nejvyšší správní soud rozhodnutí krajského soudu a vrátí mu věc k dalšímu řízení, je krajský soud vázán právním názorem vysloveným Nejvyšším správním soudem ve zrušovacím rozhodnutí (§ 110 odst. 3 zákona č. 150/2002 Sb., soudní řád správní), nemá své pokračování v řízení před Ústavním soudem"
 
 #### Způsoby rozhodnutí NSS (odst. 1)
 
@@ -496,6 +525,15 @@ K řízení o obnově je příslušný **týž soud, který vydal napadené rozh
 > *(2) Obnova řízení není přípustná proti rozhodnutí o kasační stížnosti.*
 >
 > *(3) Obnova řízení není dále přípustná, směřuje-li návrh jen proti důvodům rozhodnutí nebo proti výroku o nákladech řízení.*
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [1 As 291/2019 - 22](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/653160) — 18. 12. 2019
+  > „Návrh na obnovu řízení je mimořádným opravným prostředkem, který umožňuje překonat překážku rei iudicatae a znovu rozhodnout ve věci již jednou skončené pravomocným rozhodnutím soudu. Jeho cílem je odstranit nedostatky ve skutkových zjištěních, jež vyšly najevo až po právní moci takového rozhodnutí. Ve správním soudnictví je podle § 114 odst. 1 s. ř. s. obnova řízení přípustná jen proti rozhodnutí vydanému v řízení o ochraně před zásahem správního orgánu a ve věcech politických stran a hnutí. Naopak proti rozsudku vydanému v řízení o žalobě proti rozhodnutí správního orgánu obnova řízení přípustná není …"
+- *NSS* [5 Ads 75/2016 - 38](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/638748) — 26. 5. 2016
+  > „Podle § 114 odst. 1 s. ř. s. obnova řízení je přípustná jen proti rozsudku vydanému v řízení a) o ochraně před zásahem správního orgánu, b) ve věcech politických stran a politických hnutí. Z citovaného ustanovení a contrario vyplývá, že návrh na obnovu řízení v řízení o žalobě proti rozhodnutí správního orgánu ve smyslu § 65 a násl. s. ř. s. není přípustný; takový návrh soud odmítne podle § 46 odst. 1 písm. d) s. ř. s"
+- *ÚS* [IV.ÚS 347/11](https://nalus.usoud.cz/Search/GetText.aspx?sz=4-347-11_1) — usnesení, 7. 3. 2011
+  > „[S]e stěžovatel domáhal obnovy řízení ve věci (řízení o ochraně proti nečinnosti státního orgánu), v níž není tento mimořádný opravný prostředek přípustný, neboť výčet v § 114 zákona č. 150/2002 Sb., soudní řád správní, ve znění pozdějších předpisů, je výčtem taxativním"
 
 #### Úzké pozitivní vymezení (odst. 1) — KLÍČOVÉ
 

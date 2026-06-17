@@ -40,6 +40,11 @@ Společným rysem obou řízení v této kapitole (na rozdíl od žaloby proti r
 >
 > *(2) Žalovaným je správní orgán, který podle žalobního tvrzení má povinnost vydat rozhodnutí nebo osvědčení.*
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [30 A 118/2010 - 46](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/561666) — 3. 2. 2012
+  > „Stížnost podle ust. § 16a odst. 1 písm. b) informačního zákona je třeba považovat za prostředek, který procesní předpis platný pro řízení u správních orgánů stanoví k jeho ochraně proti nečinnosti správního orgánu ve smyslu ust. § 79 odst. 1 zákona č. 150/2002 Sb. soudního řádu správního, ve znění pozdějších předpisů … (viz rozsudek NSS ze dne 29.10.2009, č.j. 4 Ans 4/2009-86, přístupný na www.nssoud.cz)"
+
 #### Předmět ochrany — co lze vynutit
 
 Nečinnostní žalobou se lze domáhat **pouze vydání**:
@@ -175,6 +180,11 @@ Není-li žaloba důvodná, soud ji **zamítne**. Důvody nedůvodnosti jsou zej
 >
 > *Každý, kdo tvrdí, že byl přímo zkrácen na svých právech nezákonným zásahem, pokynem nebo donucením („zásah“) správního orgánu, který není rozhodnutím, a byl zaměřen přímo proti němu nebo v jeho důsledku bylo proti němu přímo zasaženo, může se žalobou u soudu domáhat ochrany proti němu nebo určení toho, že zásah byl nezákonný.*
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [10 A 116/2025 - 86](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/769619) — 29. 1. 2026
+  > „Nejvyšší správní soud vyložil, že pojmem zásah ve smyslu § 82 s. ř. s. je třeba rozumět „aktivní úkony správních orgánů nebo jiných součástí veřejné správy v rámci výkonu veřejné moci, související většinou s výkonem správní činnosti. Jde o úkony neformální, pro které mohou a nemusí být stanovena pravidla, např. faktické pokyny (typicky v dopravě), bezprostřední zásahy (při ohrožení, při demonstraci, příkazy ke zjednání nápravy), zajišťovací úkony atd. Jedná se tedy obecně o úkony, které nejsou činěny formou rozhodnutí, ale přesto jsou závazné pro osoby vůči nimž směřují“"
+
 #### Pojem „zásah“ — tři formy
 
 Legislativní zkratka **„zásah“** zahrnuje tři formy aktivní činnosti správního orgánu:
@@ -240,6 +250,11 @@ Aktivně legitimován je **„každý“**, kdo tvrdí přímé dotčení — ni
 >
 > *- d) návrh výroku rozsudku.*
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [30 A 124/2018 - 39](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/438331) — 31. 1. 2019
+  > „Podle Ústavního soudu začíná u trvajícího zásahu lhůta k podání zásahové žaloby ve skutečnosti běžet každý den znovu: „V případě stále neukončeného trvajícího zásahu pak ústavně-konformní výklad pojmu ‚došlo‘, se kterým pracuje § 84 zákona č. 150/2002 Sb., soudní řád správní, ve znění pozdějších předpisů, odpovídá pojmu ‚dochází‘. Obdobný princip musí platit i pro běh subjektivní lhůty podle § 84 odst. 1 věta první s. ř. s., protože o neukončeném trvajícím zásahu se dotčený jednotlivec znovu a znovu ‚dozvídá‘…“"
+
 #### Dvojí lhůta — subjektivní a objektivní (odst. 1)
 
 Pro zásahovou žalobu platí kombinace dvou lhůt; žaloba musí být podána tak, aby byly **dodrženy obě**:
@@ -273,6 +288,11 @@ Vedle **obecných náležitostí podání** (§ 37 SŘS) musí zásahová žalob
 > **§ 85**
 >
 > *Žaloba je nepřípustná, lze-li se ochrany nebo nápravy domáhat jinými právními prostředky; to neplatí v případě, domáhá-li se žalobce pouze určení, že zásah byl nezákonný.*
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [4 Ads 250/2022 - 23](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/706598) — 19. 12. 2022
+  > „Nejvyšší správní soud připomíná, že podle § 85 s. ř. s. má žaloba na ochranu před nezákonným zásahem povahu subsidiární, přičemž tato subsidiarita má dvojí charakter. Za prvé se žalobce může domáhat ochrany u soudu teprve poté, co před správními orgány marně vyčerpá jemu dostupné prostředky nápravy situace, pro niž žádá poskytnout soudní ochranu, a za druhé mají před zásahovou žalobou přednost ostatní žalobní typy. Nutnost vyčerpat dostupné prostředky nápravy před správními orgány je však dána pouze za předpokladu, že se jedná o prostředky efektivní"
 
 #### Subsidiarita zásahové žaloby
 

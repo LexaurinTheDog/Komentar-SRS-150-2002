@@ -213,6 +213,13 @@ Odstavec 2 přidává agendy, které nejsou „ochranou subjektivních práv" v 
 
 **Výklad:**
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [10 Af 13/2024 - 34](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/745553) — 9. 9. 2025
+  > „Správní soudnictví ovládá mimo jiné zásada subsidiarity soudní ochrany vyjádřená v § 5 zákona č. 150/2002 Sb., soudní řád správní (dále též „SŘS“). … účel subsidiarity soudního přezkumu, jenž má nastoupit až po vyčerpání řádných opravných prostředků uvnitř veřejné správy. Soudní ochrana činnosti veřejné správy je totiž projevem systému vzájemných brzd a vyvažování jednotlivých složek veřejné (státní) moci, který umožňuje, aby konkrétní výsledky činnosti (ale i nečinnosti) moci výkonné byly podrobeny nezávislé soudní kontrole. Jde však až o následnou kontrolu a o následné poskytnutí soudní ochrany dotčeným právům. Správní soudy proto nemohou nahrazovat roli správního orgánu a rozhodovat namísto něj"
+- *NSS* [6 As 386/2021 - 64](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/715535) — 25. 10. 2023
+  > „Soudní přezkum v širším rozsahu by byl v rozporu s principem subsidiarity správního soudnictví (§ 5 zákona č. 150/2002 Sb., soudní řád správní, dále jen „s. ř. s.“), neboť správní soudy by se – aniž by to bylo nutné – zabývaly otázkami, k nimž se ještě neměly šanci definitivně vyjádřit správní orgány"
+
 #### Dva základní principy v jedné větě
 
 § 5 zakotvuje dvě stěžejní zásady správního soudnictví:
@@ -410,6 +417,11 @@ Odstavec 6 je **antiobstrukční pojistkou** ve věcech, kde soud rozhoduje v **
 > *(3) Účastníci mají právo vyjádřit se k tomu, kterému soudu má být věc přikázána, a v případě odstavce 2 též k důvodu přikázání.*
 
 **Výklad:**
+
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [IV.ÚS 3366/12](https://nalus.usoud.cz/Search/GetText.aspx?sz=4-3366-12_1) — 28. 11. 2012
+  > „Obecná místní příslušnost soudu, který má věc projednat, je zásadou základní a případná delegace příslušnosti jinému soudu je toliko výjimkou z této zásady. … Z ustanovení § 9 odst. 1 vyplývá, že „Nejvyšší správní soud přikáže věc jinému než místně příslušnému krajskému soudu, jestliže pro vyloučení soudců specializovaných senátů místně příslušného soudu nelze sestavit senát.“. Pravomoc Nejvyššího správního soudu je zde jasně daná a při naplnění dispozice právní normy nemá tento jinou možnost, než věc přikázat jinému, než místně příslušnému krajskému soudu"
 
 #### Delegace — výjimka z místní příslušnosti
 

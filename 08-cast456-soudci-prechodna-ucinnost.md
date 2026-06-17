@@ -292,6 +292,11 @@ Vedle „opravných prostředků" (§ 129) řešila část pátá OSŘ i **žalo
 
 **Kasační stížnost** (vlajkový nový institut SŘS, jímž NSS sjednocuje rozhodování) je **přípustná jen** proti rozhodnutím krajských soudů **vydaným po 1. 1. 2003**. Proti starším rozhodnutím ji obecně podat nelze (s výjimkou zvláštního okna podle § 129 odst. 3). Tím se vylučuje **zpětné** napadání předúčinnostních rozhodnutí novým prostředkem a zaručuje se právní jistota.
 
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [I.ÚS 121/03](https://nalus.usoud.cz/Search/GetText.aspx?sz=1-121-03) — usnesení, 29. 5. 2003
+  > „Z ustanovení § 131 zákona č. 150/2002 Sb., soudního řádu správního, ve znění pozdějších předpisů (dále "soudní řád správní"), vyplývá, že kasační stížnost lze podat proti rozhodnutím krajských soudů vydaným po dni účinnosti soudního řádu správního, tento nabyl účinnosti dne 1. 1. 2003. Rozhodnutí obecného (krajského) soudu bylo sice doručeno stěžovatelce po účinnosti soudního řádu správního, bylo však vydáno již půl roku předtím"
+
 ---
 
 ### § 132 — Přechodné ustanovení k věcné příslušnosti soudů

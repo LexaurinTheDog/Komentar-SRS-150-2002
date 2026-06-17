@@ -102,6 +102,11 @@ Odstavec 3 zakládá **zvláštní moderační legitimaci** v trestních správn
 >
 > *(6) Žaloba podle odstavců 1 až 4 je dále nepřípustná, pokud již žalobu v téže věci podal ze stejných právních důvodů někdo jiný.*
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [9 As 8/2009 - 75](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/615083) — 9. 4. 2009
+  > „úvaha, zda je ve věci dán veřejný zájem (§ 66 odst. 2 s. ř. s.) nepodléhá přezkumu správních soudů. Městský soud proto nehodnotil, zda existence tohoto veřejného zájmu v podané žalobě je či není dostatečným způsobem odůvodněna"
+
 #### Žaloba ve veřejném zájmu jako výjimka
 
 Zatímco § 65 chrání **subjektivní práva** konkrétního žalobce, § 66 zakládá zcela odlišný typ legitimace — **žalobu ve veřejném zájmu** (*actio popularis* v omezené podobě). Zde žalobce **nebrání svá práva**, nýbrž vystupuje jako **strážce objektivní zákonnosti a veřejného zájmu**. Jde o úzce vymezený a výjimečný institut; okruh oprávněných je taxativní.
@@ -166,6 +171,11 @@ Slovo „**přiměřeně**" znamená, že se ustanovení dílu (lhůty, náleži
 > *- d) směřuje-li jen proti důvodům rozhodnutí,*
 >
 > *- e) domáhá-li se přezkoumání rozhodnutí, které je z přezkoumání podle tohoto nebo zvláštního zákona vyloučeno.*
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [3 As 77/2013 - 27](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/630337) — 5. 2. 2014
+  > „Náprava nicotnosti rozhodnutí prvního stupně z důvodu uvedeného v § 77 odst. 2 správního řádu až v řízení o žalobě, která by byla podaná výhradně kvůli takové nicotnosti, by však nebyla v souladu se zásadou subsidiarity soudního přezkumu. Navíc by takové řešení mohlo být ve svém důsledku na újmu těm, jimž je nicotné rozhodnutí svými faktickými důsledky k tíži, neboť v odvolacím řízení by byla nicotnost rozhodnutí prvního stupně většinou shledána až po uplynutí lhůty pro podání žaloby, v důsledku čehož by již nebylo možné tuto nicotnost [namítnout] …"
 
 #### Vyčerpání řádných opravných prostředků (písm. a) — zásada subsidiarity
 
@@ -234,6 +244,11 @@ Vedle žalobce a žalovaného může být v řízení i **osoba zúčastněná n
 > *- e) o nepřiznání nebo odnětí odborné způsobilosti fyzickým osobám, pokud sama o sobě neznamenají právní překážku výkonu povolání nebo zaměstnání nebo jiné činnosti,*
 >
 > *- f) jejichž přezkoumání vylučuje zvláštní zákon.*
+
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [Pl.ÚS 15/12](https://nalus.usoud.cz/Search/GetText.aspx?sz=Pl-15-12_1) — nález, 15. 1. 2013
+  > „Podle ustanovení čl. 36 odst. 2 Listiny může být sice soudní přezkum rozhodnutí orgánu veřejné správy vyloučen (čl. 36 odst. 2 Listiny, věta první in fine), z pravomoci soudu však nesmí být vyloučeno přezkoumávání rozhodnutí týkajících se základních práv a svobod podle Listiny (čl. 36 odst. 2 věta druhá Listiny). … Pokud by tudíž Ústavní soud dospěl k závěru, že rozhodnutí … se dotýká některého ze základních práv podle Listiny, bylo by vyloučení jeho soudního přezkumu nutno považovat za protiústavní"
 
 #### Negativní vymezení pravomoci soudu
 
@@ -403,6 +418,11 @@ Toto je jedno z **nejtvrdších** ustanovení SŘS a zároveň zásadní rozdíl
 >
 > *(5) Usnesení o přiznání odkladného účinku může soud i bez návrhu usnesením zrušit, ukáže-li se v průběhu řízení, že pro přiznání odkladného účinku nebyly důvody, nebo že tyto důvody v mezidobí odpadly.*
 
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [9 Afs 157/2024 - 25](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/725728) — 17. 10. 2024
+  > „Smyslem odkladného účinku je tedy „zmrazení stavu“ po dobu řízení o žalobě, hrozila-li by žalobci v důsledku splnění uložené povinnosti újma ve smyslu § 73 odst. 2 zákona č. 150/2002 Sb., soudního řádu správního … Přiznání odkladného účinku ovšem nemůže zpětně ovlivnit, co nastalo ještě před vydáním usnesení, kterým je žalobě odkladný účinek přiznán"
+
 #### Pravidlo: žaloba odkladný účinek NEMÁ (odst. 1)
 
 > *Podání žaloby nemá odkladný účinek, pokud tento nebo zvláštní zákon nestanoví jinak.*
@@ -483,6 +503,13 @@ Zjistí-li soud **kdykoli před nařízením jednání**, že existují další 
 >
 > *(3) K vadám řízení, o nichž nelze mít důvodně za to, že mohly mít vliv na zákonnost, popřípadě správnost napadeného rozhodnutí, se nepřihlíží.*
 
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [I.ÚS 294/06](https://nalus.usoud.cz/Search/GetText.aspx?sz=1-294-06_1) — nález, 24. 6. 2008
+  > „Při přezkoumání správního rozhodnutí vychází správní soudy ze skutkového a právního stavu, který tu byl v době rozhodování správního orgánu (§ 75 odst. 1 zákona č. 150/2002 Sb., soudní řád správní). Přezkoumává-li následně Ústavní soud rozhodnutí správního soudu, musí i on nutně vycházet z takto vymezeného časového hlediska"
+- *NSS* [6 As 174/2014 - 59](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/636126) — 30. 9. 2015
+  > „Konkretizace faktů dostatečně substancovanými žalobními body je důležitá nejen z hlediska soudu pro vytyčení mezí, v nichž se soud může a má v souladu s dispoziční zásadou pohybovat, ale má význam i pro žalovaného, aby mohl v souladu se zásadou rovnosti účastníků řízení náležitě využít možnosti procesní obrany"
+
 #### Rozhodný skutkový a právní stav (odst. 1) — retrospektivita
 
 > *Při přezkoumání rozhodnutí vychází soud ze skutkového a právního stavu, který tu byl v době rozhodování správního orgánu.*
@@ -548,6 +575,11 @@ Toto pravidlo navazuje na materiální pojetí rozhodnutí v § 65 odst. 1 (záv
 > *(2) Zjistí-li soud, že rozhodnutí trpí takovými vadami, které vyvolávají jeho nicotnost, vysloví rozsudkem tuto nicotnost i bez návrhu. Pokud se důvody nicotnosti týkají jen části rozhodnutí, soud vysloví nicotnou jen tuto část rozhodnutí, jestliže z povahy věci nevyplývá, že ji nelze oddělit od ostatních částí rozhodnutí.*
 >
 > *(3) Nejsou-li důvody pro postup podle ustanovení odstavců 1 a 2 nebo podle § 51, nařídí předseda senátu jednání. Z důvodů uvedených v odstavcích 1 a 2 soud napadené rozhodnutí zruší, popřípadě vysloví jeho nicotnost i tehdy, vyjdou-li tyto vady najevo při jednání.*
+
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [I.ÚS 822/06](https://nalus.usoud.cz/Search/GetText.aspx?sz=1-822-06_1) — nález, 14. 1. 2008
+  > „Jak … vyplývá z ustálené judikatury Ústavního soudu, absence řádného odůvodnění v napadeném rozhodnutí může vést k jeho zrušení Ústavním soudem, neboť nepřezkoumatelné rozhodnutí nedává dostatečné záruky pro to, že nebylo vydáno v důsledku libovůle a způsobem porušujícím ústavně zaručené právo na spravedlivý proces"
 
 #### Zrušení pro vady řízení bez jednání (odst. 1) — TŘI důvody
 
@@ -634,6 +666,11 @@ Soud může důkazy:
 > *(7) Soud zamítne žalobu, není-li důvodná.*
 >
 > *(8) Přezkoumával-li se v řízení jiný úkon správního orgánu, který byl závazným podkladem napadeného rozhodnutí, doručí soud rozsudek nebo jiné rozhodnutí, kterým se řízení končí, také správnímu orgánu, o jehož úkon jde.*
+
+**Judikatura (z místních zdrojů):**
+
+- *NSS* [6 Ads 244/2021 - 29](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/703624) — 31. 8. 2022
+  > „soudní přezkum správního uvážení se ve smyslu § 78 odst. 1 zákona č. 150/2002 Sb., soudní řád správní … omezuje toliko na posouzení toho, zda správní orgán nepřekročil zákonem stanovené meze správního uvážení, anebo je nezneužil"
 
 #### Zrušení pro nezákonnost / vady řízení (odst. 1) — KASACE
 

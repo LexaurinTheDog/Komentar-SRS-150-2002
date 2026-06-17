@@ -175,6 +175,11 @@ Procesní ekonomie pro hromadná řízení (typicky velké liniové stavby, úze
 >
 > *(10) Navrhovateli, u něhož jsou předpoklady, aby byl osvobozen od soudních poplatků, a je-li to nezbytně třeba k ochraně jeho práv, může předseda senátu na návrh ustanovit usnesením zástupce, jímž může být i advokát; hotové výdaje zástupce a odměnu za zastupování osoby uvedené v odstavci 2 platí v takovém případě stát. Byla-li navrhovateli ustanovena zástupcem některá z osob uvedených v odstavci 2, která je plátcem daně z přidané hodnoty (dále jen „daň"), zvyšuje se tento nárok vůči státu o částku odpovídající dani, kterou je tato osoba povinna z odměny za zastupování a z náhrad hotových výdajů odvést podle zvláštního právního předpisu; to samé platí i v případě, kdy osoby uvedené v odstavci 2 jsou společníky právnické osoby zřízené podle zvláštních právních předpisů upravujících výkon jejich povolání a plátcem daně je tato právnická osoba. Požádá-li navrhovatel o osvobození od soudních poplatků nebo o ustanovení zástupce, po dobu od podání takové žádosti do právní moci rozhodnutí o ní neběží lhůta stanovená pro podání návrhu na zahájení řízení. Zástupce ustanovený v řízení před krajským soudem, je-li jím advokát, zastupuje navrhovatele i v řízení o kasační stížnosti.*
 
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [II.ÚS 187/06](https://nalus.usoud.cz/Search/GetText.aspx?sz=2-187-06_1) — nález, 19. 6. 2007
+  > „Z článku 37 odst. 2 a 3 Listiny plyne právo každého, tj. i osoby s právnickým vzděláním vykonávající advokátní činnost, na právní pomoc v řízení před soudy, jinými státními orgány či orgány veřejné správy, a to od počátku řízení, a je garantována též rovnost všech účastníků před zákonem. Tato práva jsou na úrovni zákona realizována mimo jiné v ustanoveních § 35 a 60 soudního řádu správního. … Ústavně garantované právo na právní pomoc zahrnuje (zásadně, vyjma řízení pro něž je předepsáno obligatorní zastoupení) právo účastníka zvolit si, zda se nechá či nenechá zastoupit a případně též kým. Právní zastoupení je tak ponecháno (s uvedenou výjimkou) zcela na vůli účastníka, a to bez ohledu na to, zda by toho byl jinak schopen sám"
+
 #### Typy zastoupení
 
 | Typ | Odstavec | Kdo |
@@ -261,6 +266,11 @@ Spolu s § 35 odst. 10 tvoří jádro garance přístupu k soudu pro nemajetné:
 > *(4) Navrhovatel může vzít svůj návrh zcela nebo zčásti zpět, dokud o něm soud nerozhodl.*
 >
 > *(5) Předseda senátu usnesením vyzve podatele k opravě nebo odstranění vad podání a stanoví k tomu lhůtu. Nebude-li podání v této lhůtě doplněno nebo opraveno a v řízení nebude možno pro tento nedostatek pokračovat, soud podání usnesením odmítne, nestanoví-li zákon jiný procesní důsledek. O tom musí být podatel ve výzvě poučen.*
+
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [II.ÚS 218/06](https://nalus.usoud.cz/Search/GetText.aspx?sz=2-218-06_1) — nález, 17. 5. 2007
+  > „… povinnost stěžovatele uvedená v ustanovení § 42 odst. 3 občanského soudního řádu, tedy písemně doplnit elektronické podání do tří dnů, se nevztahuje na podání v elektronické podobě, jestliže je k němu připojen uznávaný elektronický podpis dle ustanovení § 11 odst. 1 zákona o elektronickém podpisu. … účelem této směrnice je tedy ulehčení použitelnosti elektronického podpisu a docílení jeho rovnocenného postavení s podpisem vlastnoručním"
 
 #### Bezformálnost úkonů a její meze (odst. 1)
 
@@ -1090,6 +1100,13 @@ Každý účastník a OZŘ **platí náklady, které vzniknou jemu nebo jeho zá
 > *(8) Jsou-li pro to důvody zvláštního zřetele hodné, může soud přiznat účastníkovi, který měl ve věci alespoň částečný úspěch, právo na náhradu nákladů řízení i v těch případech, kdy tento zákon stanoví, že žádný z účastníků nemá na náhradu nákladů řízení právo.*
 >
 > *(9) Při správě placení pohledávek státu vzniklých z důvodu práva na náhradu nákladů řízení vůči osobám uvedeným v odstavcích 4 a 6 ve výši státem placených nákladů řízení se postupuje podle daňového řádu. Tyto pohledávky vymáhá celní úřad.*
+
+**Judikatura (z místních zdrojů):**
+
+- *ÚS* [II.ÚS 2396/09](https://nalus.usoud.cz/Search/GetText.aspx?sz=2-2396-09_1) — nález, 13. 8. 2012
+  > „Ústavní soud je toho názoru, že v otázkách náhrady nákladů řízení je nutné vůči státu, resp. subjektům veřejného práva, postupovat v rámci řízení vedených před soudy dle zákona č. 99/1963 Sb., občanský soudní řád, … ale i v řízeních před správními soudy (v nich obzvlášť kvůli výslovnému znění ustanovení § 60 odst. 4 zákona č. 150/2002 Sb., soudní řád správní) nanejvýš obezřetně. … u statutárních měst a jejich městských částí lze presumovat existenci dostatečného materiálního a personálního vybavení a zabezpečení k tomu, aby byly schopny kvalifikovaně hájit svá rozhodnutí, práva a zájmy, aniž by musely využívat právní pomoci advokátů. Nebude-li jimi v příslušném řízení prokázán opak, nejsou náklady na zastoupení advokátem nákladem účelně vynaloženým"
+- *ÚS* [III.ÚS 2984/09](https://nalus.usoud.cz/Search/GetText.aspx?sz=3-2984-09_1) — nález, 23. 11. 2010
+  > „Lze uzavřít, že existuje tendence Nejvyššího správního soudu pojmout schopnost a povinnost správního orgánu hájit vlastní rozhodnutí před soudem jako integrální součást řádného výkonu státní správy, k němuž je takový správní úřad dostatečně vybaven, a proto nelze spravedlivě žádat na žalobci, aby hradil náklady vzniklé tím, že správní úřad udělil k zastupování plnou moc advokátovi. … Nelze totiž odhlédnout od další funkce, kterou povinnost náhrady nákladů řízení plní: Nutí žalobce, aby zodpovědně vážil, zda vůbec má v případném soudním řízení naději na úspěch …"
 
 #### Zásada úspěchu (odst. 1)
 
