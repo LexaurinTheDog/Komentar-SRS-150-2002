@@ -80,6 +80,42 @@ Odstavec 3 zakládá **zvláštní moderační legitimaci** v trestních správn
 
 > ⚠ Praktická vazba: aby soud mohl moderovat, musí žalobce **moderaci výslovně navrhnout v žalobě** (§ 78 odst. 2 in fine) a trest musí být uložen ve **zjevně nepřiměřené výši**. Pouhá nepřiměřenost nestačí — musí jít o nepřiměřenost *zjevnou*.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Ekologický spolek byl účastníkem správního řízení o povolení stavby (§ 70 zákona č. 114/1992 Sb., o ochraně přírody a krajiny). Stavební úřad povolení vydal a odvolací orgán je potvrdil. Spolek tvrdí, že nebyl řádně seznámen s podkladem rozhodnutí (biologickým posudkem) a nemohl se k němu vyjádřit. Sousedící vlastník pozemku zase tvrdí, že stavbou bude přímo dotčeno jeho vlastnické právo (osvit, hluk). Důkazy: správní spis (doklad o doručení podkladu spolku), protokoly z řízení, listina o vlastnictví souseda.
+
+**2. Právní otázka.** Podle kterého odstavce § 65 je každý z žalobců aktivně legitimován a v jakém rozsahu může napadnout zákonnost rozhodnutí?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 65 SŘS — žalobní legitimace dotčená (odst. 1), procesní (odst. 2), moderace trestu (odst. 3).
+- *Související ustanovení téhož zákona:* § 71 odst. 1 písm. d (žalobní body vymezují rozsah přezkumu), § 75 odst. 2 (přezkum v mezích bodů), § 34 (osoby zúčastněné), § 78 odst. 2 (hmotněprávní podmínky moderace).
+- *Související předpisy:* § 70 zákona č. 114/1992 Sb. (účast spolků), § 27 spr. ř. (účastenství).
+- *Judikatura:* rozšířený senát NSS — k žalobní legitimaci podle § 65 odst. 1 postačí žalobní tvrzení o zkrácení na právech; otázka existence práva je otázkou důvodnosti, nikoli přípustnosti. Odst. 2 je subsidiární k odst. 1 a otevírá přezkum jen v rozsahu procesních pochybení.
+
+**4. Subsumpce.** Soused: přímé dotčení hmotného vlastnického práva → legitimace dotčená podle odst. 1; může brojit proti věcné zákonnosti v plném rozsahu. Spolek: rozhodnutí nezasahuje jeho hmotná práva, ale byl účastníkem a tvrdí zkrácení na procesním právu (přístup k podkladu) s možným vlivem na zákonnost → legitimace procesní podle odst. 2; přezkum jen v rozsahu vytýkané procesní vady.
+
+**5. Řešení.** Oba žalobci jsou legitimováni, avšak v různém rozsahu. Soud nesmí žalobu spolku odmítnout pro nedostatek legitimace jen proto, že nemá hmotné právo — odst. 2 mu legitimaci dává. Procesní žalobce však neuspěje s námitkami čistě věcnými (např. nesprávné posouzení únosnosti záměru), nejde-li o procesní pochybení.
+
+**6. Varianty.** (a) Spolek nebyl účastníkem řízení → ztrácí i procesní legitimaci podle odst. 2 (ta náleží jen účastníku). (b) Předmětem je pokuta uložená sousedovi za přestupek → vedle zrušení může soused podle odst. 3 navrhnout moderaci (snížení/upuštění).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Spolek nemá hmotné právo, žalobu je nutno odmítnout." — Neutralizace: odst. 2 zakládá samostatnou procesní legitimaci účastníka nezávislou na hmotném právu; odmítnutí by bylo nezákonné.
+- *Protiargument:* „Rozhodnutí je objektivně nezákonné, tedy musí být zrušeno bez ohledu na to, koho se týká." — Neutralizace: správní soudnictví chrání subjektivní práva žalobce (§ 65), nikoli zákonnost samu (od toho § 66); nezasahuje-li nezákonnost právní sféru žalobce, žaloba se zamítne.
+- *Slabé místo:* hranice mezi „dotčenou" a „procesní" legitimací bývá v praxi neostrá; u osob na pomezí je vhodné tvrdit obojí (primárně odst. 1, podpůrně odst. 2).
+
+#### H. Praktický závěr
+
+Legitimace je otázkou přípustnosti opřenou o tvrzení; rozsah přezkumu se liší podle toho, zda jde o legitimaci dotčenou (plný věcný přezkum) nebo procesní (jen procesní vady).
+
+**Checklist (advokát / soud):**
+- [ ] Tvrdí žalobce zkrácení na svých veřejných subjektivních právech (odst. 1), nebo jen na procesních právech účastníka (odst. 2)?
+- [ ] Jde o „rozhodnutí" v materiálním smyslu (vč. blokačního závazného stanoviska)?
+- [ ] U procesní legitimace: mohla vada mít za následek nezákonné rozhodnutí?
+- [ ] U trestu: je v žalobě výslovně navržena moderace (odst. 3 ve vazbě na § 78/2)?
+
+**Typicky rozhodné důkazy / podklady:** napadené rozhodnutí, doklad o účastenství žalobce ve správním řízení, správní spis prokazující procesní postup, listiny o hmotném právu žalobce.
+
 ---
 
 ### § 66 — Zvláštní žalobní legitimace k ochraně veřejného zájmu
@@ -127,6 +163,42 @@ Odstavce 5 a 6 brání **zneužití** veřejnožalobní legitimace k opakovaném
 - **Odst. 5 (res iudicata právních důvodů):** žaloba ve veřejném zájmu je **nepřípustná**, pokud v ní uplatněné *právní důvody* byly v téže věci uplatněny v jiné žalobě, kterou už soud **zamítl**. Veřejný žalobce nemůže „obnovovat" prohranou věc týmiž argumenty.
 - **Odst. 6 (litispendence / priorita):** žaloba je nepřípustná, pokud již žalobu v téže věci **ze stejných právních důvodů podal někdo jiný**. Tím se zabraňuje paralelnímu vedení více řízení o totožné věci ze stejných důvodů.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Krajský úřad vydal v přezkumném řízení rozhodnutí, jímž zrušil povolení k provozu zařízení. Účastník proti němu nepodal včas žalobu (zmeškal lhůtu). Nejvyšší státní zástupce nabude přesvědčení, že rozhodnutí je v rozporu se zákonem a že na jeho odklizení je závažný veřejný zájem, a do tří let od právní moci podá žalobu podle § 66 odst. 2. Současně se ukáže, že v téže věci ze stejných právních důvodů již podal žalobu jiný účastník. Důkazy: napadené rozhodnutí, doklad o jeho právní moci, podání nejvyššího státního zástupce, spis o dříve podané žalobě.
+
+**2. Právní otázka.** Je žaloba nejvyššího státního zástupce přípustná, je-li v téže věci ze stejných důvodů již vedeno jiné řízení (odst. 6), a přezkoumává soud existenci závažného veřejného zájmu?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 66 SŘS — okruh veřejnožalobních subjektů, podmínky „shledá"/„prokáže", zákaz duplicit (odst. 5, 6).
+- *Související ustanovení téhož zákona:* § 65 (subjektivní legitimace — odlišný typ), § 72 odst. 2 (delší — tříletá — lhůta), § 46 odst. 1 (odmítnutí nepřípustné žaloby).
+- *Související předpisy:* zákon o státním zastupitelství, zákon o veřejném ochránci práv (č. 349/1999 Sb.).
+- *Judikatura:* NSS 9 As 8/2009 — úvaha, zda je dán veřejný zájem podle § 66 odst. 2, nepodléhá přezkumu správních soudů; soud nehodnotí, zda byla existence veřejného zájmu v žalobě dostatečně odůvodněna.
+
+**4. Subsumpce.** Nejvyšší státní zástupce patří do taxativního okruhu odst. 2; veřejný zájem „shledá" (postačí jeho uvážení, soud jej nepřezkoumává). Lhůta tří let (§ 72 odst. 2) je zachována. Podmínka přípustnosti odst. 6 však není splněna — jiný žalobce již v téže věci ze stejných právních důvodů žalobu podal.
+
+**5. Řešení.** Ačkoli existenci veřejného zájmu soud nezkoumá, žaloba je nepřípustná podle odst. 6 (litispendence/priorita) a soud ji odmítne. Kdyby dříve podaná žaloba byla založena na *jiných* právních důvodech, překážka odst. 6 by nenastala.
+
+**6. Varianty.** (a) Žalobu podává veřejný ochránce práv (odst. 3) — musí závažný veřejný zájem *prokázat*; neunese-li toto břemeno, žaloba je nepřípustná. (b) Dřívější žaloba byla soudem zamítnuta a nejvyšší státní zástupce uplatňuje tytéž právní důvody → nepřípustnost podle odst. 5 (res iudicata právních důvodů).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Soud má posoudit, zda veřejný zájem skutečně existuje." — Neutralizace: u nejvyššího státního zástupce (odst. 2) jde o uvážení nepodléhající soudnímu přezkumu (NSS 9 As 8/2009); jinak je tomu u ochránce (odst. 3 — „prokáže").
+- *Protiargument:* „Veřejný žalobce může napravit i prohranou věc." — Neutralizace: odst. 5 brání opakování týchž právních důvodů po zamítavém rozsudku.
+- *Slabé místo:* posouzení totožnosti „právních důvodů" (odst. 5, 6) může být sporné — je třeba pečlivě porovnat skutkově-právní vymezení obou žalob.
+
+#### H. Praktický závěr
+
+§ 66 zakládá výjimečnou žalobu ve veřejném zájmu pro taxativní okruh subjektů; klíčové je odlišit „shledá" (NSZ — uvážení) od „prokáže" (ochránce) a ohlídat zákaz duplicit.
+
+**Checklist (veřejný žalobce / soud):**
+- [ ] Patří žalobce do taxativního okruhu odst. 1–4?
+- [ ] NSZ veřejný zájem „shledal", ochránce jej „prokázal"?
+- [ ] Není věc blokována dřívější zamítnutou žalobou týchž právních důvodů (odst. 5)?
+- [ ] Nepodal již žalobu v téže věci ze stejných důvodů někdo jiný (odst. 6)?
+
+**Typicky rozhodné důkazy / podklady:** napadené rozhodnutí, doklad o postavení žalobce, odůvodnění veřejného zájmu (zejm. u ochránce), spisy o dříve podaných/zamítnutých žalobách v téže věci.
+
 ---
 
 ### § 67 — Žaloby ve věcech samosprávy
@@ -149,6 +221,42 @@ Toto ustanovení rozšiřuje **přiměřené použití** celého dílu na dvě s
 - **písm. b)** — **orgán územního samosprávného celku** může bránit svou existenci žalobou proti **rozhodnutí o rozpuštění zastupitelstva**.
 
 Slovo „**přiměřeně**" znamená, že se ustanovení dílu (lhůty, náležitosti, přezkum) použijí s ohledem na **specifickou povahu** těchto věcí, v nichž nejde o ochranu individuálních veřejných subjektivních práv, nýbrž o **střet mezi státním dozorem a ústavně chráněnou samosprávou** (čl. 8, čl. 100 a násl. Ústavy).
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Ministerstvo vnitra rozhodlo o rozpuštění zastupitelstva obce, neboť obec po stanovenou dobu nesvolala zasedání a neplnila své funkce. Obec (její orgán) chce rozhodnutí napadnout žalobou. V jiné věci krajský úřad v rámci dozoru nad samostatnou působností shledal nezákonné usnesení rady obce a hodlá je napadnout žalobou. Důkazy: rozhodnutí o rozpuštění, dozorová výzva a vyjádření obce, napadené usnesení/opatření orgánu obce.
+
+**2. Právní otázka.** Použijí se na tyto žaloby ustanovení dílu o žalobě proti rozhodnutí a v jakém rozsahu (význam slova „přiměřeně")?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 67 SŘS — přiměřené použití dílu na žalobu správního úřadu proti usnesení/opatření orgánu ÚSC v samostatné působnosti (písm. a) a žalobu orgánu ÚSC proti rozhodnutí o rozpuštění zastupitelstva (písm. b).
+- *Související ustanovení téhož zákona:* § 65–78 (přiměřeně), § 71–72 (náležitosti, lhůty).
+- *Související předpisy:* zákon č. 128/2000 Sb., o obcích, a zákon č. 129/2000 Sb., o krajích (dozor nad samostatnou působností, rozpuštění zastupitelstva); čl. 8, 100 a násl. Ústavy (právo na samosprávu).
+- *Judikatura:* obecně přijímaný závěr, že v těchto věcech soud poměřuje státní dozor proti ústavně chráněné samosprávě a šetří podstatu práva na samosprávu.
+
+**4. Subsumpce.** Žaloba krajského úřadu proti usnesení rady → písm. a; žaloba obce proti rozhodnutí o rozpuštění → písm. b. V obou se přiměřeně užijí lhůty, náležitosti i přezkumný rámec dílu, modifikované specifickou (nikoli individuálně-subjektivní) povahou věci.
+
+**5. Řešení.** Soud žaloby projedná podle dílu o žalobě proti rozhodnutí s ohledem na ústavní rozměr — předmětem není ochrana individuálního práva, nýbrž řešení střetu dozoru a samosprávy. Přiměřenost znamená, že některé prvky (např. koncepce „zkrácení na právech") se uplatní jen modifikovaně.
+
+**6. Varianty.** (a) Zvláštní zákon stanoví pro dozorovou žalobu vlastní lhůtu → použije se speciální lhůta, nikoli obecná § 72. (b) Předmětem je opatření v *přenesené* působnosti → nejde o případ § 67 (ten dopadá na samostatnou působnost / rozpuštění zastupitelstva).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Ustanovení dílu se použijí beze zbytku jako u běžné žaloby." — Neutralizace: zákon výslovně říká „přiměřeně" — část pravidel se modifikuje s ohledem na ústavní povahu věci.
+- *Protiargument:* „Obec nemá veřejné subjektivní právo, tedy nemá legitimaci." — Neutralizace: legitimace zde plyne přímo z § 67 písm. b a zvláštního zákona, nikoli z § 65.
+- *Slabé místo:* rozsah „přiměřenosti" není v zákoně blíže určen a vyžaduje výklad případ od případu, opřený o ústavní ochranu samosprávy.
+
+#### H. Praktický závěr
+
+§ 67 otevírá soudní cestu ve dvou dozorových situacích mezi státem a samosprávou; aplikuje se zbytek dílu, avšak jen „přiměřeně" a s respektem k čl. 100 a násl. Ústavy.
+
+**Checklist (správní úřad / orgán ÚSC / soud):**
+- [ ] Jde o usnesení/opatření v *samostatné* působnosti (písm. a), nebo o rozhodnutí o rozpuštění zastupitelstva (písm. b)?
+- [ ] Svěřuje legitimaci výslovně zvláštní zákon?
+- [ ] Stanoví zvláštní zákon vlastní (speciální) lhůtu a náležitosti?
+- [ ] Která ustanovení dílu se uplatní jen modifikovaně („přiměřeně")?
+
+**Typicky rozhodné důkazy / podklady:** napadené usnesení/opatření či rozhodnutí o rozpuštění, dozorové podklady, doklady o průběhu samostatné působnosti, předchozí výzvy k nápravě.
 
 ---
 
@@ -202,6 +310,42 @@ Je-li **jediným** důvodem žaloby tvrzená **nicotnost** rozhodnutí, je žalo
 
 Žaloba je nepřípustná, domáhá-li se přezkumu rozhodnutí **vyloučeného z přezkumu** podle SŘS nebo zvláštního zákona — odkaz na kompetenční výluky § 70 (viz dále) a na výluky obsažené ve zvláštních zákonech.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Adresát rozhodnutí prvostupňového správního orgánu (např. o uložení pokuty) byl s rozhodnutím nespokojen, ale odvolání nepodal, ač je zákon připouštěl. Po marném uplynutí odvolací lhůty podal rovnou žalobu ke krajskému soudu. V jiné variantě žalobce namítá pouze nicotnost rozhodnutí, kterou však ve správním řízení nikdy nevznesl. Důkazy: napadené rozhodnutí s doložkou právní moci, správní spis (absence odvolání), text žaloby.
+
+**2. Právní otázka.** Je žaloba přípustná, nevyčerpal-li žalobce řádné opravné prostředky (písm. a), resp. opírá-li ji výlučně o nicotnost neuplatněnou ve správním řízení (písm. c)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 68 SŘS — důvody nepřípustnosti žaloby (a–e), zejm. zásada subsidiarity (písm. a) a tvrzená nicotnost jako jediný důvod (písm. c).
+- *Související ustanovení téhož zákona:* § 5 (subsidiarita soudní ochrany), § 72 odst. 1 (lhůta běží od konečného rozhodnutí), § 76 odst. 2 (nicotnost ex offo), § 70 (kompetenční výluky — vazba na písm. e), § 46 odst. 1 písm. d (odmítnutí).
+- *Související předpisy:* § 81 a násl. spr. ř. (odvolání), § 77 spr. ř. (nicotnost), § 82 odst. 1 spr. ř. (odvolání jen proti odůvodnění), zákon č. 131/2002 Sb. (zvláštní senát — povaha věci u písm. b).
+- *Judikatura:* NSS 3 As 77/2013 — náprava nicotnosti až v řízení o žalobě podané výhradně kvůli nicotnosti by odporovala zásadě subsidiarity soudního přezkumu.
+
+**4. Subsumpce.** Adresát měl k dispozici odvolání, ale nevyužil je → nevyčerpal řádné opravné prostředky (písm. a), žaloba je nepřípustná (nejde-li o výjimku — rozhodnutí změněné k újmě k opravnému prostředku jiného). U druhé varianty je jediným důvodem nicotnost, kterou žalobce ve správním řízení neuplatnil → nepřípustnost podle písm. c.
+
+**5. Řešení.** Soud žalobu v obou případech odmítne (§ 46 odst. 1 SŘS) pro nepřípustnost. Soudní ochrana je subsidiární — žalobce musí dát správní soustavě příležitost k nápravě (odvoláním, resp. návrhem na vyslovení nicotnosti). Jiná situace by nastala, kdyby žalobce vedle nicotnosti namítal i nezákonnost — pak by žaloba byla přípustná a nicotností by se soud zabýval ex offo (§ 76 odst. 2).
+
+**6. Varianty.** (a) Rozhodnutí bylo k újmě žalobce změněno až k odvolání *jiného* účastníka → výjimka, žaloba je přípustná i bez vlastního odvolání. (b) Žaloba směřuje jen proti odůvodnění (nikoli výroku) → nepřípustnost podle písm. d.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Vyčerpání zahrnuje i mimořádné opravné prostředky (obnova, přezkum)." — Neutralizace: vyčerpat je třeba jen *řádné* opravné prostředky, které zákon připouští; mimořádné se nevyžadují.
+- *Protiargument:* „Nicotnost je tak závažná, že ji lze namítnout vždy bez ohledu na předchozí řízení." — Neutralizace: je-li nicotnost *jediným* důvodem a nebyla uplatněna ve správním řízení, žaloba je nepřípustná (písm. c); jinak je tomu při souběhu s námitkou nezákonnosti.
+- *Slabé místo:* hranice mezi soukromoprávní a veřejnoprávní věcí (písm. b) bývá sporná — v krajním případě rozhoduje zvláštní senát podle zák. č. 131/2002 Sb.
+
+#### H. Praktický závěr
+
+Před podáním žaloby je nutné vyčerpat řádné opravné prostředky a u nicotnosti ji uplatnit již ve správním řízení (není-li spojena s námitkou nezákonnosti).
+
+**Checklist (advokát / soud):**
+- [ ] Vyčerpal žalobce řádné opravné prostředky (odvolání/rozklad), připouští-li je zákon?
+- [ ] Nejde o soukromoprávní věc (písm. b — patří do civilního soudnictví)?
+- [ ] Je-li jediným důvodem nicotnost, byla uplatněna již ve správním řízení (písm. c)?
+- [ ] Nesměřuje žaloba jen proti důvodům (písm. d) či proti rozhodnutí vyloučenému z přezkumu (písm. e — § 70)?
+
+**Typicky rozhodné důkazy / podklady:** napadené rozhodnutí s doložkou právní moci, správní spis prokazující (ne)podání odvolání, podání ve správním řízení namítající nicotnost, text žaloby (rozsah napadení).
+
 ---
 
 ### § 69 — Účastníci řízení
@@ -220,6 +364,42 @@ Je-li **jediným** důvodem žaloby tvrzená **nicotnost** rozhodnutí, je žalo
 - **Přechod působnosti.** Zanikl-li orgán nebo přešla-li jeho působnost na jiný orgán (typicky při reorganizaci veřejné správy), je žalovaným **nástupnický orgán**.
 
 Vedle žalobce a žalovaného může být v řízení i **osoba zúčastněná na řízení** (§ 34 SŘS — osoby přímo dotčené rozhodnutím, které nejsou účastníky; viz obecná část).
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Prvostupňový stavební úřad vydal rozhodnutí, proti němuž se účastník odvolal; o odvolání rozhodl krajský úřad (odvolací orgán). Účastník však v žalobě označil jako žalovaného *prvostupňový* stavební úřad. Mezitím proběhla reorganizace a působnost odvolacího orgánu přešla na jiný úřad. Důkazy: prvostupňové i odvolací rozhodnutí, zákonné vymezení příslušnosti, předpis o přechodu působnosti.
+
+**2. Právní otázka.** Kdo je v řízení žalovaným a má nesprávné označení žalovaného žalobcem za následek odmítnutí žaloby?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 69 SŘS — žalovaným je orgán, který rozhodl v posledním stupni, popř. orgán, na nějž přešla jeho působnost.
+- *Související ustanovení téhož zákona:* § 33 (účastníci), § 34 (osoby zúčastněné), § 68 písm. a (subsidiarita — vyčerpání odvolání), § 74 (doručení žalovanému).
+- *Související předpisy:* spr. ř. (instanční postup, příslušnost).
+- *Judikatura:* ustálený závěr, že pasivní legitimaci určuje zákon, nikoli žalobce; nesprávné označení žalovaného nevede bez dalšího k odmítnutí žaloby — soud jedná s tím, kdo je žalovaným ze zákona.
+
+**4. Subsumpce.** O odvolání rozhodl krajský úřad → ten je orgánem, který rozhodl v posledním stupni, tedy žalovaným ex lege. Přešla-li jeho působnost na nástupnický orgán, je žalovaným nástupce. Označení prvostupňového úřadu žalobcem je nepřesnost, nikoli vada vedoucí k odmítnutí.
+
+**5. Řešení.** Soud jedná jako s žalovaným s tím, kdo je jím podle zákona (krajský úřad, resp. jeho nástupce), bez ohledu na chybné označení v žalobě. Pasivní legitimace je dána ex lege. Vedle účastníků mohou být do řízení přibrány osoby zúčastněné (§ 34).
+
+**6. Varianty.** (a) Orgán beze zbytku zanikl bez nástupce → je třeba podle zvláštních předpisů určit, na koho působnost přešla; bez pasivně legitimovaného subjektu nelze řízení vést. (b) V posledním stupni rozhodl ústřední správní úřad (ministr o rozkladu) → žalovaným je ministerstvo, nikoli ministr jako osoba.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Žalobce označil nesprávného žalovaného, žaloba musí být odmítnuta." — Neutralizace: pasivní legitimace je dána zákonem; soud jedná se zákonným žalovaným, vada označení sama o sobě k odmítnutí nevede.
+- *Protiargument:* „Žalovaným má být prvostupňový orgán, který věc fakticky rozhodl." — Neutralizace: žalovaným je orgán *posledního stupně* (typicky odvolací), neboť právě jeho rozhodnutí je předmětem přezkumu.
+- *Slabé místo:* při složitých přechodech působnosti (reorganizace) může být určení nástupnického orgánu obtížné a vyžaduje analýzu přechodných ustanovení.
+
+#### H. Praktický závěr
+
+Žalovaným je vždy orgán, který rozhodl v posledním stupni (nebo jeho nástupce); pasivní legitimaci určuje zákon, nikoli žalobce.
+
+**Checklist (advokát / soud):**
+- [ ] Který orgán rozhodl v posledním stupni (typicky odvolací)?
+- [ ] Nepřešla jeho působnost na jiný (nástupnický) orgán?
+- [ ] Je žalovaným označen správně — a pokud ne, brání to projednání? (zpravidla ne)
+- [ ] Mají být do řízení přibrány osoby zúčastněné (§ 34)?
+
+**Typicky rozhodné důkazy / podklady:** prvostupňové a odvolací rozhodnutí, předpisy o příslušnosti a o přechodu působnosti, doklad o doručení rozhodnutí žalobci.
 
 ---
 
@@ -266,6 +446,44 @@ Zatímco § 65 určuje, *kdo* a *proti čemu* může žalovat (pozitivní vymeze
 > ⚠ Výluky d) a e) je nutno vykládat **restriktivně**. Klauzule „*pokud sama o sobě neznamenají právní překážku výkonu povolání...*" je projevem **ústavně konformního výkladu** — výluka se neuplatní tam, kde úkon ve svém důsledku brání člověku ve výkonu povolání či podnikání, neboť tehdy zasahuje do základních práv a soudní ochrana být musí (čl. 36 odst. 2 Listiny: z pravomoci soudu nesmí být vyloučeno přezkoumání rozhodnutí týkajících se základních práv a svobod).
 
 **Předběžná povaha (písm. b)** — podle ustálené judikatury rozšířeného senátu NSS musí úkon předběžné povahy splňovat tři podmínky („test předběžnosti"): musí být **časově podmíněn** existencí rozhodnutí konečného, k němuž se upíná, musí ho **obsahově předjímat** v tom smyslu, že konečné rozhodnutí o předběžně upravené otázce rozhodne s konečnou platností, a předběžnému úkonu musí konečné rozhodnutí **skutečně následovat**. Smyslem výluky je, aby se předběžné otázky přezkoumávaly *spolu s* rozhodnutím konečným, nikoli samostatně a opakovaně.
+
+---
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Posudkový orgán vydal úkon závisející výlučně na posouzení zdravotního stavu osoby; tento úkon však ve svém důsledku znamená právní překážku výkonu povolání žadatele (např. faktické znemožnění výkonu profese, na niž je zdravotní způsobilost zákonnou podmínkou). Orgán odmítá soudní přezkum s odkazem na § 70 písm. d. Důkazy: napadený úkon, předpis stanovící zdravotní způsobilost jako podmínku povolání, doklad o dopadu úkonu na výkon profese.
+
+**2. Právní otázka.** Vztahuje se kompetenční výluka § 70 písm. d i na úkon, který sám o sobě znamená právní překážku výkonu povolání, a jak působí čl. 36 odst. 2 Listiny?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 70 SŘS — kompetenční výluky (a–f), zejm. písm. d (zdravotní/technický stav) a klauzule „pokud sama o sobě neznamenají právní překážku výkonu povolání".
+- *Související ustanovení téhož zákona:* § 65 (pozitivní vymezení), § 68 písm. e (nepřípustnost u vyloučených rozhodnutí), § 46 odst. 1 (odmítnutí).
+- *Související předpisy:* čl. 36 odst. 2 Listiny — z pravomoci soudu nesmí být vyloučeno přezkoumání rozhodnutí týkajících se základních práv a svobod.
+- *Judikatura:* ÚS Pl.ÚS 15/12 — soudní přezkum lze vyloučit (čl. 36 odst. 2 věta první), avšak nikoli u rozhodnutí týkajících se základních práv (věta druhá); vyloučení přezkumu takového rozhodnutí by bylo protiústavní. Test předběžnosti (písm. b) rozšířeného senátu NSS — časová podmíněnost, obsahové předjímání a skutečné následování konečného rozhodnutí.
+
+**4. Subsumpce.** Úkon sice závisí výlučně na zdravotním stavu (formálně by spadal pod písm. d), avšak *sám o sobě* znamená právní překážku výkonu povolání → klauzule výluku vylučuje. Současně se dotýká základního práva (svobodná volba povolání), takže ústavně konformní výklad (čl. 36/2 Listiny) přezkum vyžaduje.
+
+**5. Řešení.** Výluka písm. d se neuplatní; žaloba je přípustná a soud úkon věcně přezkoumá. Výluky d) a e) je nutno vykládat *restriktivně* — kdekoli úkon brání výkonu povolání či podnikání, soudní ochrana být musí.
+
+**6. Varianty.** (a) Úkon zdravotní stav posuzuje, ale *nemá* za následek právní překážku výkonu povolání → výluka písm. d se uplatní, žaloba je nepřípustná. (b) Jde o úkon předběžné povahy → posoudit testem předběžnosti; je-li splněn, přezkum proběhne až spolu s rozhodnutím konečným (písm. b).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Úkon závisí na zdravotním stavu, tedy je z přezkumu vyloučen podle písm. d." — Neutralizace: klauzule „pokud sama o sobě neznamenají právní překážku" výluku vylučuje, znamená-li úkon právní překážku výkonu povolání.
+- *Protiargument:* „Zákonodárce může soudní přezkum vyloučit libovolně." — Neutralizace: čl. 36 odst. 2 věta druhá Listiny zapovídá vyloučit přezkum rozhodnutí týkajících se základních práv (ÚS Pl.ÚS 15/12).
+- *Slabé místo:* posouzení, zda úkon je „předběžné povahy" (písm. b), vyžaduje pečlivou aplikaci tříprvkového testu; nesprávné posouzení vede buď k nezákonnému odmítnutí, nebo k předčasnému přezkumu.
+
+#### H. Praktický závěr
+
+§ 70 negativně vymezuje, co soud nepřezkoumává; výluky d) a e) je nutno vykládat restriktivně a ustoupit ústavně konformnímu výkladu tam, kde jde o základní práva.
+
+**Checklist (advokát / soud):**
+- [ ] Spadá napadený úkon pod některou z výluk a–f?
+- [ ] U písm. d/e: znamená úkon *sám o sobě* právní překážku výkonu povolání? (pak výluka neplatí)
+- [ ] U písm. b: je splněn tříprvkový test předběžnosti?
+- [ ] Dotýká se úkon základních práv (čl. 36/2 Listiny — přezkum musí být zachován)?
+
+**Typicky rozhodné důkazy / podklady:** napadený úkon, předpisy stanovící podmínku zdravotní/odborné způsobilosti, doklad o dopadu úkonu na výkon povolání/podnikání, případně konečné rozhodnutí (u písm. b).
 
 ---
 
@@ -346,6 +564,44 @@ K žalobě žalobce připojí **opis napadeného rozhodnutí** a **opis prvostup
 
 ---
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Žalobce podal v poslední den dvouměsíční lhůty žalobu obsahující jediný stručný žalobní bod („rozhodnutí je nezákonné, orgán nesprávně posoudil důkazy"). O tři týdny později (již po uplynutí lhůty) doplnil obsáhlé podání s několika *novými* námitkami (např. nepříslušnost orgánu, prekluze). Důkazy: žaloba s datem podání, doklad o oznámení rozhodnutí (počátek lhůty), doplňující podání s datem.
+
+**2. Právní otázka.** Lze po uplynutí dvouměsíční lhůty rozšířit žalobu o nové žalobní body a je původní paušální tvrzení projednatelným žalobním bodem?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 71 SŘS — náležitosti žaloby (odst. 1), žalobní body (písm. d), koncentrace (odst. 2).
+- *Související ustanovení téhož zákona:* § 37 odst. 2 a 3 (obecné náležitosti podání), § 72 odst. 1 (dvouměsíční lhůta vymezující koncentraci), § 75 odst. 2 (přezkum v mezích bodů; ex offo nicotnost/nepřezkoumatelnost/prekluze), § 46 (odmítnutí pro chybějící body).
+- *Související předpisy:* § 82 odst. 2 spr. ř. (náležitosti odvolání — srovnání).
+- *Judikatura:* rozšířený senát NSS — žalobní bod musí být dostatečně konkrétní (skutkový + právní důvod), paušální tvrzení nestačí; současně nelze žaloby posuzovat přepjatě formalisticky. NSS 6 As 174/2014 — substancovanost žalobních bodů je významná i pro žalovaného (rovnost zbraní).
+
+**4. Subsumpce.** Původní bod je na hranici projednatelnosti — „nesprávné posouzení důkazů" je konkrétnější než pouhé „je nezákonné", ale velmi obecné; lze-li z kontextu seznat vytýkané pochybení, je projednatelný. Nově doplněné námitky (nepříslušnost, prekluze) jsou *nové žalobní body* uplatněné po lhůtě → koncentrace (odst. 2) je vylučuje.
+
+**5. Řešení.** K novým žalobním bodům uplatněným po uplynutí lhůty soud *nepřihlíží* (opožděné). K prekluzi však soud přihlíží i ex offo (§ 75 odst. 2) — ač jako žalobní bod je opožděná, jako vada zkoumaná z úřední povinnosti může být zohledněna. Argumentaci k *včas* vznesenému bodu (posouzení důkazů) lze prohlubovat i po lhůtě.
+
+**6. Varianty.** (a) Žaloba neobsahuje *žádný* žalobní bod a lhůta marně uplynula → soud žalobu odmítne (chybí podmínka řízení). (b) Doplnění je jen *novou argumentací* k již vznesenému bodu (nikoli novou námitkou) → přípustné i po lhůtě.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Nový argument je totéž co nový žalobní bod, soud k němu nesmí přihlížet." — Neutralizace: je třeba odlišit *bod* (podléhá koncentraci) od *argumentace* k němu (lze rozvíjet i po lhůtě).
+- *Protiargument:* „Žalobní bod je nedostatečný a žalobu nutno odmítnout pro formální vady." — Neutralizace: judikatura odmítá přepjatý formalismus; lze-li z celkového obsahu seznat vytýkané pochybení, je bod projednatelný.
+- *Slabé místo:* hranice mezi novým bodem a pouhým prohloubením argumentace bývá sporná — je vhodné vznést všechny námitky výslovně už v žalobní lhůtě.
+
+#### H. Praktický závěr
+
+Všechny žalobní body (každý = skutkový + právní důvod) musí být uplatněny ve dvouměsíční lhůtě (§ 72); po jejím uplynutí lze body jen omezovat a argumentaci prohlubovat, nikoli vznášet nové námitky.
+
+**Checklist (advokát / soud):**
+- [ ] Obsahuje žaloba všech 6 náležitostí odst. 1 (vč. dne oznámení a návrhu petitu)?
+- [ ] Je každý žalobní bod konkrétní (skutkový + právní důvod), nikoli paušální?
+- [ ] Jsou *všechny* námitky uplatněny ve lhůtě (koncentrace)?
+- [ ] Jde u pozdějšího podání o nový *bod* (opožděný), nebo jen o *argumentaci* (přípustnou)?
+
+**Typicky rozhodné důkazy / podklady:** text žaloby a jejích doplnění s daty, doklad o dni oznámení napadeného rozhodnutí (počátek lhůty), opis napadeného a prvostupňového rozhodnutí.
+
+---
+
 ## Lhůty a odkladný účinek (§ 72–74)
 
 ### § 72 — Lhůta pro podání žaloby
@@ -397,6 +653,42 @@ Pojistka proti ztrátě práva v důsledku **omylu o tom, který soud je přísl
 Toto je jedno z **nejtvrdších** ustanovení SŘS a zároveň zásadní rozdíl oproti správnímu řádu (kde lze zmeškání úkonu prominout dle § 41 spr. ř.). **Zmeškání žalobní lhůty NELZE prominout** — bez ohledu na důvody, vážnost překážky, nemoc, vyšší moc či pochybení zástupce.
 
 > ⚠ KRITICKÉ pro praxi: dvouměsíční lhůta je **prekluzivní** a **neprominutelná**. Marným uplynutím lhůty právo na soudní přezkum **zaniká** a soud opožděnou žalobu **odmítne** (§ 46 odst. 1 písm. b SŘS). Neexistuje žádné navrácení v předešlý stav. Lhůtu je proto třeba hlídat s mimořádnou pečlivostí; jediným „zmírněním" je velkorysejší výklad počátku běhu lhůty (vady doručení, neoznámení rozhodnutí), nikoli prominutí jejího zmeškání.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Odvolací orgán potvrdil rozhodnutí dne 10. března, písemné vyhotovení bylo žalobci doručeno 15. března. Žalobce vážně onemocněl a žalobu podal k poštovní přepravě až 20. května (tedy po uplynutí dvouměsíční lhůty, jejíž konec připadal na 15. května). Současně v jiné variantě civilní soud zastavil řízení s tím, že věc patří do správního soudnictví. Důkazy: doklad o doručení rozhodnutí (15. 3.), podací lístek/doklad o odeslání žaloby, lékařská zpráva, usnesení civilního soudu o zastavení řízení.
+
+**2. Právní otázka.** Lze zmeškání dvouměsíční lhůty pro nemoc prominout a jak působí pravidlo o zachování lhůty při omylu o pravomoci soudu (odst. 3)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 72 SŘS — dvouměsíční lhůta (odst. 1), zvláštní lhůty u veřejnožalobních žalob (odst. 2), zachování lhůty při zastavení civilního řízení (odst. 3), neprominutelnost (odst. 4).
+- *Související ustanovení téhož zákona:* § 40 (počítání lhůt), § 71 odst. 2 (koncentrace ve vazbě na lhůtu), § 46 odst. 1 písm. b (odmítnutí opožděné žaloby), § 66 (subjekty s tříletou lhůtou dle odst. 2).
+- *Související předpisy:* § 41 spr. ř. (prominutí zmeškání úkonu — *kontrast*, ve správním soudnictví neplatí); část pátá OSŘ.
+- *Judikatura:* ustálený závěr, že lhůta je prekluzivní a neprominutelná; jediným zmírněním je velkorysejší výklad *počátku* běhu lhůty (vady doručení, neoznámení).
+
+**4. Subsumpce.** Lhůta běžela od 15. března a skončila 15. května; žaloba podaná 20. května je *opožděná*. Nemoc je sice vážnou překážkou, avšak odst. 4 prominutí *vylučuje absolutně*. V druhé variantě je splněna fikce odst. 3 — žaloba se považuje za podanou dnem, kdy došla civilnímu soudu.
+
+**5. Řešení.** Opožděnou žalobu soud odmítne (§ 46 odst. 1 písm. b); navrácení v předešlý stav neexistuje. V situaci odst. 3 (omyl o pravomoci) je naopak právo zachováno: do jednoho měsíce od právní moci usnesení o zastavení lze podat správní žalobu s fikcí zachování lhůty.
+
+**6. Varianty.** (a) Vada doručení — rozhodnutí nebylo řádně doručeno → lhůta vůbec nezačala běžet, žaloba není opožděná (zmírnění přes počátek běhu, nikoli prominutí). (b) Žalobcem je nejvyšší státní zástupce podle § 66 odst. 2 → platí tříletá lhůta odst. 2, nikoli dvouměsíční.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Vážná nemoc / vyšší moc musí umožnit prominutí zmeškání." — Neutralizace: odst. 4 prominutí vylučuje *bezvýjimečně*; na rozdíl od § 41 spr. ř. zde navrácení v předešlý stav neexistuje.
+- *Protiargument:* „Žaloba podaná u civilního soudu je pro správní soudnictví bez účinku." — Neutralizace: odst. 3 zakládá fikci zachování lhůty — žaloba se považuje za podanou dnem, kdy došla civilnímu soudu (při dodržení měsíční lhůty od zastavení).
+- *Slabé místo:* jediným reálným prostorem obrany je zpochybnění *počátku* běhu lhůty (vady doručení/neoznámení); to je nutné doložit, nikoli jen tvrdit.
+
+#### H. Praktický závěr
+
+Dvouměsíční lhůta je prekluzivní a neprominutelná; je nutné ji hlídat s mimořádnou pečlivostí a ověřit, zda zvláštní zákon nestanoví lhůtu kratší.
+
+**Checklist (advokát / soud):**
+- [ ] Kdy bylo rozhodnutí žalobci oznámeno (počátek běhu lhůty)?
+- [ ] Nestanoví zvláštní zákon *kratší* lhůtu (azyl, volby, stavební věci)?
+- [ ] Byla žaloba podána/odeslána nejpozději poslední den lhůty (§ 40)?
+- [ ] Nejde o situaci odst. 3 (zachování lhůty po zastavení civilního řízení) nebo o vadu doručení (počátek běhu)?
+
+**Typicky rozhodné důkazy / podklady:** doklad o doručení napadeného rozhodnutí, podací lístek / doklad o odeslání žaloby, případně usnesení civilního soudu o zastavení řízení, doklady o vadách doručení.
 
 ---
 
@@ -457,6 +749,42 @@ Usnesení o přiznání odkladného účinku může soud **i bez návrhu zrušit
 
 > Vztah k zákazu předběžnosti rozhodnutí: institut odkladného účinku slouží jako **provizorní ochrana** žalobce po dobu řízení — vedle něj zná SŘS i obecné **předběžné opatření** (§ 38), které lze využít tam, kde odkladný účinek nepostačuje (např. nutno uložit aktivní povinnost).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Správní orgán uložil podnikateli pokutu a vyslovil zákaz určité činnosti; rozhodnutí je vykonatelné. Podnikatel podal žalobu a navrhl přiznání odkladného účinku s tím, že okamžitý výkon (zastavení provozu) by jej ekonomicky zlikvidoval, zatímco odklad nikomu jinému újmu nezpůsobí a není v rozporu s veřejným zájmem. Důkazy: napadené rozhodnutí, účetní/ekonomické podklady k hrozící újmě, vyjádření žalovaného, podklady k případnému dotčenému veřejnému zájmu.
+
+**2. Právní otázka.** Jsou splněny tři kumulativní podmínky pro přiznání odkladného účinku a od kterého okamžiku odklad působí?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 73 SŘS — žaloba odkladný účinek nemá (odst. 1); přiznání na návrh (odst. 2 — test); účinky (odst. 3); lhůta a odůvodnění (odst. 4); zrušení (odst. 5).
+- *Související ustanovení téhož zákona:* § 38 (předběžné opatření — alternativní nástroj), § 74 (vyjádření žalovaného), § 72 (žaloba proti pravomocnému rozhodnutí).
+- *Související předpisy:* § 85 odst. 1 spr. ř. (odvolání zpravidla odkladný účinek má — *kontrast*).
+- *Judikatura:* NSS 9 Afs 157/2024 — smyslem odkladného účinku je „zmrazení stavu" po dobu řízení; přiznání odkladného účinku nemůže zpětně ovlivnit, co nastalo ještě před vydáním usnesení o jeho přiznání.
+
+**4. Subsumpce.** (1) Nepoměrně větší újma žalobci — likvidační ekonomický dopad → doložen účetními podklady. (2) Poměřování s újmou jiných osob — odklad nikomu nezpůsobí významnou újmu. (3) Soulad s důležitým veřejným zájmem — výkon rozhodnutí nehájí akutní veřejný zájem (ochrana zdraví apod.). Břemeno tvrzení a důkazní nese žalobce.
+
+**5. Řešení.** Jsou-li všechny tři podmínky doloženy, soud přizná odkladný účinek usnesením (po vyjádření žalovaného, do 30 dnů, není-li nebezpečí z prodlení), čímž se účinky rozhodnutí pozastaví *do skončení řízení* — avšak až *od vydání usnesení*, nikoli zpětně. Usnesení musí být vždy odůvodněno.
+
+**6. Varianty.** (a) Žalobce hrozící újmu jen obecně tvrdí, nedoloží ji → návrh se zamítne (neunesené břemeno). (b) Výkon rozhodnutí chrání akutní veřejný zájem (např. ochrana zdraví) → třetí podmínka není splněna, odkladný účinek se nepřizná; v úvahu může přicházet předběžné opatření (§ 38) jen výjimečně.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Žaloba proti pravomocnému rozhodnutí by měla mít odkladný účinek jako odvolání." — Neutralizace: § 73 odst. 1 výslovně stanoví opak; rozdíl od § 85 spr. ř. je úmyslný (žaloba směřuje proti pravomocnému, vykonatelnému rozhodnutí).
+- *Protiargument:* „Odkladný účinek zhojí i to, co se stalo před jeho přiznáním." — Neutralizace: NSS 9 Afs 157/2024 — odkladný účinek nepůsobí zpětně; co nastalo před usnesením, nelze jím zvrátit.
+- *Slabé místo:* obecné, nedoložené obavy z újmy nestačí; je nutné újmu konkrétně vylíčit a doložit, jinak návrh selže na prvním kritériu testu.
+
+#### H. Praktický závěr
+
+Žaloba odkladný účinek nemá; soud jej přizná jen na návrh při splnění tří kumulativních podmínek (nepoměrně větší újma žalobci, poměřování s újmou jiných, soulad s veřejným zájmem) a jen do budoucna.
+
+**Checklist (advokát / soud):**
+- [ ] Je odkladný účinek výslovně navržen a hrozící újma konkrétně doložena?
+- [ ] Je újma žalobce *nepoměrně větší* než újma hrozící jiným osobám?
+- [ ] Není přiznání v rozporu s důležitým veřejným zájmem?
+- [ ] Je usnesení odůvodněno a vydáno bez zbytečného odkladu (do 30 dnů, není-li nebezpečí z prodlení)?
+
+**Typicky rozhodné důkazy / podklady:** napadené (vykonatelné) rozhodnutí, ekonomické/účetní doklady k hrozící újmě, vyjádření žalovaného, podklady k dotčenému veřejnému zájmu a k zájmům jiných osob.
+
 ---
 
 ### § 74 — Projednání žaloby
@@ -484,6 +812,44 @@ Předložení **správního spisu** žalovaným je nezbytné — soud z něj zji
 #### Dodatečné vyrozumění zúčastněných osob (odst. 2)
 
 Zjistí-li soud **kdykoli před nařízením jednání**, že existují další osoby zúčastněné na řízení, **vyrozumí je** o probíhajícím řízení — záruka, že přímo dotčené osoby dostanou možnost uplatnit svá práva (§ 34 SŘS).
+
+---
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Po podání žaloby předseda senátu doručil žalobu žalovanému a uložil mu předložit správní spis a vyjádření do jednoho měsíce. Žalovaný spis předložil, ale s několikaměsíčním zpožděním; mezitím soud z žaloby zjistil, že rozhodnutím je dotčena další osoba (soused), kterou žalobce v žalobě neoznačil. Důkazy: doručenka žaloby žalovanému, výzva k předložení spisu, správní spis, údaje o dalších dotčených osobách.
+
+**2. Právní otázka.** Jaké úkony činí soud v přípravné fázi řízení a jak naložit se zjištěním, že existuje další osoba zúčastněná na řízení?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 74 SŘS — doručení žaloby žalovanému, uložení předložit spis a vyjádření (odst. 1), dodatečné vyrozumění zúčastněných osob (odst. 2).
+- *Související ustanovení téhož zákona:* § 34 (osoby zúčastněné na řízení), § 75 odst. 1 (soud zjišťuje stav v době rozhodování orgánu ze spisu), § 71 odst. 1 písm. b (označení zúčastněných osob v žalobě).
+- *Související předpisy:* spr. ř. (vedení správního spisu).
+- *Judikatura:* obecný požadavek, aby přímo dotčené osoby dostaly možnost uplatnit práva (zásada spravedlivého procesu, rovnost zbraní).
+
+**4. Subsumpce.** Předložení správního spisu je nezbytné — bez něj soud nemůže zjistit skutkový a právní stav v době rozhodování orgánu (§ 75 odst. 1). Zjištění další zúčastněné osoby zakládá povinnost soudu podle odst. 2 ji *vyrozumět* o probíhajícím řízení, ač ji žalobce neoznačil.
+
+**5. Řešení.** Soud vyzve žalovaného k předložení spisu a vyjádření (lhůta jednoho měsíce; u věcí s denními lhůtami bez zbytečného odkladu), vyjádření doručí žalobci (s možností uložit repliku) a nově zjištěnou osobu zúčastněnou vyrozumí o řízení (odst. 2). Tím se zajistí, že dotčená osoba může uplatnit svá procesní práva.
+
+**6. Varianty.** (a) Žalovaný spis vůbec nepředloží → soud má omezené možnosti zjistit stav věci; absence spisu může vést k závěru o nedostatku skutkového základu (§ 76 odst. 1 písm. b) v neprospěch žalovaného. (b) Zúčastněná osoba se přihlásí sama → soud s ní jedná jako s osobou zúčastněnou podle § 34.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Soud nemusí vyrozumívat osobu, kterou žalobce v žalobě neoznačil." — Neutralizace: odst. 2 ukládá soudu vyrozumět *kdykoli před nařízením jednání* zjištěné další zúčastněné osoby bez ohledu na jejich označení žalobcem.
+- *Protiargument:* „Nepředložení spisu je věcí žalovaného a nemá procesní následky." — Neutralizace: bez spisu nelze ověřit skutkový stav (§ 75 odst. 1); to může jít k tíži žalovaného (§ 76 odst. 1 písm. b).
+- *Slabé místo:* opomenutí vyrozumět zúčastněnou osobu je procesní vadou, jež může způsobit nezákonnost vlastního soudního řízení.
+
+#### H. Praktický závěr
+
+V přípravné fázi soud doručuje žalobu, vyžaduje od žalovaného správní spis a vyjádření, umožňuje repliku a dbá na vyrozumění všech osob zúčastněných na řízení.
+
+**Checklist (soud / žalovaný):**
+- [ ] Byla žaloba doručena žalovanému do vlastních rukou a zúčastněným osobám?
+- [ ] Předložil žalovaný správní spis a vyjádření ve lhůtě (1 měsíc / bez zbytečného odkladu)?
+- [ ] Bylo vyjádření doručeno žalobci (a uložena případně replika)?
+- [ ] Byly všechny zjištěné osoby zúčastněné na řízení vyrozuměny (odst. 2)?
+
+**Typicky rozhodné důkazy / podklady:** doručenky žaloby a vyjádření, výzva k předložení spisu, kompletní správní spis, údaje o okruhu osob přímo dotčených rozhodnutím.
 
 ---
 
@@ -554,6 +920,42 @@ Toto pravidlo navazuje na materiální pojetí rozhodnutí v § 65 odst. 1 (záv
 
 **Princip materiální vady.** Ne každá procesní vada vede ke zrušení rozhodnutí — k vadám, o nichž **nelze důvodně mít za to, že mohly mít vliv** na zákonnost (popř. správnost) rozhodnutí, se **nepřihlíží**. Vada musí být **podstatná** — tj. taková, která **mohla** ovlivnit výsledek. „Vada bez vlivu" (analogie § 219a OSŘ ve civilním řízení a § 89 odst. 2 spr. ř.) se promíjí. Břemeno tvrzení o *potenciálním vlivu* vady na výsledek nese žalobce; postačí prokázat, že vliv *mohl* nastat (nikoli že nutně nastal).
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Žalobce napadl rozhodnutí o zamítnutí žádosti jediným žalobním bodem (nesprávné posouzení jedné podmínky). V průběhu soudního řízení se podstatně změnily skutkové poměry (vznikla nová skutečnost) a žalobce navrhuje, aby k ní soud přihlédl. Současně soud při studiu spisu zjistí, že rozhodnutí je zcela neodůvodněné (nepřezkoumatelné), ač to žalobce nenamítal. Důkazy: napadené rozhodnutí, správní spis, žaloba (rozsah bodů), doklady o nové skutečnosti.
+
+**2. Právní otázka.** Z jakého skutkového a právního stavu soud vychází a může (musí) zohlednit nepřezkoumatelnost, kterou žalobce nenamítl?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 75 SŘS — retrospektivita (odst. 1), přezkum v mezích žalobních bodů a vady ex offo (odst. 2), bagatelní vady (odst. 3).
+- *Související ustanovení téhož zákona:* § 71 odst. 1 písm. c, d (napadené výroky a žalobní body), § 76 odst. 1 písm. a, b a odst. 2 (vady řešené bez jednání, nicotnost), § 77 (dokazování — jen k ověření stavu v době rozhodování orgánu).
+- *Související předpisy:* § 89 odst. 2 spr. ř. (odvolací orgán přezkoumává ex offo — *kontrast*); zásada *lex mitior* ve správním trestání.
+- *Judikatura:* ÚS I.ÚS 294/06 — soud vychází ze stavu v době rozhodování orgánu; i ÚS musí vycházet z téhož časového hlediska. NSS 6 As 174/2014 — substancovanost bodů vymezuje meze přezkumu a chrání i žalovaného.
+
+**4. Subsumpce.** Nová skutečnost vzniklá *po* rozhodnutí orgánu je v zásadě *irelevantní* (přezkum ex tunc, odst. 1) — soud nezkoumá pozdější vývoj. Nepřezkoumatelnost je naopak vadou zkoumanou *ex offo* (odst. 2 ve vazbě na § 76 odst. 1 písm. a) — soud k ní přihlédne i bez námitky.
+
+**5. Řešení.** Soud k nové skutkové novotě nepřihlíží (hodnotí, zda orgán rozhodl správně *tehdy*); pro nápravu pozdějších poměrů slouží nové správní řízení, nikoli přezkum. Nepřezkoumatelnost však soud zohlední z úřední povinnosti a rozhodnutí zruší bez jednání (§ 76 odst. 1 písm. a) — bez ohledu na vymezení žalobních bodů.
+
+**6. Varianty.** (a) Věc správního trestání a pozdější příznivější právní úprava → výjimka z retrospektivity, uplatní se *lex mitior*. (b) Závazným podkladem rozhodnutí bylo závazné stanovisko a žalobce jeho zákonnost napadl → soud k námitce přezkoumá i podkladový úkon, umožní dotčenému orgánu vyjádření a případně jej zruší samostatným výrokem (odst. 2).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Soud má přihlédnout k aktuálnímu skutkovému stavu, vznikla-li nová skutečnost." — Neutralizace: přezkum je ex tunc (odst. 1); skutkové novoty po rozhodnutí orgánu jsou zásadně irelevantní.
+- *Protiargument:* „Soud nesmí zrušit rozhodnutí z důvodu, který žalobce nenamítl." — Neutralizace: nepřezkoumatelnost, nicotnost, nedostatek skutku a prekluze patří k vadám zkoumaným ex offo (odst. 2).
+- *Slabé místo:* okruh vad ex offo je *úzký* — žalobce nemůže spoléhat, že soud „za něj" dohledá ostatní pochybení; proto je klíčová pečlivá formulace bodů.
+
+#### H. Praktický závěr
+
+Soud přezkoumává napadené rozhodnutí podle stavu v době rozhodování orgánu (ex tunc) a jen v mezích žalobních bodů, s úzkými výjimkami vad zkoumaných z úřední povinnosti.
+
+**Checklist (advokát / soud):**
+- [ ] Vychází přezkum ze skutkového a právního stavu v době rozhodování orgánu (odst. 1)?
+- [ ] Jsou žalobní body dostatečně určité k vymezení mezí přezkumu (odst. 2)?
+- [ ] Nejde o vadu zkoumanou ex offo (nicotnost, nepřezkoumatelnost, nedostatek skutku, prekluze)?
+- [ ] Je namítaná procesní vada *podstatná* (mohla mít vliv), nebo bagatelní (odst. 3)?
+
+**Typicky rozhodné důkazy / podklady:** kompletní správní spis (stav v době rozhodování orgánu), napadené rozhodnutí, žaloba s vymezením bodů, případné závazné stanovisko jako podklad.
+
 ---
 
 ### § 76 — Rozhodování bez nařízení jednání
@@ -611,6 +1013,42 @@ Typické důvody nicotnosti (srov. § 77 spr. ř.): absolutní nedostatek **věc
 
 Nejsou-li dány důvody pro zrušení bez jednání (odst. 1, 2) ani podmínky § 51 (souhlas / fikce souhlasu stran s rozhodnutím bez jednání), předseda senátu **nařídí jednání**. Vady podle odst. 1 a 2 přitom soud zohlední (zruší rozhodnutí / vysloví nicotnost) **i tehdy, vyjdou-li najevo až při jednání**.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Odvolací správní orgán potvrdil rozhodnutí, jehož odůvodnění se vůbec nevypořádalo s klíčovými námitkami účastníka a neobsahuje úvahy o hodnocení důkazů — z rozhodnutí není patrné, proč orgán rozhodl, jak rozhodl. V jiné variantě je výrok rozhodnutí vnitřně rozporný a orgán k jeho vydání nebyl věcně příslušný. Důkazy: napadené rozhodnutí, správní spis, podání účastníka s námitkami, předpis o věcné příslušnosti.
+
+**2. Právní otázka.** Má soud rozhodnutí zrušit bez jednání pro nepřezkoumatelnost (odst. 1) a kdy vyslovit jeho nicotnost i bez návrhu (odst. 2)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 76 SŘS — zrušení pro vady řízení bez jednání (odst. 1 a–c), vyslovení nicotnosti i bez návrhu (odst. 2), nařízení jednání (odst. 3).
+- *Související ustanovení téhož zákona:* § 75 odst. 2 (nepřezkoumatelnost a nicotnost zkoumány ex offo), § 51 (rozhodnutí bez jednání se souhlasem), § 78 odst. 1, 4 (kasace a vrácení věci), § 68 písm. c (tvrzená nicotnost ve správním řízení).
+- *Související předpisy:* § 77 spr. ř. (důvody nicotnosti — věcná nepříslušnost, neuskutečnitelnost, vnitřní rozpornost).
+- *Judikatura:* ÚS I.ÚS 822/06 — absence řádného odůvodnění vede ke zrušení; nepřezkoumatelné rozhodnutí nedává záruku, že nebylo vydáno svévolně, a porušuje právo na spravedlivý proces.
+
+**4. Subsumpce.** Rozhodnutí, z něhož není patrné, proč orgán rozhodl, jak rozhodl, a které se nevypořádalo s námitkami → *nepřezkoumatelnost pro nedostatek důvodů* (odst. 1 písm. a). Vnitřně rozporný výrok orgánu absolutně věcně nepříslušného → *nicotnost* (odst. 2).
+
+**5. Řešení.** V prvním případě soud rozhodnutí zruší *bez jednání* pro nepřezkoumatelnost (odst. 1 písm. a) — věcně je přezkoumat nelze. Ve druhém soud vysloví *nicotnost i bez návrhu* (odst. 2); týká-li se důvod nicotnosti jen oddělitelné části, vysloví nicotnou jen ji. Vady podle odst. 1 a 2 soud zohlední, i vyjdou-li najevo až při jednání.
+
+**6. Varianty.** (a) Skutkový stav je v rozporu se spisem nebo vyžaduje rozsáhlé doplnění → zrušení bez jednání podle odst. 1 písm. b (soud nesupluje dokazování za orgán). (b) Procesní vada *bez* vlivu na zákonnost → nejde o důvod podle odst. 1 písm. c (bagatelní vada, § 75 odst. 3).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Soud má sám doplnit chybějící úvahy orgánu a rozhodnutí potvrdit." — Neutralizace: nepřezkoumatelné rozhodnutí nelze věcně přezkoumat; soud je ruší (odst. 1 písm. a), nesmí za orgán dotvářet odůvodnění.
+- *Protiargument:* „Nicotnost musí žalobce výslovně namítnout." — Neutralizace: odst. 2 ukládá vyslovit nicotnost *i bez návrhu*; nicotné rozhodnutí nesmí ve světě práva přežívat.
+- *Slabé místo:* odlišení nepřezkoumatelnosti (zrušení) od nicotnosti (vyslovení nicotnosti) je třeba pečlivě odůvodnit — záměna má odlišné procesní následky.
+
+#### H. Praktický závěr
+
+Soud zruší rozhodnutí bez jednání pro nepřezkoumatelnost, vadu skutkového základu nebo podstatné porušení řízení, a i bez návrhu vysloví nicotnost rozhodnutí (případně jeho oddělitelné části).
+
+**Checklist (soud / advokát):**
+- [ ] Je rozhodnutí nesrozumitelné nebo postrádá důvody (odst. 1 písm. a)?
+- [ ] Je skutkový stav v rozporu se spisy / bez opory / vyžaduje rozsáhlé doplnění (odst. 1 písm. b)?
+- [ ] Došlo k podstatnému porušení řízení, jež mohlo mít za následek nezákonné rozhodnutí (odst. 1 písm. c)?
+- [ ] Netrpí rozhodnutí vadami zakládajícími nicotnost (odst. 2 — vyslovit i bez návrhu, i částečně)?
+
+**Typicky rozhodné důkazy / podklady:** napadené rozhodnutí (zejm. jeho odůvodnění a výrok), správní spis, podání účastníka s námitkami, předpisy o věcné příslušnosti a o náležitostech rozhodnutí.
+
 ---
 
 ### § 77 — Dokazování
@@ -638,6 +1076,44 @@ Soud může důkazy:
 - **doplnit** (provést další důkazy) — *nikoli však* v rozsahu, který by znamenal *rozsáhlé / zásadní* nahrazení činnosti orgánu (to vede ke zrušení podle § 76 odst. 1 písm. b).
 
 > ⚠ Rozsah dokazování před soudem je projevem **napětí mezi kasací a plnou jurisdikcí**. Soud **smí** doplnit dokazování (jde tedy o určitý prvek plné jurisdikce ve smyslu čl. 6 Úmluvy), ale **nesmí** za orgán *suplovat* celé skutkové zjišťování — od toho je § 76. Doplnění slouží k *ověření* správnosti skutkového stavu zjištěného orgánem a k *menším korekcím*, nikoli k vybudování nového skutkového základu. Soud důkazy hodnotí **volně** — jednotlivě i v souhrnu, *spolu* s důkazy provedenými orgánem — a ze **skutkového a právního stavu takto zjištěného** vychází ve svém rozhodnutí (při respektování retrospektivity dle § 75 odst. 1).
+
+---
+
+#### F. Kazuistika
+
+**1. Modelová situace.** V řízení o žalobě žalobce navrhl, aby soud zopakoval výslech svědka, který byl proveden už ve správním řízení, a aby doplnil dokazování o jednu novou listinu. Soud při jednání svědka znovu vyslechl a listinu provedl. Žalovaný namítá, že soud nesmí provádět vlastní dokazování a nahrazovat tak činnost orgánu. Důkazy: protokol o jednání, správní spis s původním výslechem, nová listina.
+
+**2. Právní otázka.** V jakém rozsahu smí soud provádět dokazování a jak hodnotí takto získané důkazy ve vztahu k důkazům správního orgánu?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 77 SŘS — dokazování při jednání (odst. 1), možnost zopakovat/doplnit důkazy a volné hodnocení (odst. 2).
+- *Související ustanovení téhož zákona:* § 75 odst. 1 (retrospektivita — důkazy slouží k ověření stavu v době rozhodování orgánu), § 76 odst. 1 písm. b (rozsáhlé doplnění → zrušení, nikoli suplování soudem), § 76 odst. 3 (jednání je-li třeba dokazovat), § 78 odst. 6 (soudem provedené důkazy jako podklad v dalším řízení).
+- *Související předpisy:* čl. 6 Úmluvy (prvek plné jurisdikce); § 132 OSŘ (volné hodnocení důkazů — přiměřeně).
+- *Judikatura:* obecně přijímaný závěr o napětí mezi kasací a plnou jurisdikcí — soud smí doplnit dokazování, ale nesmí za orgán vybudovat nový skutkový základ.
+
+**4. Subsumpce.** Zopakování výslechu svědka a provedení jedné listiny je *ověření / menší korekce* skutkového stavu, nikoli rozsáhlé nahrazení činnosti orgánu → spadá pod odst. 2. Soud důkazy hodnotí volně, jednotlivě i v souhrnu, *spolu* s důkazy provedenými orgánem, a vychází ze stavu takto zjištěného (při respektování retrospektivity § 75 odst. 1).
+
+**5. Řešení.** Postup soudu je v souladu s § 77 odst. 2 — jde o přípustné zopakování a doplnění, nikoli o suplování. Soud z takto zjištěného stavu vyjde ve svém rozhodnutí. Pokud by však dokazování vyžadovalo *rozsáhlé / zásadní* doplnění, soud by místo toho rozhodnutí zrušil podle § 76 odst. 1 písm. b a vrátil věc orgánu.
+
+**6. Varianty.** (a) Doplnění by znamenalo vybudování zcela nového skutkového základu → soud nesmí suplovat orgán; rozhodnutí zruší (§ 76 odst. 1 písm. b). (b) Zvláštní zákon upraví rozsah a způsob dokazování jinak → použije se speciální úprava (odst. 2 in fine).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Soud nesmí vůbec provádět dokazování, jde o kasační přezkum." — Neutralizace: odst. 2 výslovně dovoluje zopakovat i doplnit důkazy (prvek plné jurisdikce dle čl. 6 Úmluvy); zakázáno je jen rozsáhlé suplování orgánu.
+- *Protiargument:* „Soudem provedené dokazování může zjišťovat nový skutkový stav k pozdějšímu okamžiku." — Neutralizace: dokazování slouží k ověření stavu *v době rozhodování orgánu* (§ 75 odst. 1), nikoli k novému zjišťování k pozdějšímu datu.
+- *Slabé místo:* hranice mezi „menší korekcí" a „rozsáhlým doplněním" je neostrá; její nesprávné posouzení vede buď k nepřípustnému suplování, nebo k nedůvodnému zrušení.
+
+#### H. Praktický závěr
+
+Soud provádí dokazování při jednání, smí zopakovat či doplnit důkazy orgánu (nikoli jej však suplovat) a získané důkazy hodnotí volně spolu s důkazy správního orgánu.
+
+**Checklist (soud / advokát):**
+- [ ] Je dokazování prováděno při jednání (odst. 1)?
+- [ ] Jde jen o zopakování/doplnění, nebo o rozsáhlé suplování orgánu (→ § 76/1 b)?
+- [ ] Slouží dokazování k ověření stavu v době rozhodování orgánu (§ 75/1)?
+- [ ] Hodnotí soud důkazy volně, jednotlivě i v souhrnu, spolu s důkazy orgánu?
+
+**Typicky rozhodné důkazy / podklady:** protokol o jednání, správní spis s původně provedenými důkazy, nově navržené a provedené důkazy, případná zvláštní úprava rozsahu dokazování.
 
 ---
 
@@ -746,6 +1222,42 @@ Není-li žaloba důvodná (žalobní body neobstojí a nejsou ani vady zkouman�
 > *Přezkoumával-li se v řízení jiný úkon správního orgánu, který byl závazným podkladem napadeného rozhodnutí, doručí soud rozsudek (...) také správnímu orgánu, o jehož úkon jde.*
 
 Byl-li v řízení přezkoumáván i **závazný podklad** (závazné stanovisko — § 75 odst. 2), doručí soud rozsudek (či jiné rozhodnutí, jímž se řízení končí) **i orgánu, o jehož úkon jde** — aby se i tento orgán dozvěděl o osudu svého úkonu a o případném vyslovení jeho nezákonnosti.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Správní orgán uložil pachateli přestupku pokutu. Soud shledá, že rozhodnutí o vině obstojí, ale pokuta byla uložena ve zjevně nepřiměřené (likvidační) výši; žalobce v žalobě výslovně navrhl její snížení. V jiné variantě soud zruší rozhodnutí pro nezákonnost a vysloví závazný právní názor; orgán však v novém rozhodnutí rozhodne v rozporu s ním. Důkazy: napadené rozhodnutí, žaloba (návrh na moderaci), správní spis, předchozí zrušující rozsudek a nové rozhodnutí orgánu.
+
+**2. Právní otázka.** Kdy soud rozhodne apelačně (moderace, odst. 2) namísto kasace a jaké jsou následky nerespektování závazného právního názoru soudu (odst. 5)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 78 SŘS — zrušení pro nezákonnost/vady a meze přezkumu diskrece (odst. 1), moderace trestu (odst. 2), zrušení i I. stupně (odst. 3), vrácení věci (odst. 4), vázanost právním názorem (odst. 5), důkazy jako podklad (odst. 6), zamítnutí (odst. 7), doručení orgánu podkladu (odst. 8).
+- *Související ustanovení téhož zákona:* § 65 odst. 3 (legitimace k moderaci), § 75 odst. 2 (přezkum v mezích bodů), § 77 (dokazování — vazba na odst. 6), § 46 (odmítnutí — kontrast se zamítnutím).
+- *Související předpisy:* zákaz reformace in peius; *détournement de pouvoir* (zneužití diskrece).
+- *Judikatura:* NSS 6 Ads 244/2021 — soudní přezkum správního uvážení se omezuje na posouzení, zda orgán nepřekročil meze uvážení nebo je nezneužil.
+
+**4. Subsumpce.** Moderace (odst. 2) předpokládá kumulativně: trest za správní delikt, neexistenci důvodů pro zrušení podle odst. 1, *zjevně* nepřiměřenou výši, dostatečný skutkový základ a *výslovný návrh* žalobce — vše splněno. Ve druhé variantě je orgán vázán právním názorem soudu (odst. 5); rozhodne-li proti němu, je nové rozhodnutí opět nezákonné.
+
+**5. Řešení.** V prvním případě soud rozhodne *apelačně* — trest sníží (nemůže jej zvýšit, zákaz reformace in peius), aniž ruší rozhodnutí o vině. Ve druhém je nové rozhodnutí porušující závazný právní názor opět zrušitelné žalobou; vázanost právním názorem je tak fakticky vynutitelná (a krajský soud je v opakovaném řízení sám vázán názorem NSS).
+
+**6. Varianty.** (a) Pokuta je nepřiměřená, ale nikoli *zjevně*, nebo žalobce moderaci nenavrhl → soud nesmí moderovat; přichází v úvahu jen zrušení podle odst. 1, je-li dán jeho důvod. (b) Vada má kořen v prvostupňovém rozhodnutí → soud podle odst. 3 zruší i rozhodnutí I. stupně a vrátí věc k novému projednání v prvním stupni.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Soud může moderovat trest i bez návrhu, je-li nepřiměřený." — Neutralizace: moderace vyžaduje *výslovný návrh v žalobě* a *zjevnou* nepřiměřenost; bez návrhu soud moderovat nesmí.
+- *Protiargument:* „Soud při přezkumu diskrece může nahradit úvahu orgánu vlastní." — Neutralizace: soud přezkoumává jen *meze* a *zneužití* uvážení (NSS 6 Ads 244/2021); nesmí orgánu předepisovat, jak diskreci využít.
+- *Slabé místo:* rozsah „právního názoru", jímž je orgán vázán (odst. 5), může být sporný; jeho překročení nebo naopak nerespektování generuje další soudní kola. Vázanost lze prolomit jen *podstatnou* změnou skutkového/právního stavu.
+
+#### H. Praktický závěr
+
+Je-li žaloba důvodná, soud rozhodnutí zruší (kasace) a vrátí věc žalovanému, jejž zavazuje svým právním názorem; výjimkou je apelační moderace trestu na výslovný návrh žalobce. Není-li žaloba důvodná, soud ji zamítne.
+
+**Checklist (advokát / soud / správní orgán):**
+- [ ] Je žaloba důvodná (nezákonnost/vady řízení, popř. překročení či zneužití diskrece — odst. 1)?
+- [ ] U trestu: navrhl žalobce moderaci a je výše *zjevně* nepřiměřená při dostatečném skutkovém základu (odst. 2)?
+- [ ] Má vada kořen už v I. stupni (→ zrušit i prvostupňové rozhodnutí, odst. 3)?
+- [ ] Respektuje orgán v dalším řízení závazný právní názor soudu (odst. 5) a zahrnuje soudem provedené důkazy (odst. 6)?
+
+**Typicky rozhodné důkazy / podklady:** napadené rozhodnutí, žaloba (vč. případného návrhu na moderaci a žalobních bodů), správní spis, předchozí zrušující rozsudek (u opakovaného řízení), důkazy provedené soudem.
 
 ---
 

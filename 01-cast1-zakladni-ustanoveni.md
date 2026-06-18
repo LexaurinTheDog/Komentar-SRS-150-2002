@@ -40,6 +40,42 @@ Toto rozlišení je pro celý SŘS klíčové — „osoba zúčastněná na ř�
 
 SŘS je **samostatným procesním kodexem**, který se však neobejde bez podpůrného použití občanského soudního řádu. Podle § 64 SŘS se ustanovení **Části první a třetí OSŘ** použijí přiměřeně tam, kde SŘS nestanoví jinak. Vztah lze tedy popsat jako: **SŘS jako lex specialis, OSŘ jako lex generalis** pro řízení před správními soudy. (Srovnej naopak vztah ke správnímu řádu č. 500/2004 Sb. — ten upravuje řízení **před** správními orgány, tedy fázi, která soudnímu přezkumu předchází; viz [Komentář k SŘ](/home/vojtech/Komentar-SR-500-2004/).)
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Žalobce podá ke krajskému soudu „žalobu" proti písemnému sdělení správního orgánu, jímž mu orgán pouze oznamuje svůj právní názor (nikoli autoritativní rozhodnutí o právech). V podání nadto vystupuje jako zástupce jiné, samostatně dotčené osoby, kterou ovšem k řízení nepřibírá. Důkazy: text napadeného úkonu, doklad o postavení podatele.
+
+**2. Právní otázka.** Vymezuje § 1 SŘS sám o sobě, co lze před správním soudem napadnout a kdo je „účastníkem", nebo jde jen o úvodní orientační normu, jejíž obsah naplňují až další ustanovení (zejména § 4, § 33, § 34)?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 1 SŘS — vymezení předmětu úpravy (organizačně-kompetenční a procesní rovina) a legislativní zkratka „účastník".
+- *Související ustanovení téhož zákona:* § 4 (katalog pravomocí — co lze napadnout), § 33 (účastníci řízení), § 34 (osoby zúčastněné na řízení), § 64 (subsidiarita OSŘ).
+- *Související předpisy:* správní řád č. 500/2004 Sb. (řízení před správními orgány, předcházející fáze).
+- *Judikatura:* nosný závěr judikatury NSS, že „rozhodnutí" se posuzuje materiálně podle dopadu na práva a povinnosti, nikoli podle formy či označení úkonu.
+
+**4. Subsumpce.** § 1 vymezuje rovinu kompetenční a procesní, ale neurčuje konkrétní podmínky přípustnosti — ty plynou z § 4 a § 65 a násl. Postavení podatele jako „zástupce" jiné dotčené osoby neodpovídá zkratce „účastník" podle § 1; dotčená osoba je buď samostatným žalobcem, nebo osobou zúčastněnou (§ 34), nikoli automaticky účastníkem.
+
+**5. Řešení.** Z § 1 nelze dovodit přípustnost žaloby; tu je třeba poměřit § 4 a § 65. Sdělení právního názoru bez autoritativního zásahu do práv není rozhodnutím — žaloba proti rozhodnutí by byla nepřípustná, případně by připadala v úvahu zásahová žaloba. Procesně je nutné vyjasnit postavení dalších dotčených osob (§ 34).
+
+**6. Varianty.** (a) Kdyby šlo o autoritativní rozhodnutí měnící práva, otevírá se cesta žaloby podle § 4 odst. 1 písm. a). (b) Kdyby dotčená osoba podala vlastní žalobu, stala by se sama účastníkem ve smyslu zkratky § 1.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „§ 1 zakládá pravomoc, takže stačí odkázat na něj." — Neutralizace: § 1 je jen úvodní vymezení obsahu zákona; konkrétní pravomoc zakládá až § 4, přípustnost § 65 a násl. Záměna vede k podání nepřípustné žaloby.
+- *Protiargument:* „Každá dotčená osoba je účastníkem." — Neutralizace: zkratka „účastník" (§ 1) nezahrnuje osoby zúčastněné na řízení (§ 34), jež mají vlastní, odlišný procesní režim.
+- *Slabé místo:* § 1 sám neobsahuje sankce ani lhůty; veškerý procesní účinek je odvozen z navazujících ustanovení, na něž je nutné vždy odkázat.
+
+#### H. Praktický závěr
+
+§ 1 čtěte jako mapu zákona, nikoli jako samostatný titul nároku. Při formulaci podání vždy identifikujte konkrétní typ řízení (§ 4) a postavení všech osob (§ 33 vs. § 34).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Jde o věc spadající do roviny písm. a) [kompetence] nebo písm. b) [procesní postup]?
+- [ ] Je napadený úkon rozhodnutím (materiálně), nebo jiným úkonem?
+- [ ] Je podatel „účastníkem" (§ 33), nebo osobou zúčastněnou (§ 34)?
+- [ ] Lze mezeru v SŘS vyplnit subsidiárně podle OSŘ (§ 64)?
+
+**Typicky rozhodné důkazy / podklady:** text napadeného úkonu, doklad o doručení, doklad o postavení a dotčení jednotlivých osob.
+
 ---
 
 ### § 2 — Ochrana veřejných subjektivních práv
@@ -81,6 +117,42 @@ Tento subjektivní charakter ovládá:
 
 Závěrečná část § 2 rozšiřuje agendu i nad rámec klasické ochrany subjektivních práv — patří sem např. **rozhodování ve věcech kompetenčních žalob** [§ 4 odst. 1 písm. d)], **kárná pravomoc** (řízení o kárné odpovědnosti soudců a dalších osob podle zvláštního zákona) a další zvláštní agendy svěřené správním soudům.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Spolek podá ke správnímu soudu žalobu, jíž se domáhá zrušení rozhodnutí o povolení stavby s tím, že rozhodnutí je obecně nezákonné, aniž by tvrdil zkrácení vlastních konkrétních práv (jen „hájí veřejný zájem na zákonnosti"). Soused (vlastník přilehlého pozemku) naopak tvrdí, že rozhodnutím byl zkrácen na právu pokojného užívání svého pozemku. Důkazy: žaloba a vymezení tvrzeného zásahu do práv, doklady o vztahu k věci.
+
+**2. Právní otázka.** Poskytuje správní soudnictví ochranu i objektivní zákonnosti veřejné správy bez vazby na subjektivní právo žalobce, nebo jen ochranu veřejných subjektivních práv konkrétní osoby?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 2 SŘS — soudy poskytují ochranu **veřejným subjektivním právům** fyzických a právnických osob.
+- *Související ustanovení téhož zákona:* § 65 odst. 1 (aktivní legitimace — tvrzené zkrácení na právech), § 75 odst. 2 (vázanost žalobními body), § 66 (zvláštní žaloby ve veřejném zájmu).
+- *Související předpisy:* čl. 36 odst. 2 Listiny; zákon č. 131/2002 Sb. (zvláštní senát pro kompetenční spory soud–soud).
+- *Judikatura:* nosný závěr, že žalobce se může domáhat zrušení rozhodnutí jen v rozsahu tvrzeného dotčení vlastních práv; správní soudnictví je ochranou subjektivní, nikoli abstraktním dozorem nad zákonností.
+
+**4. Subsumpce.** Spolek hájící jen objektivní zákonnost nesplňuje znak „ochrana veřejných subjektivních práv" — chybí tvrzené zkrácení na vlastním právu; není proto aktivně legitimován (§ 65 odst. 1), ledaže zákon výjimečně přiznává žalobu ve veřejném zájmu (§ 66). Soused tvrdí konkrétní zásah do svého práva — znak je naplněn.
+
+**5. Řešení.** Žaloba spolku směřující jen k objektivní zákonnosti bude pro nedostatek aktivní legitimace odmítnuta/zamítnuta, nejde-li o žalobu ve veřejném zájmu podle § 66 nebo zvláštní legitimaci (např. dotčenost na hmotných právech podle zvláštních předpisů). Žaloba souseda je projednatelná v rozsahu jeho žalobních bodů.
+
+**6. Varianty.** (a) Kdyby žalobu podal nejvyšší státní zástupce podle § 66, byla by přípustná i bez subjektivního práva. (b) Kdyby spor byl ve skutečnosti soukromoprávní, rozhodoval by o pravomoci zvláštní senát podle zák. č. 131/2002 Sb.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Soud má dbát na zákonnost, takže může zrušit nezákonné rozhodnutí i bez vazby na právo žalobce." — Neutralizace: § 2 výslovně omezuje ochranu na **subjektivní** práva; objektivní přezkum bez legitimace zákon umožňuje jen výjimečně (§ 66).
+- *Protiargument:* „Spolek je dotčen na svém poslání, tedy na svém právu." — Neutralizace: samotný zájem na zákonnosti není veřejným subjektivním právem; dotčení musí být konkrétní a individualizované (případně hmotněprávní legitimace dle zvláštního předpisu).
+- *Slabé místo:* hranice mezi subjektivním právem a pouhým zájmem bývá sporná; je třeba pečlivě vymezit, které právo žalobce a jak má být zkráceno.
+
+#### H. Praktický závěr
+
+Každou žalobu posuzujte prizmatem subjektivního práva: žalobce musí tvrdit a vymezit zkrácení na **vlastním** veřejném subjektivním právu. Bez toho je legitimace dána jen ve výjimkách (§ 66) nebo zvláštních agendách (§ 2 in fine).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Které konkrétní veřejné subjektivní právo žalobce má být dotčeno?
+- [ ] Je dáno tvrzené zkrácení na vlastních právech (§ 65 odst. 1)?
+- [ ] Nejde o žalobu ve veřejném zájmu (§ 66) s jinou legitimací?
+- [ ] Není sporné, zda věc patří správním, nebo civilním soudům (zvláštní senát)?
+
+**Typicky rozhodné důkazy / podklady:** vymezení dotčeného práva v žalobě, doklady o vztahu žalobce k napadenému rozhodnutí, podklady k povaze normy (veřejné vs. soukromé právo).
+
 ---
 
 ### § 3 — Soustava soudů ve správním soudnictví
@@ -118,6 +190,42 @@ Rozdělení mezi senát a samosoudce není věcí volby — je dáno **rozvrhem 
 SŘS neobsahuje vlastní úpravu postavení soudců a organizace soudů; tu **subsidiárně** přejímá z obecných předpisů — zejména ze **zákona č. 6/2002 Sb.**, o soudech a soudcích. SŘS pak obsahuje pouze odchylky (např. zvláštní úprava NSS v Části druhé, § 11–30). Důsledkem je, že **rozšířený senát NSS**, jeho předseda, kolegia a další organizační prvky jsou upraveny kombinací SŘS a zákona o soudech a soudcích.
 
 > **Rozšířený senát NSS** je institut sjednocování judikatury: dospěje-li senát NSS k právnímu názoru odlišnému od názoru již vysloveného v dřívějším rozhodnutí NSS, je povinen věc předložit rozšířenému senátu. Tím se zajišťuje **předvídatelnost** a **jednota** rozhodování ve správním soudnictví.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Krajský soud zamítne žalobu proti rozhodnutí správního orgánu. Žalobce, nespokojený s výsledkem, podá k NSS „odvolání" a domáhá se, aby NSS sám rozhodl o jeho právech jinak (meritorně nahradil rozhodnutí krajského soudu). Současně namítá, že ve věci důchodového pojištění rozhodoval u krajského soudu senát, ač měl rozhodovat samosoudce. Důkazy: rozhodnutí krajského soudu, rozvrh práce, povaha věci.
+
+**2. Právní otázka.** Je vztah krajský soud → NSS odvoláním (s možností meritorní změny), nebo kasací; a určuje obsazení (senát/samosoudce) volba účastníka, nebo zákon a rozvrh práce?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 3 SŘS — dvoustupňová soustava (krajské soudy a NSS), specializované senáty a samosoudci, subsidiarita obecných předpisů o soudech.
+- *Související ustanovení téhož zákona:* § 102 a násl. (kasační stížnost), § 103 (kasační důvody), § 110 (vrácení věci), § 11–30 (organizace NSS).
+- *Související předpisy:* zákon č. 6/2002 Sb., o soudech a soudcích.
+- *Judikatura:* nosný závěr, že NSS přezkoumává pravomocné rozhodnutí krajského soudu kasačně z hlediska zákonnosti a věc zpravidla vrací krajskému soudu k dalšímu řízení.
+
+**4. Subsumpce.** „Odvolání" k NSS neexistuje — opravným prostředkem je kasační stížnost (§ 102). NSS nenahrazuje rozhodnutí, nýbrž je ruší a věc vrací (kasační princip). Obsazení krajského soudu (senát vs. samosoudce) plyne z povahy věci a rozvrhu práce, nikoli z volby účastníka; ve věcech důchodového pojištění rozhoduje samosoudce.
+
+**5. Řešení.** Podání bude posouzeno podle obsahu jako kasační stížnost a projednáno v režimu § 102 a násl.; požadavek na meritorní nahrazení rozhodnutí NSS je nepřípustný. Namítané obsazení je nutné poměřit zákonnou úpravou a rozvrhem práce; rozhodoval-li samosoudce tam, kde to zákon předepisuje, je obsazení správné.
+
+**6. Varianty.** (a) Kdyby krajský soud ve věci důchodu rozhodoval senátem, šlo by o vadu zmatečnosti (nesprávné obsazení) napadnutelnou kasační stížností. (b) Šlo-li by o věc svěřenou NSS v prvním stupni (kompetenční žaloba), neuplatnil by se kasační, nýbrž nalézací režim.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „NSS je vyšší soud, tedy odvolací — může věc rozhodnout sám." — Neutralizace: SŘS staví na kasaci, ne na apelaci; NSS přezkoumává zákonnost a vrací (§ 110), výjimky jsou úzké.
+- *Protiargument:* „Účastník má právo na senátní projednání pro důležitost věci." — Neutralizace: obsazení je dáno zákonem a rozvrhem práce, nikoli významem věci pro účastníka.
+- *Slabé místo:* hranice mezi věcmi samosoudce a senátu je dána zvláštní úpravou; přehlédnutí vede k vadě obsazení soudu.
+
+#### H. Praktický závěr
+
+Mířte k NSS výhradně kasační stížností a počítejte s vrácením věci, nikoli s meritorní změnou. Obsazení krajského soudu ověřujte podle zákona a rozvrhu práce; nesprávné obsazení je vadou řízení.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Jde o kasaci (§ 102), nikoli „odvolání"?
+- [ ] Směřuje návrh ke zrušení a vrácení, nebo nepřípustně k meritornímu nahrazení?
+- [ ] Bylo obsazení (senát/samosoudce) v souladu se zákonem a rozvrhem práce?
+- [ ] Není namístě subsidiární použití zák. č. 6/2002 Sb. (organizace, postavení soudců)?
+
+**Typicky rozhodné důkazy / podklady:** napadené rozhodnutí krajského soudu, rozvrh práce soudu, doklad o povaze věci (zda spadá pod samosoudce).
 
 ---
 
@@ -201,6 +309,42 @@ Odstavec 2 přidává agendy, které nejsou „ochranou subjektivních práv" v 
 | 2 b) | politické strany a hnutí | § 94 a násl. | registrace, pozastavení, rozpuštění |
 | 2 c) | opatření obecné povahy | § 101a a násl. | OOP odporující zákonu |
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Podnikatel je vystaven opakovaným kontrolním úkonům správního orgánu, jimiž se cítí šikanován; orgán však ve věci dosud nevydal žádné rozhodnutí. Současně podnikatel obdržel pravomocné rozhodnutí o pokutě a uvažuje, jakou žalobou se bránit proti kontrolním úkonům a jakou proti pokutě. Účastníci: podnikatel (žalobce) a kontrolní úřad (žalovaný). Důkazy: protokoly o kontrole, pravomocné rozhodnutí o pokutě.
+
+**2. Právní otázka.** Pod který z typů řízení podle § 4 spadá obrana proti faktickým kontrolním úkonům, které nejsou rozhodnutím, a pod který obrana proti pravomocné pokutě?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 4 SŘS — taxativní katalog sedmi typů řízení (žaloba proti rozhodnutí, nečinnostní, zásahová, kompetenční; volební, strany, OOP).
+- *Související ustanovení téhož zákona:* § 65 a násl. (žaloba proti rozhodnutí), § 82 a násl. (zásahová žaloba), § 79 a násl. (nečinnostní žaloba), § 70 (výluky).
+- *Související předpisy:* správní řád č. 500/2004 Sb. (pojem rozhodnutí, kontrolní úkony); zák. č. 131/2002 Sb. (zvláštní senát).
+- *Judikatura:* nosný závěr rozšířeného senátu NSS o **subsidiaritě zásahové žaloby** vůči žalobě proti rozhodnutí — lze-li se bránit proti rozhodnutí, zásahová žaloba je nepřípustná.
+
+**4. Subsumpce.** Kontrolní úkony, které nejsou rozhodnutím a směřují proti žalobci, naplňují znak „nezákonný zásah" [§ 4 odst. 1 písm. c)] — patří k zásahové žalobě (§ 82). Pravomocná pokuta je „rozhodnutím" [§ 4 odst. 1 písm. a)] — patří k žalobě proti rozhodnutí (§ 65). Záměna typů řízení by vedla k odmítnutí.
+
+**5. Řešení.** Proti kontrolním úkonům je namístě zásahová žaloba (§ 82), ovšem jen pokud se nelze bránit napadením rozhodnutí (subsidiarita). Proti pokutě je namístě žaloba proti rozhodnutí (§ 65) ve lhůtě dle § 72. Oba prostředky je nutné odlišit a uplatnit samostatně.
+
+**6. Varianty.** (a) Vyústí-li kontrola v rozhodnutí, je nutné napadnout rozhodnutí, nikoli kontrolu (zásahová žaloba by byla nepřípustná). (b) Je-li orgán nečinný a měl vydat rozhodnutí, otevírá se nečinnostní žaloba [písm. b)].
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Žalobou lze napadnout cokoli nezákonného." — Neutralizace: § 4 je taxativní; každý úkon je nutné zařadit pod správný typ řízení, jinak soud návrh odmítne.
+- *Protiargument:* „Zásahová žaloba je univerzální obrana." — Neutralizace: rozšířený senát NSS dovodil její **subsidiaritu** — neslouží tam, kde lze napadnout rozhodnutí.
+- *Slabé místo:* zařazení hraničních úkonů (úkon vs. rozhodnutí) bývá sporné; chybné zařazení ohrožuje včasnost a přípustnost obrany.
+
+#### H. Praktický závěr
+
+Před podáním vždy zařaďte věc pod jeden ze sedmi typů řízení § 4 a ověřte subsidiaritu zásahové žaloby. Rozlišujte rozhodnutí (§ 65), zásah (§ 82) a nečinnost (§ 79).
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Pod který z typů § 4 věc spadá (rozhodnutí / nečinnost / zásah / kompetenční / zvláštní agendy)?
+- [ ] Je napadený úkon materiálně rozhodnutím, nebo zásahem?
+- [ ] Není zásahová žaloba vyloučena subsidiaritou (lze napadnout rozhodnutí)?
+- [ ] Jde o agendu svěřenou správnímu soudu, nebo o věc civilní/kompetenční spor soud–soud?
+
+**Typicky rozhodné důkazy / podklady:** protokoly a podklady o napadeném úkonu, napadené rozhodnutí, doklad o povaze a dopadu úkonu na práva žalobce.
+
 ---
 
 ### § 5 — Subsidiarita a vyčerpání opravných prostředků
@@ -240,6 +384,42 @@ Princip subsidiarity vyjadřuje **respekt k autonomii veřejné správy**: sprá
 
 U některých typů řízení se pravidlo neuplatní nebo se modifikuje — např. zásahová žaloba (§ 82) nevyžaduje vyčerpání řádných opravných prostředků v témže smyslu, neboť zásah typicky není rozhodnutím; volební věci mají vlastní lhůty a podmínky.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** Účastníkovi správního řízení bylo doručeno prvostupňové rozhodnutí, proti němuž zvláštní zákon připouští odvolání. Účastník odvolání nepodá a místo toho podá rovnou žalobu ke krajskému soudu. V jiné věci naopak proti rozhodnutí ústředního správního úřadu žádný řádný opravný prostředek (rozklad) přípustný není a účastník podá žalobu přímo. Důkazy: prvostupňová rozhodnutí, poučení o opravných prostředcích, doklad o (ne)podání odvolání.
+
+**2. Právní otázka.** Je žaloba přípustná, podá-li ji účastník bez předchozího vyčerpání řádných opravných prostředků, které zvláštní zákon připouští; a jak se postupuje tam, kde žádný řádný opravný prostředek neexistuje?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 5 SŘS — ochrany se lze domáhat jen **na návrh** a **po vyčerpání řádných opravných prostředků**, připouští-li je zvláštní zákon.
+- *Související ustanovení téhož zákona:* § 68 písm. a) (nepřípustnost žaloby pro nevyčerpání), § 46 (odmítnutí návrhu), § 75 odst. 2 (vázanost žalobními body), § 82 (zásahová žaloba — modifikace).
+- *Související předpisy:* správní řád č. 500/2004 Sb. — odvolání, rozklad (§ 81 a násl.), mimořádné opravné prostředky (přezkum, obnova).
+- *Judikatura:* NSS 10 Af 13/2024-34 a 6 As 386/2021-64 (citované v komentáři) — zásada subsidiarity soudní ochrany; soudy nenahrazují roli správního orgánu a nastupují až po vyčerpání opravných prostředků uvnitř veřejné správy.
+
+**4. Subsumpce.** V prvním případě byl řádný opravný prostředek (odvolání) přípustný, ale nevyčerpán → žaloba je nepřípustná [§ 68 písm. a)] a bude odmítnuta. Ve druhém případě řádný opravný prostředek neexistuje („připouští-li je zvláštní zákon" není naplněno) → žaloba přímo proti prvostupňovému rozhodnutí je přípustná.
+
+**5. Řešení.** Žaloba prvního účastníka bude odmítnuta pro nevyčerpání řádných opravných prostředků; nápravu nelze suplovat soudem (subsidiarita). Žaloba druhého účastníka je přípustná, neboť rozklad zákon nepřipouští. Mimořádné opravné prostředky (přezkum, obnova) nejsou podmínkou žaloby.
+
+**6. Varianty.** (a) Šlo-li by o zásahovou žalobu (§ 82), pravidlo vyčerpání se neuplatní ve stejném smyslu, neboť zásah typicky není rozhodnutím. (b) Měl-li účastník k dispozici jen mimořádný opravný prostředek, jeho nevyužití žalobě nebrání.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Soud má pravomoc, takže může věc projednat i bez odvolání." — Neutralizace: § 5 a § 68 písm. a) činí žalobu bez vyčerpání řádných prostředků nepřípustnou; jde o podmínku řízení.
+- *Protiargument:* „Vyčerpat je třeba i mimořádné opravné prostředky." — Neutralizace: podmínkou jsou jen **řádné** opravné prostředky; mimořádné zůstávají k dispozici souběžně, ale nejsou podmínkou žaloby.
+- *Slabé místo:* je nutné z poučení a zvláštního zákona spolehlivě určit, který opravný prostředek je řádný a zda byl přípustný; chyba vede k zmeškání lhůty nebo k odmítnutí.
+
+#### H. Praktický závěr
+
+Před žalobou vyčerpejte všechny **řádné** opravné prostředky, které zvláštní zákon připouští; není-li žádný, žalujte přímo prvostupňové rozhodnutí. Soud nenahrazuje správní orgán — využijte instanční nápravu nejdříve.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Připouští zvláštní zákon řádný opravný prostředek (odvolání/rozklad)?
+- [ ] Byl tento řádný prostředek skutečně vyčerpán?
+- [ ] Není žaloba nepřípustná podle § 68 písm. a)?
+- [ ] Nejde o typ řízení, kde se pravidlo vyčerpání modifikuje (zásahová žaloba, volební věci)?
+
+**Typicky rozhodné důkazy / podklady:** poučení o opravných prostředcích, doklad o podání/nepodání odvolání či rozkladu, rozhodnutí odvolacího orgánu (bylo-li vydáno).
+
 ---
 
 ### § 6 — Kompetenční výluky
@@ -270,6 +450,42 @@ Zatímco § 4 vymezuje pravomoc **pozitivně** (co do správního soudnictví pa
 Kompetenční výluky **nemohou být bezbřehé**. Ústavní soud opakovaně zdůraznil, že výluka, která by ve svém důsledku **odepřela soudní ochranu** veřejnému subjektivnímu právu, je v rozporu s **čl. 36 odst. 2 Listiny** („kdo tvrdí, že byl na svých právech zkrácen rozhodnutím orgánu veřejné správy, může se obrátit na soud, aby přezkoumal zákonnost takového rozhodnutí, nestanoví-li zákon jinak; z pravomoci soudu však nesmí být vyloučeno přezkoumávání rozhodnutí týkajících se základních práv a svobod"). Výluku proto nelze vykládat extenzivně; v pochybnostech se přiklání k **přípustnosti** soudního přezkumu.
 
 > ⚠ **Praktický důsledek:** narazí-li soud na ustanovení o výluce, musí je vyložit **restriktivně** a vždy ověřit, zda jeho aplikace nevede k odepření přístupu k soudu v rozporu s ústavním pořádkem. Tam, kde výluka brání žalobě proti rozhodnutí, je často přípustná jiná forma ochrany (zásahová žaloba), aby právo na soudní ochranu nebylo zcela vyprázdněno.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Žalobce napadá úkon správního orgánu, který dle správního orgánu podléhá kompetenční výluce (zvláštní zákon stanoví, že rozhodnutí „je konečné a nepřezkoumatelné soudem"). Úkon se přitom dotýká jeho základního práva (např. svobody pohybu). Soud má posoudit, zda žalobu odmítne pro výluku, nebo přezkoumá. Důkazy: napadený úkon, ustanovení zvláštního zákona o výluce, vymezení dotčeného základního práva.
+
+**2. Právní otázka.** Lze ustanovení o kompetenční výluce vyložit tak, že zcela odepře soudní ochranu veřejnému subjektivnímu právu, dotýká-li se věc základních práv a svobod?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 6 SŘS — z přezkumu jsou vyloučeny věci, o nichž to stanoví tento nebo zvláštní zákon (negativní vymezení pravomoci).
+- *Související ustanovení téhož zákona:* § 70 (výčet úkonů vyloučených z přezkumu), § 46 (odmítnutí návrhu), § 82 (zásahová žaloba jako alternativní ochrana), § 2 (subjektivní práva).
+- *Související předpisy:* čl. 36 odst. 2 Listiny — z pravomoci soudu nesmí být vyloučeno přezkoumávání rozhodnutí týkajících se základních práv a svobod.
+- *Judikatura:* nosný závěr Ústavního soudu, že kompetenční výluka odpírající soudní ochranu základnímu právu je protiústavní; výluky se vykládají restriktivně, v pochybnostech ve prospěch přípustnosti přezkumu.
+
+**4. Subsumpce.** Formálně úkon spadá pod výluku stanovenou zvláštním zákonem (§ 6). Materiálně se však dotýká základního práva, u nějž čl. 36 odst. 2 Listiny přezkum vylučovat nedovoluje. Výluku proto nelze aplikovat extenzivně tak, aby vyprázdnila právo na soudní ochranu.
+
+**5. Řešení.** Soud vyloží výluku **restriktivně**; brání-li její doslovná aplikace přezkumu rozhodnutí týkajícího se základního práva, neaplikuje ji v rozsahu rozporném s čl. 36 odst. 2 Listiny a věc přezkoumá (případně cestou jiné formy ochrany, např. zásahové žaloby). Pouze tam, kde výluka neodpírá ochranu základnímu právu, soud žalobu odmítne (§ 46).
+
+**6. Varianty.** (a) Netýká-li se věc základních práv a výluka je ústavně konformní, soud žalobu proti rozhodnutí odmítne; alternativou může být zásahová žaloba. (b) Jde-li o úkon, který vůbec není rozhodnutím (§ 70), je vyloučena žaloba proti rozhodnutí, nikoli nutně ochrana cestou § 82.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Zvláštní zákon výluku stanoví výslovně, soud ji musí respektovat." — Neutralizace: výluku nelze vykládat extenzivně proti čl. 36 odst. 2 Listiny; protiústavní odepření přezkumu základního práva je nepřípustné.
+- *Protiargument:* „Výluka znamená úplnou ztrátu soudní ochrany." — Neutralizace: i tam, kde je vyloučena žaloba proti rozhodnutí, bývá přípustná jiná forma ochrany (zásahová žaloba), aby právo na soud nebylo vyprázdněno.
+- *Slabé místo:* posouzení, zda se věc „týká základních práv", je hodnotící; je třeba je pečlivě odůvodnit, jinak hrozí buď odepření přístupu k soudu, nebo nepřípustné obcházení výluky.
+
+#### H. Praktický závěr
+
+Na ustanovení o výluce reagujte vždy testem ústavnosti: výklad restriktivní a kontrola, zda aplikace neodpírá přístup k soudu u věcí dotýkajících se základních práv. Tam, kde žaloba proti rozhodnutí nelze, zvažte zásahovou žalobu.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Existuje výslovná výluka v SŘS (§ 70) nebo ve zvláštním zákoně?
+- [ ] Týká se věc základních práv a svobod (čl. 36 odst. 2 Listiny)?
+- [ ] Lze výluku vyložit restriktivně a ústavně konformně?
+- [ ] Není namístě alternativní ochrana (zásahová žaloba) místo odmítnutí?
+
+**Typicky rozhodné důkazy / podklady:** text výlukového ustanovení, vymezení dotčeného (základního) práva, napadený úkon a jeho dopad na práva žalobce.
 
 ---
 
@@ -330,6 +546,42 @@ Je-li soud místně nepříslušný, **postoupí** věc soudu příslušnému. V
 | řešení sporu o příslušnost | NSS (závazně) | odst. 6 |
 
 > Vztah k OSŘ: na rozdíl od civilního řízení SŘS **nezná možnost volby soudu dohodou** (prorogace) ani obecnou „věc movitá/nemovitá" logiku. Místní příslušnost je objektivně určena zákonem a strany s ní nemohou disponovat.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Žalobce z Plzně napadá rozhodnutí, jehož prvostupňový orgán sídlí v obvodu Krajského soudu v Brně, avšak odvolací (ústřední) orgán má sídlo v Praze. Žalobce podá žalobu k Městskému soudu v Praze (dle sídla odvolacího orgánu). V jiné věci žalobce ve věci příspěvku na péči podá žalobu podle sídla úřadu, ač jde o sociální dávku. Důkazy: rozhodnutí I. a II. stupně se sídly orgánů, doklad o bydlišti navrhovatele.
+
+**2. Právní otázka.** Určuje se místní příslušnost podle sídla prvostupňového, nebo odvolacího orgánu; a platí to i ve vyjmenovaných sociálních věcech?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 7 SŘS — věcná příslušnost (krajský soud, odst. 1), místní příslušnost dle sídla prvostupňového orgánu (odst. 2), forum domicilii ve věcech sociálních (odst. 3), zvláštní koncentrace u DESÚ (odst. 4), postoupení a řešení sporu o příslušnost NSS (odst. 5, 6).
+- *Související ustanovení téhož zákona:* § 4 (typy řízení), § 9 (delegace).
+- *Související předpisy:* zákon o soudech a soudcích (obvody soudů); zvláštní předpisy o sociálních dávkách (vymezení agend odst. 3).
+- *Judikatura:* nosný závěr, že rozhodným je sídlo orgánu, který vydal **prvostupňové** rozhodnutí, čímž se agenda decentralizuje a brání přetížení Městského soudu v Praze; ve věcech sociálních se příslušnost váže na bydliště navrhovatele.
+
+**4. Subsumpce.** V první věci je rozhodné sídlo **prvostupňového** orgánu (Brno), nikoli sídlo odvolacího orgánu (Praha) — žaloba k MS v Praze byla podána u místně nepříslušného soudu (odst. 2). Ve druhé věci jde o vyjmenovanou sociální dávku (příspěvek na péči), kde se příslušnost váže na **bydliště navrhovatele** (odst. 3), nikoli na sídlo úřadu.
+
+**5. Řešení.** MS v Praze žalobu **postoupí** věcně a místně příslušnému Krajskému soudu v Brně (odst. 2, 6); řízení tím neztrácí účinky podání. V sociální věci je příslušný krajský soud podle bydliště navrhovatele; podala-li se žaloba jinam, soud ji postoupí. Spor o příslušnost mezi soudy řeší závazně NSS (odst. 6).
+
+**6. Varianty.** (a) Ve věcech Dopravního a energetického stavebního úřadu je výlučně příslušný KS v Ostravě, specializovaný senát (odst. 4). (b) Sídlí-li prvostupňový orgán mimo obvod své působnosti, platí fikce sídla v obvodu působnosti (odst. 2 věta druhá).
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Příslušnost se řídí sídlem orgánu, který rozhodl naposledy (odvolacího)." — Neutralizace: odst. 2 výslovně váže příslušnost na sídlo **prvostupňového** orgánu, což decentralizuje agendu.
+- *Protiargument:* „Strany si mohou soud zvolit dohodou." — Neutralizace: SŘS nezná prorogaci; místní příslušnost je objektivně dána zákonem a strany s ní nedisponují.
+- *Slabé místo:* zařazení věci pod katalog sociálních agend (odst. 3) bývá sporné; chyba vede k podání u nepříslušného soudu a k postoupení (zdržení).
+
+#### H. Praktický závěr
+
+Místní příslušnost určujte podle sídla **prvostupňového** orgánu; u vyjmenovaných sociálních věcí podle bydliště navrhovatele a u DESÚ výlučně KS v Ostravě. Podání u nepříslušného soudu nezpůsobuje ztrátu řízení — soud věc postoupí; spor o příslušnost řeší závazně NSS.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Který orgán vydal rozhodnutí v **prvním** stupni a kde sídlí?
+- [ ] Nejde o vyjmenovanou sociální věc (odst. 3) — pak rozhoduje bydliště navrhovatele?
+- [ ] Nejde o věc DESÚ (odst. 4) — výlučně KS v Ostravě?
+- [ ] Při pochybnosti: bude věc postoupena (odst. 5, 6), spor řeší NSS?
+
+**Typicky rozhodné důkazy / podklady:** rozhodnutí I. a II. stupně se sídly orgánů, doklad o územní působnosti orgánu, doklad o bydlišti/sídle/pobytu navrhovatele (u sociálních věcí).
 
 ---
 
@@ -402,6 +654,42 @@ Vedle sebeoznámení může podjatost **namítnout účastník nebo osoba zúča
 
 Odstavec 6 je **antiobstrukční pojistkou** ve věcech, kde soud rozhoduje v **extrémně krátkých lhůtách počítaných na dny** (typicky některé volební věci, věci mezinárodní ochrany v zajištění, věci zajištění cizince). Zde se **nepoužije** pravidlo, že o vyloučení musí rozhodnout NSS: má-li soud za to, že námitka podjatosti uplatněná v průběhu takového řízení **není důvodná**, může pokračovat sám, je-li proti jeho rozhodnutí přípustná **kasační stížnost** (která zajistí následnou kontrolu). Účelem je, aby účelová námitka podjatosti **nezmařila** smysl rychlého řízení.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** V průběhu řízení účastník zjistí, že soudce krajského soudu byl manželem zástupkyně žalovaného úřadu. Námitku podjatosti uplatní písemně až tři týdny poté, co se o vztahu dozvěděl. V jiné variantě účastník namítá podjatost jen proto, že soudce dříve v jiné věci rozhodl v jeho neprospěch a že vede řízení „příliš přísně". Důkazy: doklad o vztahu soudce a zástupkyně, doklad o okamžiku, kdy se účastník o vztahu dozvěděl.
+
+**2. Právní otázka.** Je dán důvod vyloučení soudce, opírá-li se námitka o (a) jeho příbuzenský/osobní vztah k zástupci účastníka, a (b) o nespokojenost s jeho postupem v řízení či dřívějším rozhodnutím; a byla námitka uplatněna včas?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 8 SŘS — vyloučení soudců (poměr k věci/účastníkům/zástupcům, předchozí účast; negativní výluka postupu v řízení), námitka účastníka do jednoho týdne, o vyloučení soudce KS rozhoduje NSS.
+- *Související ustanovení téhož zákona:* § 34 (osoba zúčastněná — též legitimována k námitce), § 102 a násl. (kasace — následná kontrola), § 9 (přikázání věci, nelze-li sestavit senát).
+- *Související předpisy:* čl. 36 odst. 1 Listiny, čl. 6 odst. 1 Úmluvy; § 14 a násl. OSŘ (podpůrně); § 14 SŘ (podjatost ve správním řízení).
+- *Judikatura:* nosný závěr NSS a ÚS, že důvodem podjatosti **nejsou** okolnosti spočívající v postupu soudce v řízení ani v jeho rozhodování v jiných věcech; podjatost se posuzuje objektivně podle legitimních pochybností rozumného pozorovatele.
+
+**4. Subsumpce.** Vztah soudce k zástupkyni účastníka zakládá „důvod pochybovat o nepodjatosti" [odst. 1] — znak naplněn. Nespokojenost s postupem v řízení a s dřívějším rozhodnutím spadá pod **negativní výluku** (odst. 1 věta třetí) — důvodem podjatosti není. Námitka uplatněná po více než týdnu od zjištění je opožděná — k později uplatněným námitkám se nepřihlíží (odst. 5).
+
+**5. Řešení.** K opožděné námitce (varianta příbuzenství) se zásadně nepřihlíží pro zmeškání týdenní lhůty; soudce však může důvod oznámit sám (odst. 3) a předseda soudu jej nahradit, případně rozhodne NSS. Námitka opřená o postup soudce a dřívější rozhodnutí je nedůvodná z podstaty (negativní výluka). O vyloučení soudce KS rozhoduje usnesením NSS.
+
+**6. Varianty.** (a) Byla-li by námitka příbuzenství uplatněna do týdne a zdůvodněna konkrétně, NSS by o vyloučení rozhodl. (b) V řízení s denními lhůtami (odst. 6) může soud při nedůvodné námitce pokračovat sám, je-li přípustná kasační stížnost.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Soudce rozhoduje proti mně, je tedy podjatý." — Neutralizace: postup v řízení a rozhodování v jiných věcech jsou výslovně vyňaty z důvodů podjatosti (odst. 1 věta třetí); nápravu poskytují opravné prostředky.
+- *Protiargument:* „Námitku lze uplatnit kdykoli." — Neutralizace: lhůta je jeden týden od zjištění (při jednání ihned); k pozdějším se nepřihlíží (koncentrace, antiobstrukční účel).
+- *Slabé místo:* prokázání okamžiku, kdy se účastník o důvodu dozvěděl, a konkretizace skutečností; paušální tvrzení nestačí.
+
+#### H. Praktický závěr
+
+Námitku podjatosti opírejte o objektivní poměr soudce k věci/účastníkům, nikoli o nesouhlas s jeho postupem, a uplatněte ji **do týdne** (při jednání ihned), konkrétně zdůvodněnou. O vyloučení soudce KS rozhoduje NSS.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Jde o poměr k věci/účastníkům/zástupcům nebo o předchozí účast — nikoli jen o postup v řízení?
+- [ ] Byla námitka uplatněna do jednoho týdne od zjištění (při jednání ihned)?
+- [ ] Je námitka konkrétně zdůvodněna skutečnostmi?
+- [ ] Rozhoduje o vyloučení soudce KS správně NSS (resp. jiný senát NSS)?
+
+**Typicky rozhodné důkazy / podklady:** doklad o vztahu soudce k věci/účastníkům, doklad o okamžiku zjištění důvodu, obsah a zdůvodnění námitky.
+
 ---
 
 ### § 9 — Přikázání věci jinému soudu (delegace)
@@ -452,6 +740,42 @@ Tím je zaručeno, že delegace neproběhne „za zády" účastníků a že NSS
 
 > **Vztah k zákonnému soudci:** delegace je dovolenou výjimkou z práva na zákonného soudce jen tehdy, je-li opřena o zákonný důvod (§ 9) a proběhne-li předepsaným způsobem (rozhoduje NSS, účastníci se vyjádří). Svévolné přikázání věci jinému soudu by bylo porušením čl. 38 odst. 1 Listiny.
 
+#### F. Kazuistika
+
+**1. Modelová situace.** U menšího krajského soudu jsou v důsledku úspěšných námitek podjatosti vyloučeni všichni soudci specializovaného senátu, takže senát nelze obsadit. V jiné variantě účastníci navrhují přikázat věc jinému soudu jen proto, že je „blíže jejich bydlišti", aniž by tvrdili nemožnost obsazení senátu. Důkazy: rozhodnutí o vyloučení soudců, rozvrh práce, vyjádření účastníků.
+
+**2. Právní otázka.** Kdy musí (delegace nutná) a kdy může (delegace vhodná) NSS přikázat věc jinému než místně příslušnému krajskému soudu, a je vázán návrhem účastníků?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 9 SŘS — delegace nutná (nelze sestavit senát, odst. 1), delegace vhodná (rychlost/hospodárnost/jiný důležitý důvod, odst. 2), právo účastníků vyjádřit se (odst. 3).
+- *Související ustanovení téhož zákona:* § 7 (místní příslušnost), § 8 (vyloučení soudců — příčina nemožnosti obsadit senát).
+- *Související předpisy:* čl. 38 odst. 1 Listiny (právo na zákonného soudce); § 12 OSŘ (delegace nutná/vhodná — obdoba).
+- *Judikatura:* ÚS IV.ÚS 3366/12 (citovaný v komentáři) — místní příslušnost je zásadou základní a delegace toliko výjimkou; při naplnění dispozice § 9 odst. 1 NSS nemá jinou možnost než věc přikázat.
+
+**4. Subsumpce.** V první věci nelze pro vyloučení soudců specializovaného senátu senát sestavit — naplněna dispozice odst. 1, jde o **delegaci nutnou**: NSS věc přikázat **musí**. Ve druhé věci jde o pouhou geografickou výhodu bez objektivní nemožnosti rozhodnout; připadá v úvahu jen **delegace vhodná** (odst. 2) na základě uvážení NSS, vykládaná restriktivně s ohledem na čl. 38 odst. 1 Listiny.
+
+**5. Řešení.** V první věci NSS věc přikáže jinému krajskému soudu (povinně). Ve druhé věci NSS přikázání zváží jen jako výjimku; pouhá blízkost bydliště zpravidla nepostačuje jako „důležitý důvod". V obou případech NSS umožní účastníkům vyjádřit se k tomu, kterému soudu má být věc přikázána (a u delegace vhodné též k důvodu).
+
+**6. Varianty.** (a) Kdyby šlo o soustředění věcně souvisejících věcí či mimořádné přetížení soudu, mohla by být delegace vhodná opodstatněná. (b) Kdyby návrh nesměřoval k objektivní nemožnosti ani k vhodnosti, NSS by jej zamítl — svévolné přikázání by porušilo právo na zákonného soudce.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Účastníci navrhli delegaci, NSS jí musí vyhovět." — Neutralizace: o delegaci rozhoduje NSS; u delegace vhodné jde o uvážení a výjimku z práva na zákonného soudce, návrh sám nezavazuje.
+- *Protiargument:* „Blízkost soudu bydlišti je dostatečný důvod." — Neutralizace: „jiný důležitý důvod" musí být skutečně závažný; delegace se vykládá restriktivně (čl. 38 odst. 1 Listiny).
+- *Slabé místo:* odlišení delegace nutné (objektivní nemožnost obsadit senát) od pouhé vhodnosti; chybné posouzení ohrožuje zákonný proces.
+
+#### H. Praktický závěr
+
+Delegaci nutnou (odst. 1) NSS nařizuje povinně, nelze-li sestavit senát; delegaci vhodnou (odst. 2) jen výjimečně a restriktivně. Vždy umožněte účastníkům vyjádřit se; o delegaci rozhoduje výlučně NSS.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Jde o nemožnost sestavit senát (delegace nutná), nebo o vhodnost (rychlost/hospodárnost)?
+- [ ] Je tvrzený „jiný důležitý důvod" skutečně závažný?
+- [ ] Byla účastníkům dána možnost vyjádřit se (u delegace vhodné i k důvodu)?
+- [ ] Rozhoduje o přikázání NSS, nikoli místně příslušný soud sám?
+
+**Typicky rozhodné důkazy / podklady:** rozhodnutí o vyloučení soudců a rozvrh práce (nemožnost obsadit senát), podklady k rychlosti/hospodárnosti, vyjádření účastníků k přikázání.
+
 ---
 
 ### § 10 — Dožádání
@@ -486,6 +810,42 @@ Dožádaným orgánem je:
 - **specializovaný senát krajského soudu**.
 
 > Pozor na zvláštnost správního soudnictví: v jeho soustavě **nepůsobí okresní soudy** jako soudy správní (správní soudnictví vykonávají jen krajské soudy a NSS — § 3). § 10 přesto **využívá okresní soudy** jako **dožádané** orgány pro provedení dílčích úkonů — nikoli k rozhodování o věci, nýbrž jen k procesní výpomoci. Rozhodovací pravomoc ve správním soudnictví zůstává nedotčena.
+
+#### F. Kazuistika
+
+**1. Modelová situace.** Krajský soud v Brně potřebuje vyslechnout svědka, který je nepohyblivý a žije v obvodu jiného (vzdáleného) soudu, a provést ohledání místa, jež leží mimo územní obvod brněnského soudu. Cestování a předvolání by bylo spojeno s neúčelnými náklady. Soud zvažuje, zda úkony provede sám, nebo požádá jiný soud. Důkazy: návrhy na výslech a ohledání, údaje o místě pobytu svědka a o místě ohledání.
+
+**2. Právní otázka.** Za jakých podmínek a kterému soudu může příslušný správní soud svěřit provedení jednotlivého procesního úkonu (dožádání), aniž by se vzdal rozhodování o věci?
+
+**3. Použitelné právo.**
+- *Komentované ustanovení:* § 10 SŘS — úkony, které příslušný soud může provést jen s obtížemi nebo neúčelnými náklady, anebo je v jeho obvodu provést nelze, provede podle dožádání okresní soud nebo specializovaný senát krajského soudu.
+- *Související ustanovení téhož zákona:* § 3 (soustava — okresní soudy nejsou správními soudy), § 7 (příslušnost — pán řízení zůstává příslušný soud).
+- *Související předpisy:* § 39 OSŘ (dožádání — obdoba); § 13 SŘ (dožádání ve správním řízení).
+- *Judikatura:* nosný závěr, že dožádaný soud provádí jen vymezený úkon a rozhodovací pravomoc o věci zůstává dožadujícímu (příslušnému) soudu; institut slouží hospodárnosti řízení.
+
+**4. Subsumpce.** Výslech vzdáleného nepohyblivého svědka a ohledání mimo obvod soudu naplňují alespoň jednu z alternativních podmínek § 10 (obtíže, neúčelné náklady, neproveditelnost v obvodu). Dožádaným orgánem může být okresní soud (kde je úkon proveditelný) nebo specializovaný senát krajského soudu — přestože okresní soudy samy správní soudnictví nevykonávají, k procesní výpomoci je § 10 využívá.
+
+**5. Řešení.** Brněnský soud zůstává příslušný a o věci rozhodne sám; výslech svědka a ohledání svěří dožádáním okresnímu soudu (resp. specializovanému senátu KS) v místě, kde lze úkony účelně provést. Výsledek mu dožádaný soud zašle a soud jej zhodnotí v rámci dokazování.
+
+**6. Varianty.** (a) Lze-li úkon provést bez obtíží a neúčelných nákladů přímo, dožádání není namístě (princip hospodárnosti není naplněn). (b) Šlo-li by o rozhodnutí o věci samé, dožádat nelze — dožádání kryje jen dílčí úkony, nikoli rozhodovací činnost.
+
+#### G. Protiargumenty a rizika
+
+- *Protiargument:* „Okresní soudy nepatří do správního soudnictví, nemohou tedy nic dělat." — Neutralizace: § 10 je výslovně využívá jako **dožádané** orgány pro dílčí úkony, nikoli k rozhodování; rozhodovací pravomoc zůstává nedotčena.
+- *Protiargument:* „Dožádáním se soud zbavuje věci." — Neutralizace: dožadující soud zůstává pánem řízení; dožádaný provádí jen vymezený úkon a výsledek vrací.
+- *Slabé místo:* musí být doloženo naplnění některé z podmínek (obtíže / neúčelné náklady / neproveditelnost v obvodu); jinak je dožádání nehospodárné a nadbytečné.
+
+#### H. Praktický závěr
+
+Dožádání využijte pro dílčí úkony, které příslušný soud nemůže provést účelně sám; rozhodování o věci zůstává jemu. Dožádaným bývá okresní soud nebo specializovaný senát KS v místě proveditelnosti úkonu.
+
+**Checklist (advokát / soud / správní orgán / adresát normy):**
+- [ ] Jde o **dílčí úkon**, nikoli o rozhodování o věci samé?
+- [ ] Je naplněna některá podmínka § 10 (obtíže / neúčelné náklady / neproveditelnost v obvodu)?
+- [ ] Je dožádaným orgánem okresní soud nebo specializovaný senát KS v místě úkonu?
+- [ ] Zůstává příslušný (dožadující) soud pánem řízení a hodnotí výsledek úkonu?
+
+**Typicky rozhodné důkazy / podklady:** návrhy na provedení úkonu, údaje o místě pobytu svědka / o místě ohledání, doklad o obtížích či neúčelnosti nákladů provedení úkonu příslušným soudem.
 
 ---
 
