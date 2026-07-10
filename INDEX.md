@@ -56,3 +56,7 @@ Doslovná citace všech 143 paragrafů (§ 1 – § 135 včetně písmenných; n
 ## Stav prací
 
 Komentář je **kompletní** — pokrývá všech 143 paragrafů zákona (§ 1 – § 135). Celkový rozsah výkladu cca 72 000 slov.
+
+## Zásady z místní judikatury
+
+- [ZASADY.md](ZASADY.md) — právní zásady a judikatorní teze extrahované výhradně z místní složky `judikatura/`, bez mazání existujících citací.
