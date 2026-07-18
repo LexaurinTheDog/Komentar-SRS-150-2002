@@ -88,60 +88,6 @@ Ustanovení slouží k bleskové nápravě překážek na prahu volebního práv
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=017e7303b29dcd7fdcba generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 88 — Ochrana ve věcech voličů
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Jestliže obecní úřad neodstraní chyby nebo nedostatky v seznamu voličů, může se osoba tím dotčená obrátit na soud příslušný podle sídla obecního úřadu, který neodstranil chyby nebo nedostatky, s návrhem na vydání rozhodnutí o provedení opravy nebo doplnění seznamu voličů.
->
-> (2) Jestliže obecní úřad nevyhoví žádosti o vydání voličského průkazu, nezaznamená v informačním systému správy voleb údaj o hlasování voliče v jiném volebním okrsku nebo neprovede výmaz údaje o hlasování ve zvláštním volebním okrsku, může se osoba tím dotčená obrátit na soud příslušný podle sídla obecního úřadu s návrhem na vydání rozhodnutí ke zjednání nápravy.
->
-> (3) Jestliže zastupitelský úřad nevyhoví žádosti o vydání voličského průkazu, nevyhoví žádosti o zápis údaje o hlasování ve zvláštním volebním okrsku, nezaznamená v informačním systému správy voleb údaj o hlasování v jiném volebním okrsku nebo nevyhoví žádosti o vydání písemností ke korespondenčnímu hlasování, může se osoba tím dotčená obrátit na soud příslušný podle sídla Ministerstva zahraničních věcí s návrhem na vydání rozhodnutí ke zjednání nápravy.
->
-> (4) Účastníky řízení jsou navrhovatel a správní orgán uvedený v odstavci 1, [[#§ 2|2]] nebo [[#§ 3|3.]] V řízení podle odstavce 1 je účastníkem i Ministerstvo vnitra a obecní úřad, který způsobil v seznamu voličů napadenou chybu nebo nedostatek.
->
-> (5) Soud rozhodne bez jednání usnesením, a to do 3 pracovních dnů poté, kdy návrh došel soudu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 2, § 3
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=017e7303b29dcd7fdcba -->
-
 ### § 89 — Ochrana ve věcech registrace
 
 <!-- AUTOCITACE:§89 -->
@@ -225,66 +171,6 @@ Ustanovení chrání vstup do volebního klání ve třech situacích. Volební 
 **Typicky rozhodné důkazy / podklady:** podaná kandidátní listina a přílohy, rozhodnutí registračního úřadu, registrační spis napadené listiny, petiční archy a doklady o splnění zákonných podmínek.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=2cbdb9f5ebbec74b40b4 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 89 — Ochrana ve věcech registrace
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Soudní ochrany se lze domáhat ve věcech, v nichž správní orgán podle zvláštních zákonů20)
->
-> - a) odmítl kandidátní listinu,
->
-> - b) škrtl kandidáta na kandidátní listině,
->
-> - c) registroval kandidátní listinu.
->
-> (2) Návrhem podle odstavce 1 písm. a) se může volební strana, která podala kandidátní listinu, a ve volbě prezidenta i kandidát domáhat vydání rozhodnutí o povinnosti správního orgánu kandidátní listinu registrovat. Účastníky jsou navrhovatel a správní orgán.
->
-> (3) Návrhem podle odstavce 1 písm. b) se může volební strana, která podala kandidátní listinu, nebo ten, kdo byl z této kandidátní listiny vyškrtnut, domáhat vydání rozhodnutí o ponechání kandidáta na kandidátní listině. Účastníky jsou navrhovatel a správní orgán.
->
-> (4) Návrhem podle odstavce 1 písm. c) se může volební strana, která podala kandidátní listinu, domáhat vydání rozhodnutí o zrušení registrace kandidátní listiny jiné volební strany. Účastníky jsou navrhovatel, správní orgán, který provedl registraci, a ten, o jehož registraci se jedná.
->
-> (5) Soud rozhodne usnesením, a to do patnácti dnů poté, kdy návrh došel soudu; došlo-li k rozpuštění Poslanecké sněmovny, rozhodne soud do pěti dnů. Jednání není třeba nařizovat.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=2cbdb9f5ebbec74b40b4 -->
 
 ### § 90 — Neplatnost voleb a hlasování
 
@@ -383,60 +269,6 @@ Ustálená rozhodovací praxe správních soudů (zejména NSS) staví přezkum 
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=ed67995849725598945a generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 90 — Neplatnost voleb a hlasování
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Za podmínek stanovených zvláštními zákony20) může se občan nebo volební strana návrhem domáhat rozhodnutí soudu o neplatnosti voleb nebo neplatnosti hlasování anebo neplatnosti volby kandidáta.
->
-> (2) V řízení o návrhu na neplatnost voleb nebo na neplatnost hlasování jsou účastníky navrhovatel, příslušný volební orgán, volební strana, na jejíž kandidátní listině byl uveden kandidát, jehož volba byla napadena, nebo nezávislý kandidát. V řízení o návrhu na neplatnost volby kandidáta jsou účastníky navrhovatel, příslušný volební orgán a ten, jehož volba byla napadena.
->
-> (3) Soud rozhodne usnesením, a to do dvaceti dnů poté, kdy návrh došel soudu. Jednání není třeba nařizovat.
->
-> (4) Pokud soud rozhodne o neplatnosti volby kandidáta, může současně vyhlásit za zvoleného toho, kdo byl řádně zvolen. Rozhodnutí o neplatnosti volby kandidáta zašle soud Státní volební komisi nejpozději do dvou pracovních dnů po nabytí právní moci.
->
-> (5) Za podmínek stanovených zvláštním zákonem25) se může volební strana, která navrhla kandidáta na funkci prezidenta republiky, domáhat rozhodnutí soudu o neplatnosti volby. V řízení o neplatnosti volby jsou účastníky navrhovatel, příslušný volební orgán, volební strana, na jejíž kandidátní listině byl uveden kandidát, jehož volba byla napadena, a ten, jehož volba byla napadena. Soud rozhodne usnesením, a to do patnácti dnů poté, kdy návrh došel soudu. Jednání není třeba nařizovat. Rozhodne-li soud o neplatnosti části volby prezidenta republiky, určí v usnesení, od kterého úkonu se volba prezidenta republiky bude opakovat. Pokud soud shledá chybu ve výpočtu volebního orgánu při zjišťování výsledku hlasování, uloží povinnost příslušným volebním orgánům upravit zápis o výsledku volby prezidenta republiky a ten vyhlásit.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=ed67995849725598945a -->
-
 ### § 91 — Ochrana ve věcech zániku mandátu
 
 <!-- AUTOCITACE:§91 -->
@@ -503,56 +335,6 @@ Mandát člena zastupitelstva může zaniknout z různých zákonem stanovených
 **Typicky rozhodné důkazy / podklady:** usnesení/rozhodnutí o zániku mandátu, doklady k důvodu zániku (smlouvy, rozsudky, prohlášení o rezignaci), zápis ze zasedání zastupitelstva.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=0f9b856c587bc0d01436 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 91 — Ochrana ve věcech zániku mandátu
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Za podmínek stanovených zvláštními zákony21) může se člen zastupitelstva, jehož mandát zanikl, nebo volební strana, na jejíž kandidátní listině byl člen zastupitelstva zařazen, domáhat zrušení usnesení zastupitelstva nebo zrušení rozhodnutí správního orgánu, který o zániku mandátu člena zastupitelstva rozhodl.
->
-> (2) Účastníky jsou navrhovatel a ten, kdo byl k podanému návrhu také oprávněn, územní samosprávný celek, o usnesení jehož zastupitelstva jde, popřípadě správní orgán, který rozhodnutí vydal.
->
-> (3) Soud rozhodne usnesením, a to do dvaceti dnů poté, kdy návrh došel soudu. Jednání není třeba nařizovat.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=0f9b856c587bc0d01436 -->
 
 ### § 91a — Ochrana ve věcech místního referenda
 
@@ -638,64 +420,6 @@ Typy a) a b) chrání **právo iniciovat referendum** proti obstrukci obce; typy
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=bdb668547f932bbc41ae generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 91a — Ochrana ve věcech místního referenda
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Návrhem se u soudu lze za podmínek stanovených zvláštním zákonem21a) domáhat
->
-> - a) určení, že návrh na konání místního referenda nemá nedostatky,
->
-> - b) vyhlášení místního referenda,
->
-> - c) vyslovení neplatnosti rozhodnutí přijatého v místním referendu,
->
-> - d) vyslovení neplatnosti hlasování v místním referendu.
->
-> (2) Účastníky řízení jsou přípravný výbor21b) a příslušná obec, městská část nebo městský obvod územně členěného statutárního města, městská část hlavního města Prahy nebo hlavní město Praha a navrhovatel.
->
-> (3) Soud rozhodne usnesením do 30 dnů. Jednání není třeba nařizovat.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=bdb668547f932bbc41ae -->
-
 ### § 91b — Ochrana ve věcech krajského referenda
 
 <!-- AUTOCITACE:§91b -->
@@ -766,64 +490,6 @@ Procesní režim je shodný: **přípravný výbor** + **kraj** jako účastníc
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=a7d9257c5862f435a612 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 91b — Ochrana ve věcech krajského referenda
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Návrhem se u soudu lze za podmínek stanovených zvláštním zákonem21c) domáhat
->
-> - a) určení, že návrh na konání krajského referenda nemá nedostatky,
->
-> - b) vyhlášení krajského referenda,
->
-> - c) vyslovení neplatnosti rozhodnutí přijatého v krajském referendu,
->
-> - d) vyslovení neplatnosti hlasování v krajském referendu.
->
-> (2) Účastníky řízení jsou přípravný výbor21d) a příslušný kraj a navrhovatel.
->
-> (3) Soud rozhodne usnesením do 30 dnů. Jednání není třeba nařizovat.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=a7d9257c5862f435a612 -->
-
 ### § 92 — Nepřípustnost návrhu
 
 <!-- AUTOCITACE:§92 -->
@@ -877,52 +543,6 @@ Toto stručné ustanovení doplňuje obecné důvody nepřípustnosti návrhu o 
 **Typicky rozhodné důkazy / podklady:** podání s vyznačeným datem doručení, doklad o místní/věcné příslušnosti (sídlo orgánu), volební zákon stanovící lhůtu.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=b27678882f35a838921d generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 92 — Nepřípustnost návrhu
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> Návrh je nepřípustný též tehdy, byl-li podán u věcně nebo místně nepříslušného soudu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=b27678882f35a838921d -->
 
 ### § 93 — Zvláštní ustanovení o řízení
 
@@ -1004,60 +624,6 @@ Specifický **dvojkolejný režim doručování**: primárně **vyvěšením na 
 **Typicky rozhodné důkazy / podklady:** kandidátní listina, písemné sdělení kandidáta o samostatném jednání, doklad o zmocněnci strany, úřední deska soudu (doručení a právní moc).
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=e4e560b6b237432469e7 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 93 — Zvláštní ustanovení o řízení
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Ustanovení tohoto zákona o povinném zastoupení se neužijí; to neplatí o zastoupení zákonným zástupcem. Kandidáta, který je účastníkem, zastupuje v řízení volební strana, na jejíž kandidátní listině byl tento kandidát uveden, ledaže kandidát soudu písemně sdělí, že bude v řízení jednat samostatně. Jestliže volební strana nemá právní osobnost, jedná za ni v řízení její zmocněnec podle zvláštního zákona, a není-li ho, osoba uvedená mezi navrhovateli kandidáta nebo na kandidátní listině na prvním místě.
->
-> (2) Návrh, jímž se řízení zahajuje, nebo úkony, jimiž se řízením nebo jeho předmětem disponuje, lze provést pouze písemně nebo ústně do protokolu u věcně a místně příslušného soudu.
->
-> (3) Zmeškání lhůty k podání návrhu nelze prominout.
->
-> (4) Na náhradu nákladů řízení nemá žádný z účastníků právo.
->
-> (5) Rozhodnutí a jiné písemnosti v řízení soud doručuje účastníkům a osobám zúčastněným na řízení vyvěšením na úřední desce soudu. Rozhodnutí, o kterém to stanoví předseda senátu, a rozhodnutí, kterým se řízení končí, vedle toho soud doručí zvlášť účastníkům a osobám zúčastněným na řízení. Zvlášť se doručuje i osobě, které je v rozhodnutí uložena povinnost něco konat. Rozhodnutí nabývá právní moci dnem vyvěšení.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=e4e560b6b237432469e7 -->
 
 ## Díl 5 — Zvláštní řízení ve věcech politických stran a politických hnutí (§ 94–96)
 
@@ -1148,60 +714,6 @@ Okruh účastníků určuje **zvláštní zákon** (zákon o sdružování v pol
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=9cc8abbb599def3bbd91 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 94 — Návrh
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Návrhem se u soudu lze za podmínek stanovených zvláštním zákonem domáhat
->
-> - a) určení, že návrh na registraci, popřípadě návrh na registraci změny stanov nemá nedostatky,22)
->
-> - b) rozpuštění politické strany nebo politického hnutí, pozastavení nebo znovuobnovení jejich činnosti.23)
->
-> (2) Návrh podle odstavce 1 písm. b), s výjimkou návrhu na znovuobnovení činnosti, je nepřípustný, byl-li podán v době, o níž zvláštní zákon stanoví, že v ní nelze činnost politické strany nebo politického hnutí pozastavit nebo je rozpustit. Byl-li však návrh podán předtím, soud řízení na tuto dobu přeruší.
->
-> (3) Účastníky jsou ti, o nichž to stanoví zvláštní zákon.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=9cc8abbb599def3bbd91 -->
-
 ### § 95 — Příslušnost
 
 <!-- AUTOCITACE:§95 -->
@@ -1265,52 +777,6 @@ Pro nejcitlivější věci — **rozpuštění, pozastavení a znovuobnovení č
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=93ff09dd19f1d60f39aa generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 95 — Příslušnost
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> K řízení o návrhu podle ustanovení § 94 odst. 1 písm. b) je příslušný Nejvyšší správní soud.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 94
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=93ff09dd19f1d60f39aa -->
-
 ### § 96 — Rozsudek
 
 <!-- AUTOCITACE:§96 -->
@@ -1369,52 +835,6 @@ Toto pravidlo odráží **povahu zásahu pro futuro**: soud nehodnotí minulé p
 **Typicky rozhodné důkazy / podklady:** aktuální stanovy a doklady o vedení strany, finanční zprávy, doklady o nápravě závadného stavu, programové dokumenty, důkazy o pokračující protiprávní činnosti.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=24d382a114758619245b generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 96 — Rozsudek
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> O návrhu podle ustanovení § 94 odst. 1 písm. b) rozhoduje soud podle skutkového stavu, který tu je v době rozhodnutí soudu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 94
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=24d382a114758619245b -->
 
 ## Díl 6 — Řízení o kompetenčních žalobách (§ 97–101)
 
@@ -1506,64 +926,6 @@ K řízení je výlučně příslušný **Nejvyšší správní soud** — odpov
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=132f01ac929eb4596a7e generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 97 — Kompetenční spor
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Soud rozhoduje kladný nebo záporný kompetenční spor, jehož stranami jsou
->
-> - a) správní úřad a orgán územní, zájmové nebo profesní samosprávy, nebo
->
-> - b) orgány územní, zájmové nebo profesní samosprávy navzájem, anebo
->
-> - c) ústřední správní úřady navzájem.
->
-> (2) Kladným kompetenčním sporem je spor, ve kterém si správní orgány osobují pravomoc vydat rozhodnutí o tomtéž právu nebo povinnosti téhož účastníka řízení před správním orgánem.
->
-> (3) Záporným kompetenčním sporem je spor, ve kterém správní orgány popírají svou pravomoc vydat rozhodnutí o tomtéž právu nebo povinnosti téhož účastníka řízení před správním orgánem.
->
-> (4) K řízení je příslušný Nejvyšší správní soud.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=132f01ac929eb4596a7e -->
-
 ### § 98 — Žalobní legitimace a účastníci řízení
 
 <!-- AUTOCITACE:§98 -->
@@ -1647,66 +1009,6 @@ Každý, kdo byl účastníkem řízení, v němž spor vznikl, a sám žalobu n
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=5d0f2d4fca09d9c09172 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 98 — Žalobní legitimace a účastníci řízení
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Žalobu je oprávněn podat
->
-> - a) správní orgán, který si v kladném kompetenčním sporu osobuje pravomoc o věci vydat rozhodnutí a popírá pravomoc správního orgánu, který ve věci vede řízení nebo rozhodl,
->
-> - b) správní orgán, který v záporném kompetenčním sporu popírá svou pravomoc o věci vést řízení a rozhodovat a tvrdí, že tato pravomoc náleží jinému správnímu orgánu, který svou pravomoc popřel,
->
-> - c) ten, o jehož právech nebo povinnostech bylo nebo mělo být rozhodováno v řízení před správním orgánem.
->
-> (2) Žalovaným je správní orgán, který je druhou stranou kompetenčního sporu; je-li podána žaloba osobou uvedenou v odstavci 1 písm. c), jsou žalovanými správní orgány, mezi nimiž je pravomoc sporná.
->
-> (3) Má-li soud za to, že řízení a vydání rozhodnutí může být v pravomoci jiného správního orgánu než toho, který je označen žalobou za účastníka kompetenčního sporu, usnesením jej přibere do řízení jako dalšího žalovaného.
->
-> (4) Je-li stranou kompetenčního sporu správní úřad, jedná za něj ústřední orgán státní správy příslušný podle úseku státní správy; není-li jej nebo je-li sporná také tato jeho příslušnost, jedná v řízení správní úřad sám.
->
-> (5) Každý, kdo byl účastníkem řízení, v němž kompetenční spor vznikl, má postavení osoby zúčastněné na řízení, nepodal-li žalobu sám.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=5d0f2d4fca09d9c09172 -->
-
 ### § 99 — Nepřípustnost
 
 <!-- AUTOCITACE:§99 -->
@@ -1771,58 +1073,6 @@ Každý, kdo byl účastníkem řízení, v němž spor vznikl, a sám žalobu n
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=5153282f211af337d4df generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 99 — Nepřípustnost
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> Žaloba je nepřípustná,
->
-> - a) nejde-li o kompetenční spor, nebo
->
-> - b) přísluší-li rozhodovat o kompetenčním sporu jinému orgánu podle zvláštního zákona, anebo
->
-> - c) lze-li na návrh žalobce kompetenční spor odstranit, a to i jako otázku předběžnou, v jiném řízení podle tohoto nebo zvláštního zákona, s výjimkou ústavní stížnosti.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=5153282f211af337d4df -->
-
 ### § 100 — Rozhodnutí
 
 <!-- AUTOCITACE:§100 -->
@@ -1884,54 +1134,6 @@ Vydal-li **nepravomocný/nepříslušný orgán** přesto rozhodnutí (typicky v
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=378d3bb9a3ebc5c56fc3 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 100 — Rozhodnutí
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Soud vychází ze skutkového a právního stavu, který tu je v době jeho rozhodnutí.
->
-> (2) Neodmítne-li soud žalobu, nezastaví-li řízení nebo nerozhodne-li o postoupení věci, rozsudkem určí, který ze správních orgánů má pravomoc vydat rozhodnutí ve věci uvedené v žalobě. Současně vysloví nicotnost všech rozhodnutí správních orgánů nebo jejich jednotlivých výroků, pokud jsou v rozporu s určením pravomoci soudem; ustanovení § 76 odst. 2 platí obdobně.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 76
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=378d3bb9a3ebc5c56fc3 -->
-
 ### § 101 — Náhrada nákladů řízení
 
 <!-- AUTOCITACE:§101 -->
@@ -1985,52 +1187,6 @@ Stejně jako ve volebním soudnictví (§ 93 odst. 4) platí, že **žádný ú�
 **Typicky rozhodné důkazy / podklady:** žádné zvláštní k nákladovému výroku; postačí samotná povaha řízení jako kompetenčního sporu (rozhodnutí ve věci samé).
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=6b4f5de64e6a57f85865 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 101 — Náhrada nákladů řízení
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> Žádný z účastníků nemá právo na náhradu nákladů řízení.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=6b4f5de64e6a57f85865 -->
 
 ## Díl 7 — Řízení o zrušení opatření obecné povahy nebo jeho části (§ 101a–101d)
 
@@ -2146,60 +1302,6 @@ Pasivně legitimován je **ten, kdo OOP vydal** — typicky **obec** (územní p
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=4674597cb451db24f3be generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 101a
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Návrh na zrušení opatření obecné povahy nebo jeho částí je oprávněn podat ten, kdo tvrdí, že byl na svých právech opatřením obecné povahy, vydaným správním orgánem, zkrácen. Ten, kdo je oprávněn ve věci, ve které bylo opatření obecné povahy užito, podat ve správním soudnictví žalobu nebo jiný návrh, může současně s takovou žalobou nebo návrhem navrhnout zrušení tohoto opatření obecné povahy nebo jeho části; jsou-li však žaloba nebo jiný návrh podávány po uplynutí lhůty podle § 101b odst. 1, může navrhnout pouze, aby soud rozhodl, že se takové opatření obecné povahy nebo jeho část v této věci nepoužijí, pokud by jinak byly dány důvody pro jejich zrušení. Soud umožní tomu, kdo napadené opatření obecné povahy vydal, aby se k návrhu na nepoužití opatření obecné povahy nebo jeho části vyjádřil; ustanovení § 78 odst. 8 se použije obdobně.
->
-> (2) Návrh na zrušení opatření obecné povahy nebo jeho částí je oprávněn podat nejvyšší státní zástupce, jestliže k jeho podání shledá závažný veřejný zájem.
->
-> (3) Návrh na zrušení opatření obecné povahy nebo jeho částí je oprávněn podat veřejný ochránce práv nebo ochránce práv dětí, jestliže k jeho podání prokáže závažný veřejný zájem.
->
-> (4) Návrh na zrušení opatření obecné povahy nebo jeho částí, vydaného krajem, může podat též obec.
->
-> (5) Odpůrcem je ten, kdo vydal opatření obecné povahy, jehož zrušení nebo zrušení jeho části je navrhováno.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 101b, § 78
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=4674597cb451db24f3be -->
-
 ### § 101b — Lhůta, náležitosti návrhu, rozhodný stav
 
 <!-- AUTOCITACE:§101b -->
@@ -2272,60 +1374,6 @@ Soud vychází ze **skutkového a právního stavu ke dni vydání OOP** (*ex tu
 **Typicky rozhodné důkazy / podklady:** doklad o datu nabytí účinnosti OOP, návrh s úplnými návrhovými body, podklady ke stavu věci ke dni vydání OOP (odůvodnění OOP, spis o jeho pořízení).
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=8f6686768c8c5e2b5ac8 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 101b
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Návrh lze podat do 1 roku ode dne, kdy návrhem napadené opatření obecné povahy nabylo účinnosti. Zmeškání lhůty pro podání návrhu nelze prominout, a to ani ve vazbě na navazující správní rozhodnutí, opatření nebo jiný úkon nahrazující rozhodnutí.
->
-> (2) Návrh podle § 101a odst. 2 a [[#§ 3|3]] může oprávněný navrhovatel podat do 3 let ode dne, kdy návrhem napadené opatření obecné povahy nabylo účinnosti, nestanoví-li zvláštní zákon jinak.
->
-> (3) Návrh kromě obecných náležitostí podání (§ 37 odst. 2 a [[#§ 3|3]]) musí obsahovat návrhové body, z nichž musí být patrno, z jakých skutkových a právních důvodů považuje navrhovatel opatření obecné povahy nebo jeho část za nezákonné. Obsahuje-li návrh tyto náležitosti, nelze již v dalším řízení návrh rozšiřovat na dosud nenapadené části opatření obecné povahy nebo jej rozšiřovat o další návrhové body. Navrhovatel může kdykoli za řízení návrhové body omezit.
->
-> (4) Při přezkoumání opatření obecné povahy vychází soud ze skutkového a právního stavu, který tu byl v době vydání opatření obecné povahy.
->
-> (5) Ustanovení [[#§ 34|§ 34]], s výjimkou odst. 2 věty první a odst. 4, a [[#§ 76|§ 76]] se použijí přiměřeně.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 101a, § 3, § 37, § 34, § 76
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=8f6686768c8c5e2b5ac8 -->
 
 ### § 101d — Rozsudek a jeho účinky; algoritmus přezkumu
 
@@ -2423,60 +1471,6 @@ Ustálená rozhodovací praxe NSS (zejména rozšířeného senátu) přezkoumá
 **Typicky rozhodné důkazy / podklady:** územní plán a jeho odůvodnění (zejm. vypořádání námitek), srovnání regulace okolních ploch, doklady k proceduře pořizování, podklady k navazujícím rozhodnutím a nabytým právům.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=0f5138e563b73121bb31 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 101d — Rozsudek a jeho účinky
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Při rozhodování je soud vázán rozsahem a důvody návrhu. K vadám řízení o vydání opatření obecné povahy, o nichž nelze mít důvodně za to, že mohly mít vliv na zákonnost, popřípadě správnost napadeného opatření obecné povahy, se nepřihlíží.
->
-> (2) Dojde-li soud k závěru, že opatření obecné povahy nebo jeho části jsou v rozporu se zákonem, nebo že ten, kdo je vydal, překročil meze své působnosti a pravomoci, anebo že opatření obecné povahy nebylo vydáno zákonem stanoveným způsobem, opatření obecné povahy nebo jeho části zruší v nezbytně nutném rozsahu, a to dnem právní moci rozsudku, nebo k pozdějšímu dni, který v rozsudku určí. Není-li návrh důvodný, soud jej zamítne. Soud o návrhu na zrušení opatření obecné povahy nebo jeho částí rozhodne do devadesáti dnů poté, kdy návrh došel soudu.
->
-> (3) Ke zrušení opatření obecné povahy nebo jeho části přihlédne soud při přezkumu rozhodnutí nebo jiných úkonů správních orgánů, při jejichž vydání bylo opatření obecné povahy užito, byť byly vydány před tímto zrušením; při tom je povinen zohlednit práva osob nabytá v dobré víře a ochranu veřejného zájmu.
->
-> (4) Bylo-li na základě opatření obecné povahy, které bylo zrušeno, nebo bylo-li na základě části opatření obecné povahy, která byla zrušena, rozhodnuto o správním deliktu a toto rozhodnutí nabylo právní moci, ale nebylo dosud vykonáno, je zrušení takového opatření obecné povahy nebo jeho části důvodem pro obnovu řízení podle ustanovení příslušného procesního předpisu.
->
-> (5) Práva a povinnosti z právních vztahů vzniklých před zrušením opatření obecné povahy nebo jeho části zůstávají nedotčena.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=0f5138e563b73121bb31 -->
 
 ### Vztah k územním plánům — shrnutí pro praxi
 
@@ -2582,58 +1576,6 @@ Ustálená rozhodovací praxe NSS (zejména rozšířeného senátu) přezkoumá
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=fe57f016ece3d8d4cfdd generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 101e
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Návrh na zrušení služebního předpisu je oprávněn podat nejvyšší státní tajemník do 30 dnů ode dne marného uplynutí lhůty pro zjednání nápravy podle zákona o státní službě.
->
-> (2) Návrh na zrušení služebního předpisu musí kromě obecných náležitostí podání (§ 37 odst. 2 a [[#§ 3|3]]) obsahovat návrhové body, z nichž musí být patrno, z jakých skutkových a právních důvodů považuje navrhovatel služební předpis nebo jeho část za nezákonný. Obsahuje-li návrh tyto náležitosti, nelze již v dalším řízení návrh rozšiřovat na dosud nenapadené části služebního předpisu nebo jej rozšiřovat o další návrhové body. Navrhovatel může kdykoli za řízení návrhové body omezit.
->
-> (3) Ustanovení [[#§ 34|§ 34]], s výjimkou odstavce 2 věty první a odstavce 4, a [[#§ 76|§ 76]] se použijí přiměřeně.
->
-> (4) K řízení o návrhu na zrušení služebního předpisu je příslušný Městský soud v Praze.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 37, § 3, § 34, § 76
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=fe57f016ece3d8d4cfdd -->
-
 ### § 101f — Rozsudek a jeho účinky
 
 <!-- AUTOCITACE:§101f -->
@@ -2704,58 +1646,6 @@ Ustálená rozhodovací praxe NSS (zejména rozšířeného senátu) přezkoumá
 **Typicky rozhodné důkazy / podklady:** napadený služební předpis, rozsudek o jeho zrušení, pravomocná rozhodnutí o kárných opatřeních vydaná na jeho základě a doklady o jejich (ne)vykonání.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=f3a7bea71bf163dee6b3 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 101f — Rozsudek a jeho účinky
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Při rozhodování je soud vázán rozsahem a důvody návrhu.
->
-> (2) Dojde-li soud k závěru, že služební předpis nebo jeho část je v rozporu se zákonem, nebo že ten, kdo jej vydal, překročil meze své působnosti a pravomoci, anebo že služební předpis nebyl vydán zákonem stanoveným způsobem, služební předpis nebo jeho část zruší dnem, který v rozsudku určí. Není-li návrh důvodný, soud jej zamítne.
->
-> (3) Bylo-li na základě služebního předpisu, který byl zrušen, nebo bylo-li na základě části služebního předpisu, která byla zrušena, rozhodnuto o kárném opatření a toto rozhodnutí nabylo právní moci, ale nebylo dosud vykonáno, je zrušení takového služebního předpisu nebo jeho části důvodem pro obnovu řízení podle ustanovení příslušného procesního předpisu.
->
-> (4) Práva a povinnosti z právních vztahů vzniklých před zrušením služebního předpisu nebo jeho části zůstávají nedotčena.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=f3a7bea71bf163dee6b3 -->
 
 ## Synoptická tabulka — Díly 4–8
 

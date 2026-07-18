@@ -81,52 +81,6 @@ V praxi § 102 odpovídá na tři otázky: co lze napadnout (pravomocné rozhodn
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=fc23d28bb08ab18b6e39 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 102 — Přípustnost
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> Kasační stížnost je opravným prostředkem proti pravomocnému rozhodnutí krajského soudu ve správním soudnictví, jímž se účastník řízení, z něhož toto rozhodnutí vzešlo, nebo osoba zúčastněná na řízení (dále jen „stěžovatel“) domáhá zrušení soudního rozhodnutí. Kasační stížnost je přípustná proti každému takovému rozhodnutí, není-li dále stanoveno jinak.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=fc23d28bb08ab18b6e39 -->
-
 ### § 103 — Důvody kasační stížnosti
 
 <!-- AUTOCITACE:§103 -->
@@ -221,64 +175,6 @@ Ustanovení odstavce 1 se užije **přiměřeně** také na kasační stížnost
 **Typicky rozhodné důkazy / podklady:** odůvodnění napadeného rozsudku, žalobní body uplatněné u krajského soudu, správní spis (oporu skutkové podstaty), protokoly o složení a obsazení soudu.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=1df18bd0f629ce7e3c2d generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 103 — Důvody kasační stížnosti
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Kasační stížnost lze podat pouze z důvodu tvrzené
->
-> - a) nezákonnosti spočívající v nesprávném posouzení právní otázky soudem v předcházejícím řízení,
->
-> - b) vady řízení spočívající v tom, že skutková podstata, z níž správní orgán v napadeném rozhodnutí vycházel, nemá oporu ve spisech nebo je s nimi v rozporu, nebo že při jejím zjišťování byl porušen zákon v ustanoveních o řízení před správním orgánem takovým způsobem, že to mohlo ovlivnit zákonnost, a pro tuto důvodně vytýkanou vadu soud, který ve věci rozhodoval, napadené rozhodnutí správního orgánu měl zrušit; za takovou vadu řízení se považuje i nepřezkoumatelnost rozhodnutí správního orgánu pro nesrozumitelnost,
->
-> - c) zmatečnosti řízení před soudem spočívající v tom, že chyběly podmínky řízení, ve věci rozhodoval vyloučený soudce nebo byl soud nesprávně obsazen, popřípadě bylo rozhodnuto v neprospěch účastníka v důsledku trestného činu soudce,
->
-> - d) nepřezkoumatelnosti spočívající v nesrozumitelnosti nebo nedostatku důvodů rozhodnutí, popřípadě v jiné vadě řízení před soudem, mohla-li mít taková vada za následek nezákonné rozhodnutí o věci samé,
->
-> - e) nezákonnosti rozhodnutí o odmítnutí návrhu nebo o zastavení řízení.
->
-> (2) Ustanovení odstavce 1 se užije přiměřeně také pro důvody kasační stížnosti směřující proti rozhodnutí krajského soudu o pořádkové pokutě.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=1df18bd0f629ce7e3c2d -->
 
 ### § 104 — Nepřípustnost
 
@@ -388,68 +284,6 @@ Druhá část je vyjádřením **zásady subsidiarity a koncentrace**: kasační
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=b6d2862bd210f7019159 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 104 — Nepřípustnost
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Kasační stížnost ve věcech volebních je nepřípustná.
->
-> (2) Kasační stížnost, která směřuje jen proti výroku o nákladech řízení nebo proti důvodům rozhodnutí soudu, je nepřípustná.
->
-> (3) Kasační stížnost je dále nepřípustná proti rozhodnutí,
->
-> - a) jímž soud rozhodl znovu poté, kdy jeho původní rozhodnutí bylo zrušeno Nejvyšším správním soudem; to neplatí, je-li jako důvod kasační stížnosti namítáno, že se soud neřídil závazným právním názorem Nejvyššího správního soudu,
->
-> - b) jímž se pouze upravuje vedení řízení,
->
-> - c) kterým bylo rozhodnuto o návrhu na přiznání odkladného účinku nebo nařízení předběžného opatření, anebo proti jinému rozhodnutí, které je podle své povahy dočasné,
->
-> - d) kterým bylo rozhodnuto o žádosti o osvobození od soudního poplatku nebo o povinnosti zaplatit soudní poplatek,
->
-> - e) kterým bylo rozhodnuto o návrhu na ustanovení zástupce.
->
-> (4) Kasační stížnost není přípustná, opírá-li se jen o jiné důvody, než které jsou uvedeny v [[#§ 103|§ 103]], nebo o důvody, které stěžovatel neuplatnil v řízení před soudem, jehož rozhodnutí má být přezkoumáno, ač tak učinit mohl.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 103
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=b6d2862bd210f7019159 -->
-
 ### § 104a — Nepřijatelnost
 
 <!-- AUTOCITACE:§104a -->
@@ -522,54 +356,6 @@ K přijetí usnesení o odmítnutí pro nepřijatelnost je třeba **souhlasu vš
 **Typicky rozhodné důkazy / podklady:** napadený rozsudek samosoudce, rešerše dosavadní judikatury NSS k dané otázce, vylíčení tvrzeného zásadního pochybení krajského soudu.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=332044dd2acc72e46120 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 104a — Nepřijatelnost
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Jestliže kasační stížnost ve věcech, v nichž před krajským soudem rozhodoval specializovaný samosoudce, svým významem podstatně nepřesahuje vlastní zájmy stěžovatele, odmítne ji Nejvyšší správní soud pro nepřijatelnost.
->
-> (2) K přijetí usnesení podle odstavce 1 je třeba souhlasu všech členů senátu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=332044dd2acc72e46120 -->
 
 ### § 105 — Účastníci a povinné zastoupení advokátem
 
@@ -645,54 +431,6 @@ Okruh účastníků je tedy zachován z řízení před krajským soudem; nově 
 **Typicky rozhodné důkazy / podklady:** plná moc advokáta, doklad o právnickém vzdělání jednající osoby, doklad o tom, kdo za stěžovatele jedná (výpis z rejstříku), spis krajského soudu k okruhu účastníků.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=3ee4aa3b0ec044729f98 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 105 — Účastníci řízení o kasační stížnosti a jejich zastoupení
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Účastníky řízení o kasační stížnosti jsou stěžovatel a všichni, kdo byli účastníky původního řízení.
->
-> (2) Stěžovatel musí být zastoupen advokátem; to neplatí, má-li stěžovatel, jeho zaměstnanec nebo člen, který za něj jedná nebo jej zastupuje, vysokoškolské právnické vzdělání, které je podle zvláštních zákonů vyžadováno pro výkon advokacie.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=3ee4aa3b0ec044729f98 -->
 
 ### § 106 — Náležitosti, místo a lhůta podání
 
@@ -789,60 +527,6 @@ Nemá-li kasační stížnost všechny náležitosti již při podání, lze je 
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=e53aaeda717f8f8d7f04 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 106 — Náležitosti, místo a lhůta podání
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Kromě obecných náležitostí podání musí kasační stížnost obsahovat označení rozhodnutí, proti němuž směřuje, v jakém rozsahu a z jakých důvodů jej stěžovatel napadá, údaj o tom, kdy mu rozhodnutí bylo doručeno. Ustanovení [[#§ 37|§ 37]] platí obdobně.
->
-> (2) Kasační stížnost musí být podána do dvou týdnů po doručení rozhodnutí, a bylo-li vydáno opravné usnesení, běží tato lhůta znovu od doručení tohoto usnesení. Osobě, která tvrdí, že o ní soud nesprávně vyslovil, že není osobou zúčastněnou na řízení, a osobě, která práva osoby zúčastněné na řízení uplatnila teprve po vydání napadeného rozhodnutí, běží lhůta k podání kasační stížnosti ode dne doručení rozhodnutí poslednímu z účastníků. Zmeškání lhůty k podání kasační stížnosti nelze prominout.
->
-> (3) Nemá-li kasační stížnost všechny náležitosti již při jejím podání, musí být tyto náležitosti doplněny ve lhůtě jednoho měsíce od doručení usnesení, kterým byl stěžovatel vyzván k doplnění podání. Jen v této lhůtě může stěžovatel rozšířit kasační stížnost na výroky dosud nenapadené a rozšířit její důvody. Tuto lhůtu může soud na včasnou žádost stěžovatele z vážných důvodů prodloužit, nejdéle však o další měsíc.
->
-> (4) Kasační stížnost se podává u Nejvyššího správního soudu; lhůta je zachována, byla-li kasační stížnost podána u soudu, který napadené rozhodnutí vydal.
->
-> (5) Byla-li kasační stížnost podána u soudu, který napadené rozhodnutí vydal, předá ji tento soud bez zbytečného odkladu Nejvyššímu správnímu soudu se soudním, případně též se správním spisem.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 37
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=e53aaeda717f8f8d7f04 -->
-
 ### § 107 — Odkladný účinek
 
 <!-- AUTOCITACE:§107 -->
@@ -903,52 +587,6 @@ NSS může odkladný účinek **na návrh stěžovatele přiznat**. Použije se 
 **Typicky rozhodné důkazy / podklady:** doklady o hrozící újmě (ekonomické, osobní), podklady o povaze veřejného zájmu na vykonatelnosti, návrh stěžovatele a jeho odůvodnění.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=90e32777899e48764445 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 107 — Odkladný účinek
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> Kasační stížnost nemá odkladný účinek; Nejvyšší správní soud jej však může na návrh stěžovatele přiznat. Ustanovení § 73 odst. 2 až 5 se užije přiměřeně.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 73
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=90e32777899e48764445 -->
 
 ### § 109 — Řízení před Nejvyšším správním soudem
 
@@ -1046,60 +684,6 @@ Ke **skutečnostem, které stěžovatel uplatnil teprve poté, co bylo vydáno n
 **Typicky rozhodné důkazy / podklady:** napadený rozsudek a jeho odůvodnění, žalobní body, správní rozhodnutí (posouzení nicotnosti), spisy správního orgánu a krajského soudu.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=918b2191132bb5cbb7fa generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 109 — Řízení před Nejvyšším správním soudem
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Má-li kasační stížnost vady, avšak není zjevně opožděná nebo podaná tím, kdo k jejímu podání zjevně není oprávněn, zajistí Nejvyšší správní soud jejich odstranění. Nejsou-li důvody pro jiný postup, Nejvyšší správní soud doručí kasační stížnost ostatním účastníkům řízení a osobám zúčastněným na řízení, poskytne jim možnost vyjádřit se k jejímu obsahu a vyžádá spisy správního orgánu a krajského soudu, který napadené rozhodnutí vydal, popřípadě opatří další podklady potřebné pro rozhodnutí.
->
-> (2) O kasační stížnosti rozhoduje Nejvyšší správní soud zpravidla bez jednání. Považuje-li to za vhodné nebo provádí-li dokazování, nařídí k projednání kasační stížnosti jednání.
->
-> (3) Nejvyšší správní soud je vázán rozsahem kasační stížnosti; to neplatí, je-li na napadeném výroku závislý výrok, který napaden nebyl, nebo je-li rozhodnutí správního orgánu nicotné.
->
-> (4) Nejvyšší správní soud je vázán důvody kasační stížnosti; to neplatí, bylo-li řízení před soudem zmatečné [§ 103 odst. 1 písm. c)] nebo bylo zatíženo vadou, která mohla mít za následek nezákonné rozhodnutí o věci samé, anebo je-li napadené rozhodnutí nepřezkoumatelné [§ 103 odst. 1 písm. d)], jakož i v případech, kdy je rozhodnutí správního orgánu nicotné.
->
-> (5) Ke skutečnostem, které stěžovatel uplatnil poté, kdy bylo vydáno napadené rozhodnutí, Nejvyšší správní soud nepřihlíží.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 103
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=918b2191132bb5cbb7fa -->
 
 ### § 110 — Rozsudek
 
@@ -1203,60 +787,6 @@ Rozhoduje-li NSS o kasační stížnosti v **obdobné věci**, která již byla 
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=a6c9cc87009385d3f4f3 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 110 — Rozsudek
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Dospěje-li Nejvyšší správní soud k tomu, že kasační stížnost je důvodná, rozsudkem zruší rozhodnutí krajského soudu a věc mu vrátí k dalšímu řízení, pokud ve věci sám nerozhodl způsobem podle odstavce 2; jestliže již v řízení před krajským soudem byly důvody pro zastavení řízení, odmítnutí návrhu nebo postoupení věci, rozhodne o tom současně se zrušením rozhodnutí krajského soudu Nejvyšší správní soud. Není-li kasační stížnost důvodná, Nejvyšší správní soud ji rozsudkem zamítne.
->
-> (2) Zruší-li Nejvyšší správní soud rozhodnutí krajského soudu, může současně se zrušením rozhodnutí krajského soudu sám o žalobě nebo návrhu rozhodnout, pokud byly pro takový postup důvody již v řízení před krajským soudem a jestliže dosavadní výsledky řízení ukazují, že je možné o věci rozhodnout. Ustanovení upravující rozhodování v řízení před krajským soudem se použijí obdobně.
->
-> (3) Zruší-li Nejvyšší správní soud rozhodnutí krajského soudu a vrátí-li mu věc k dalšímu řízení, rozhodne krajský soud v novém rozhodnutí i o náhradě nákladů řízení o kasační stížnosti. Rozhodl-li Nejvyšší správní soud současně o odmítnutí návrhu, zastavení řízení, o postoupení věci nebo způsobem podle odstavce 2, rozhodne i o nákladech řízení, které předcházelo zrušenému rozhodnutí krajského soudu.
->
-> (4) Zruší-li Nejvyšší správní soud rozhodnutí krajského soudu a vrátí-li mu věc k dalšímu řízení, je krajský soud vázán právním názorem vysloveným Nejvyšším správním soudem ve zrušovacím rozhodnutí.
->
-> (5) Rozhoduje-li Nejvyšší správní soud o kasační stížnosti v obdobné věci, která již byla předmětem řízení před tímto soudem, může v odůvodnění svého rozhodnutí poukázat už jen na svá dřívější rozhodnutí, jejichž převzatou část v odůvodnění uvede.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=a6c9cc87009385d3f4f3 -->
-
 ## Díl 2 — Obnova řízení
 
 > **Obnova řízení** je **mimořádným opravným prostředkem** směřujícím proti **pravomocnému rozsudku** krajského soudu. Reaguje na **vady skutkového základu** věci — vyšly-li najevo nové důkazy nebo skutečnosti, popř. bylo-li jinak rozhodnuto o předběžné otázce. Na rozdíl od kasační stížnosti (přezkum **právní** povahy u NSS) je obnova zaměřena na **skutkový stav** a rozhoduje o ní **týž soud** (krajský), který napadené rozhodnutí vydal. Je **úzce omezena** co do okruhu věcí (§ 114) — připadá v úvahu jen u rozsudků o ochraně před zásahem správního orgánu a ve věcech politických stran a hnutí.
@@ -1324,52 +854,6 @@ Obnova řízení se na **návrh účastníka** povolí, jsou-li splněny tyto po
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=b3dcc20c144d453d9388 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 111 — Důvody obnovy
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> Řízení ukončené pravomocným rozsudkem se na návrh účastníka obnoví, jestliže vyšly najevo důkazy nebo skutečnosti, které bez jeho viny nebyly nebo nemohly být v původním řízení uplatněny, popřípadě bylo jinak rozhodnuto o předběžné otázce, jestliže výsledek obnoveného řízení může být pro něj příznivější.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=b3dcc20c144d453d9388 -->
-
 ### § 112 — Účastníci řízení
 
 <!-- AUTOCITACE:§112 -->
@@ -1426,52 +910,6 @@ Okruh účastníků tak kopíruje původní řízení a rozšiřuje jej o navrho
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=b61b30bc9607a42eef44 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 112 — Účastníci řízení
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> Účastníkem řízení je ten, kdo podal návrh na obnovu řízení, a dále ti, kdo byli účastníky řízení před soudem, proti jehož rozhodnutí návrh na obnovu řízení směřuje.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=b61b30bc9607a42eef44 -->
-
 ### § 113 — Příslušnost
 
 <!-- AUTOCITACE:§113 -->
@@ -1523,52 +961,6 @@ K řízení o obnově je příslušný **týž soud, který vydal napadené rozh
 **Typicky rozhodné důkazy / podklady:** napadený rozsudek (označení vydávajícího soudu), návrh na obnovu, spis původního řízení.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=09745d61e95325795f7c generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 113 — Příslušnost
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> K řízení je příslušný soud, který vydal rozhodnutí, proti němuž návrh na obnovu řízení směřuje.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=09745d61e95325795f7c -->
 
 ### § 114 — Přípustnost návrhu
 
@@ -1655,60 +1047,6 @@ Obnova řízení je přípustná **JEN proti rozsudku** vydanému ve **dvou** ty
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=ef0a49f5d502d68a7093 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 114 — Přípustnost návrhu
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Obnova řízení je přípustná jen proti rozsudku vydanému v řízení
->
-> - a) o ochraně před zásahem správního orgánu,
->
-> - b) ve věcech politických stran a politických hnutí.
->
-> (2) Obnova řízení není přípustná proti rozhodnutí o kasační stížnosti.
->
-> (3) Obnova řízení není dále přípustná, směřuje-li návrh jen proti důvodům rozhodnutí nebo proti výroku o nákladech řízení.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=ef0a49f5d502d68a7093 -->
-
 ### § 115 — Lhůta k podání návrhu
 
 <!-- AUTOCITACE:§115 -->
@@ -1774,56 +1112,6 @@ Po uplynutí **tříleté objektivní lhůty** lze návrh podat **jen tehdy**, b
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=846ea84fff7aecf79e77 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 115 — Lhůta k podání návrhu
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Návrh na obnovu řízení lze podat ve lhůtě tří měsíců ode dne, kdy ten, kdo obnovu řízení navrhuje, se dozvěděl o důvodu obnovy.
->
-> (2) Po třech letech od právní moci napadeného rozhodnutí však může být návrh podán jen tehdy, jestliže byl zrušen trestní rozsudek, jímž byl soud při svém rozhodování vázán.
->
-> (3) Zmeškání lhůty nelze prominout.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=846ea84fff7aecf79e77 -->
-
 ### § 116 — Náležitosti návrhu
 
 <!-- AUTOCITACE:§116 -->
@@ -1884,52 +1172,6 @@ Návrh na obnovu musí (vedle obecných náležitostí podání) obsahovat:
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=1da8ad9f3a73f44bf47e generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 116 — Náležitosti návrhu
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> Návrh musí obsahovat označení rozhodnutí, proti němuž směřuje, v jakém rozsahu se napadá, zákonný důvod návrhu, vylíčení skutečností, které svědčí o tom, že návrh je podán ve lhůtě, a návrh na provedení důkazů, jimiž má být důvodnost návrhu prokázána.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=1da8ad9f3a73f44bf47e -->
-
 ### § 117 — Odkladný účinek návrhu
 
 <!-- AUTOCITACE:§117 -->
@@ -1987,54 +1229,6 @@ Stejně jako kasační stížnost (§ 107) nemá ani návrh na obnovu **automati
 **Typicky rozhodné důkazy / podklady:** návrh na odkladný účinek a doklady o hrozící újmě, usnesení o povolení obnovy a doklad o jeho právní moci, doklady o vykonatelnosti původního rozhodnutí.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=630c5d1212975f582c9a generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 117 — Odkladný účinek návrhu
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Podaný návrh nemá odkladný účinek; soud jej však může na návrh přiznat. Ustanovení § 73 odst. 2 až 5 se užije přiměřeně.
->
-> (2) Právní mocí rozhodnutí o povolení obnovy se vykonatelnost obnovou dotčeného rozhodnutí odkládá do právní moci rozhodnutí v obnoveném řízení.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 73
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=630c5d1212975f582c9a -->
 
 ### § 118 — Řízení o povolení obnovy
 
@@ -2105,54 +1299,6 @@ V řízení o povolení obnovy je soud **vázán uplatněnými důvody** návrhu
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=e38097ca16a7295b6059 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 118 — Řízení o povolení obnovy
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Soud je vázán uplatněnými důvody návrhu. To neplatí, jestliže na napadeném výroku je závislý výrok, který napaden nebyl.
->
-> (2) Shledá-li soud důvody pro povolení obnovy řízení, usnesením ji povolí; jinak návrh usnesením zamítne.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=e38097ca16a7295b6059 -->
-
 ### § 119 — Řízení obnovené
 
 <!-- AUTOCITACE:§119 -->
@@ -2213,54 +1359,6 @@ Po **pravomocném povolení obnovy** soud **pokračuje v řízení o původním 
 **Typicky rozhodné důkazy / podklady:** usnesení o povolení obnovy, nově navržené důkazy (svědci, listiny), spis původního řízení, podklady k nákladům řízení o povolení obnovy.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=29f83a4ad6c95b285b07 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 119 — Řízení obnovené
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Byla-li obnova řízení pravomocně povolena, pokračuje soud v řízení o původním návrhu. K řádnému zjištění skutkového stavu, který tu byl v době jeho původního rozhodnutí, provede nově navržené důkazy a rozhodne o původním návrhu.
->
-> (2) Novým rozhodnutím se nahrazuje rozhodnutí původní. Ve výroku o nákladech řízení rozhodne soud současně také o nákladech řízení o povolení obnovy řízení.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=29f83a4ad6c95b285b07 -->
 
 ## Díl 3 — Společné ustanovení
 
@@ -2325,52 +1423,6 @@ vše **přiměřeně** specifické povaze kasačního a obnovovacího řízení.
 **Typicky rozhodné důkazy / podklady:** procesní spis, identifikace neupravené procesní otázky, příslušná ustanovení části třetí hlavy I a OSŘ pro posouzení subsidiarity.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=ae7c1d4671d65c08a0d8 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 120
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> Není-li v ustanoveních dílů 1 a [[#§ 2|2]] stanoveno jinak, užijí se přiměřeně ustanovení části třetí hlavy I.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Výslovné vnitřní odkazy v místním znění: § 2
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=ae7c1d4671d65c08a0d8 -->
 
 ## Synoptická tabulka — opravné prostředky podle hlavy III
 

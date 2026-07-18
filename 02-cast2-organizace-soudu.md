@@ -65,54 +65,6 @@ Sídlem je **Brno** — stejně jako u Nejvyššího soudu a Ústavního soudu. 
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=44beb3c31a845c7693d8 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 11
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Zřizuje se Nejvyšší správní soud.
->
-> (2) Sídlem Nejvyššího správního soudu je Brno.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=44beb3c31a845c7693d8 -->
-
 ### § 12 — Postavení NSS a sjednocování rozhodování
 
 <!-- AUTOCITACE:§12 -->
@@ -204,56 +156,6 @@ Specifický nástroj směřující **vně justice — ke správním orgánům**.
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=64d13e3cefd31294abc8 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 12
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Nejvyšší správní soud jako vrcholný soudní orgán ve věcech patřících do pravomoci soudů ve správním soudnictví zajišťuje jednotu a zákonnost rozhodování tím, že rozhoduje o kasačních stížnostech v případech stanovených tímto zákonem, a dále rozhoduje v dalších případech stanovených tímto nebo zvláštním zákonem.
->
-> (2) Nejvyšší správní soud sleduje a vyhodnocuje pravomocná rozhodnutí soudů ve správním soudnictví a na jejich základě v zájmu jednotného rozhodování soudů přijímá stanoviska k rozhodovací činnosti soudů ve věcech určitého druhu.
->
-> (3) V zájmu zákonného a jednotného rozhodování správních orgánů se Nejvyšší správní soud v případech a postupem v tomto zákoně stanoveným může při své rozhodovací činnosti usnést na zásadním usnesení.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=64d13e3cefd31294abc8 -->
-
 ### § 13 — Předseda, místopředseda a soudci NSS
 
 <!-- AUTOCITACE:§13 -->
@@ -342,58 +244,6 @@ Konstrukce „kromě rozhodovací činnosti **také / též**" zdůrazňuje, že
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=e8974355379dc5faf1dc generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 13
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Nejvyšší správní soud se skládá z předsedy soudu, místopředsedy soudu, předsedů kolegií, předsedů senátů a dalších soudců.
->
-> (2) Předsedu a místopředsedu Nejvyššího správního soudu jmenuje z řad soudců tohoto soudu prezident republiky; na odvolávání z těchto funkcí se vztahuje zákon [[o soudech a soudcích|o soudech a soudcích]].
->
-> (3) Funkční období předsedy a místopředsedy Nejvyššího správního soudu je 10 let.
->
-> (4) Rozhodovací činnost Nejvyššího správního soudu vykonávají soudci. Předseda a místopředseda Nejvyššího správního soudu vykonávají kromě rozhodovací činnosti také státní správu Nejvyššího správního soudu v rozsahu stanoveném tímto zákonem. Předsedové kolegií kromě rozhodovací činnosti též organizují a řídí činnost kolegií. Předsedové senátů kromě rozhodovací činnosti též organizují a řídí činnost senátů.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=e8974355379dc5faf1dc -->
-
 ### § 14 — Asistenti soudce
 
 <!-- AUTOCITACE:§14 -->
@@ -474,60 +324,6 @@ Asistent se podílí na rozhodovací činnosti **v rozsahu vyšších soudních 
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=2f070eaa6abaead85ee9 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 14
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Soudci Nejvyššího správního soudu je jmenován alespoň jeden asistent soudce. Pracovní poměr asistenta soudce vzniká jmenováním a řídí se zákoníkem práce, pokud tento zákon nestanoví jinak.
->
-> (2) Asistenta soudce jmenuje a odvolává předseda Nejvyššího správního soudu na návrh soudce, o jehož asistenta se jedná. Funkce asistenta soudce se považuje za zrušenou, zanikne-li funkce příslušného soudce.
->
-> (3) Asistentem soudce může být jmenován bezúhonný občan, který má vysokoškolské vzdělání v magisterském studijním programu v oblasti práva na vysoké škole v České republice. Podmínku bezúhonnosti nesplňuje ten, kdo byl pravomocně odsouzen za trestný čin, pokud se na něj nehledí, jako by odsouzen nebyl.
->
-> (4) Asistent soudce je povinen zachovávat mlčenlivost o věcech, o kterých se dozvěděl v souvislosti s výkonem své funkce, a to i po zániku funkce. Této povinnosti jej může zprostit předseda Nejvyššího správního soudu.
->
-> (5) Asistent soudce je oprávněn podílet se na rozhodovací činnosti soudu v rozsahu stanoveném pro vyšší soudní úředníky zákonem [[o vyšších soudních úřednících|o vyšších soudních úřednících]] a vyšších úřednících státního zastupitelství, jehož ustanovení se na asistenta soudce použijí přiměřeně.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=2f070eaa6abaead85ee9 -->
-
 ### § 15 — Kolegia
 
 <!-- AUTOCITACE:§15 -->
@@ -585,54 +381,6 @@ O **počtu kolegií** rozhoduje **plénum** (zde se zavádí legislativní zkrat
 **Typicky rozhodné důkazy / podklady:** návrh předsedy, zápis a výsledek hlasování pléna, platný rozvrh práce.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=b9c714fda2fc70e08b0d generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 15
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Soudci Nejvyššího správního soudu se zařazují rozvrhem práce do kolegií podle hlavních úseků své činnosti.
->
-> (2) O počtu kolegií rozhoduje plénum Nejvyššího správního soudu (dále jen „plénum“) na návrh předsedy Nejvyššího správního soudu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=b9c714fda2fc70e08b0d -->
 
 ### § 16 — Senáty a rozšířené senáty
 
@@ -722,64 +470,6 @@ Logika je jasná: rozšířený senát musí být **vždy početnější (autori
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=70dbc562afcef3d3234b generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 16
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Nejvyšší správní soud rozhoduje v senátech nebo v rozšířených senátech, nestanoví-li tento zákon, že rozhoduje a činí jednotlivé úkony předseda senátu nebo jím pověřený člen senátu.
->
-> (2) Senát se skládá
->
-> - a) z předsedy a šesti soudců ve věcech volebních, ve věcech místního a krajského referenda, ve věcech politických stran a politických hnutí a v řízení o kompetenčních žalobách,
->
-> - b) z předsedy a dvou soudců v ostatních případech.
->
-> (3) Rozšířený senát se skládá
->
-> - a) z předsedy a šesti soudců, rozhoduje-li o věci postoupené mu senátem složeným podle odstavce 2 písm. b),
->
-> - b) z předsedy a osmi soudců v ostatních případech.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=70dbc562afcef3d3234b -->
-
 ### § 17 — Postoupení věci rozšířenému senátu
 
 <!-- AUTOCITACE:§17 -->
@@ -857,54 +547,6 @@ Postupovat **netřeba**, byl-li odlišný právní názor **již vysloven ve sta
 **Typicky rozhodné důkazy / podklady:** dosavadní rozhodnutí NSS k téže otázce, případné stanovisko, usnesení o postoupení s odůvodněním.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=f9a0a666a3d9a5de867f generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 17
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Dospěl-li senát Nejvyššího správního soudu při svém rozhodování k právnímu názoru, který je odlišný od právního názoru již vyjádřeného v rozhodnutí Nejvyššího správního soudu, postoupí věc k rozhodnutí rozšířenému senátu. Při postoupení svůj odlišný právní názor zdůvodní.
->
-> (2) Ustanovení odstavce 1 neplatí, byl-li odlišný právní názor již vysloven ve stanovisku Nejvyššího správního soudu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=f9a0a666a3d9a5de867f -->
 
 ### § 18 — Předložení právní otázky a zásadní usnesení
 
@@ -988,58 +630,6 @@ Předseda NSS zásadní usnesení:
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=c933d0053bcff84febf1 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 18
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Dospěl-li senát Nejvyššího správního soudu při svém rozhodování opětovně k právnímu názoru, který je odlišný od právního názoru o téže právní otázce, o nějž se opírá rozhodnutí správního orgánu, může předložit tuto právní otázku rozšířenému senátu k posouzení.
->
-> (2) Usnese-li se rozšířený senát na právním názoru shodném s dosavadní rozhodovací činností Nejvyššího správního soudu, přijme jej jako zásadní usnesení.
->
-> (3) Zásadní usnesení uveřejní předseda Nejvyššího správního soudu ve Sbírce rozhodnutí Nejvyššího správního soudu a zašle je správnímu orgánu, jehož se rozhodnutí uvedené v odstavci 1 týkalo, a příslušnému ústřednímu správnímu úřadu.
->
-> (4) Jednací řád Nejvyššího správního soudu (dále jen „jednací řád“) stanoví, ve kterých dalších případech může předseda Nejvyššího správního soudu předložit rozšířenému senátu k posouzení jiné právní otázky.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=c933d0053bcff84febf1 -->
-
 ### § 19 — Stanoviska
 
 <!-- AUTOCITACE:§19 -->
@@ -1118,56 +708,6 @@ Jde o prvek **deliberativnosti** — stanovisko nemá vzniknout odtrženě od pr
 **Typicky rozhodné důkazy / podklady:** počet všech členů kolegia/pléna, prezenční listina, hlasovací protokol, návrh stanoviska, případná vyžádaná vyjádření.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=658f2a697d14cefc2dbc generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 19
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) V zájmu jednotného rozhodování soudů může předseda Nejvyššího správního soudu nebo předseda kolegia Nejvyššího správního soudu nebo rozšířený senát na základě vyhodnocení pravomocných rozhodnutí soudů navrhnout příslušnému kolegiu zaujetí stanoviska. K zaujetí stanoviska je potřebný souhlas většiny všech členů kolegia.
->
-> (2) Jde-li o otázky týkající se více kolegií nebo mezi nimi sporné, může předseda Nejvyššího správního soudu v zájmu jednotného rozhodování soudů na základě vyhodnocení pravomocných rozhodnutí soudů navrhnout zaujetí stanoviska plénu.
->
-> (3) Před zaujetím stanoviska si Nejvyšší správní soud může vyžádat vyjádření správních úřadů a jiných orgánů, správních senátů krajských soudů a jiných osob.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=658f2a697d14cefc2dbc -->
 
 ### § 20 — Plénum
 
@@ -1250,60 +790,6 @@ Pro nejzávažnější rozhodnutí (stanovisko, počet kolegií) je tedy nutná 
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=ed4be6dc8be1b6852c97 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 20
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Plénum se skládá ze všech soudců Nejvyššího správního soudu.
->
-> (2) Plénum se může platně usnášet za přítomnosti nejméně dvou třetin svých členů. K přijetí usnesení je třeba souhlasu nadpoloviční většiny přítomných členů; k zaujetí stanoviska, k rozhodnutí o počtu kolegií je třeba souhlasu nadpoloviční většiny všech členů.
->
-> (3) Předseda Nejvyššího správního soudu svolává plénum, určuje jeho program a řídí jeho zasedání. Předseda Nejvyššího správního soudu je povinen do jednoho měsíce svolat plénum, požádá-li o to nejméně třetina všech soudců Nejvyššího správního soudu; v takovém případě předseda Nejvyššího správního soudu určí program pléna podle návrhu toho, kdo o svolání pléna požádal.
->
-> (4) Zasedání pléna jsou neveřejná.
->
-> (5) Ministr spravedlnosti a předseda Nejvyššího soudu mají právo zúčastnit se zasedání pléna. Na zasedání pléna je možné přizvat také další osoby.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=ed4be6dc8be1b6852c97 -->
-
 ### § 21 — Jednací řád
 
 <!-- AUTOCITACE:§21 -->
@@ -1373,54 +859,6 @@ Jednací řád **konkretizuje** zákonnou úpravu. Demonstrativní výčet (slov
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=6f89f21a61c9b1735ffb generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 21
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Předseda Nejvyššího správního soudu vydává po projednání v plénu jednací řád Nejvyššího správního soudu.
->
-> (2) V jednacím řádu Nejvyšší správní soud upraví zejména podrobněji postup při výkonu soudnictví, při jednání kolegií a pléna, při vytváření senátů a rozšířených senátů, při tvorbě rozvrhu práce, při prověrkách rozhodovací činnosti soudců Nejvyššího správního soudu, při sledování a vyhodnocování pravomocných rozhodnutí soudů, při přijímání zásadních usnesení, při zaujímání stanovisek, při vydávání Sbírky rozhodnutí Nejvyššího správního soudu a vnitřní organizaci Nejvyššího správního soudu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=6f89f21a61c9b1735ffb -->
-
 ### § 22 — Sbírka rozhodnutí Nejvyššího správního soudu
 
 <!-- AUTOCITACE:§22 -->
@@ -1485,52 +923,6 @@ Funkce Sbírky:
 **Typicky rozhodné důkazy / podklady:** napadené rozhodnutí, publikovaný judikát/stanovisko ze Sbírky, srovnání právních otázek.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=ff2587600aea0221160d generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 22
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> Nejvyšší správní soud vydává Sbírku rozhodnutí Nejvyššího správního soudu (dále jen „Sbírka rozhodnutí“), ve které se uveřejňují zejména vybraná rozhodnutí Nejvyššího správního soudu a krajských soudů vydaná ve správním soudnictví a stanoviska a zásadní usnesení Nejvyššího správního soudu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=ff2587600aea0221160d -->
 
 ## Hlava I — Soudcovská rada Nejvyššího správního soudu (§ 23–25)
 
@@ -1597,56 +989,6 @@ Soudcovská rada je **poradním orgánem předsedy NSS** — její stanoviska z�
 **Typicky rozhodné důkazy / podklady:** doklady o zvolení a o jmenování do funkcí, zápisy z jednání rady, evidence složení rady.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=b64735f81a09294499e0 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 23
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Zřizuje se Soudcovská rada Nejvyššího správního soudu (dále jen „soudcovská rada“), která se skládá z pěti členů.
->
-> (2) Funkce člena soudcovské rady je neslučitelná s funkcí předsedy, místopředsedy a předsedy kolegia Nejvyššího správního soudu.
->
-> (3) Soudcovská rada je poradním orgánem předsedy Nejvyššího správního soudu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=b64735f81a09294499e0 -->
 
 ### § 24 — Jednání soudcovské rady
 
@@ -1715,58 +1057,6 @@ Radu svolává, řídí a její program určuje **předseda soudcovské rady** (
 **Typicky rozhodné důkazy / podklady:** prezenční listina, hlasovací protokol, pozvánka a program, doklad o případné žádosti o svolání.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=c3bc5da311001ba85658 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 24
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Soudcovskou radu svolává, určuje její program a řídí její jednání předseda soudcovské rady. Předseda soudcovské rady je povinen do jednoho měsíce svolat soudcovskou radu, požádá-li o to její člen, předseda nebo místopředseda Nejvyššího správního soudu.
->
-> (2) Soudcovská rada se může platně usnášet za přítomnosti nadpoloviční většiny všech svých členů. K přijetí usnesení je třeba souhlasu nadpoloviční většiny všech členů soudcovské rady.
->
-> (3) Zasedání soudcovské rady jsou neveřejná.
->
-> (4) Předseda nebo místopředseda Nejvyššího správního soudu se mohou účastnit zasedání soudcovské rady, činit návrhy a vyjadřovat se k projednávaným otázkám. Na zasedání soudcovské rady mohou být přizvány další osoby.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=c3bc5da311001ba85658 -->
 
 ### § 25 — Působnost soudcovské rady
 
@@ -1854,68 +1144,6 @@ Body c) a d) jsou prakticky nejvýznamnější: **rozvrh práce** určuje zákon
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=34eb8f53400745c34cc9 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 25
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Soudcovská rada
->
-> - a) vyjadřuje se ke kandidátům na jmenování do funkce předsedy kolegia a předsedy senátu Nejvyššího správního soudu,
->
-> - b) vyjadřuje se k soudcům, kteří mají být přiděleni nebo přeloženi k výkonu funkce u Nejvyššího správního soudu nebo kteří mají být přeloženi od Nejvyššího správního soudu k jinému soudu,
->
-> - c) projednává návrhy rozvrhu práce Nejvyššího správního soudu a jeho změn,
->
-> - d) vyjadřuje se k zásadním otázkám státní správy Nejvyššího správního soudu,
->
-> - e) může požádat předsedu Nejvyššího správního soudu o svolání pléna a navrhnout mu program zasedání pléna,
->
-> - f) vyjadřuje se k dočasnému přidělení soudce Nejvyššího správního soudu k ministerstvu,
->
-> - g) plní i další úkoly, stanoví-li tak zvláštní zákon.
->
-> (2) Návrhy podle odstavce 1 písm. a) až d) předkládá soudcovské radě předseda Nejvyššího správního soudu. Návrh podle odstavce 1 písm. f) předkládá soudcovské radě Ministerstvo spravedlnosti (dále jen „ministerstvo“). V návrhu se určí lhůta, v níž má být návrh soudcovskou radou projednán, která nesmí být kratší než 5 pracovních dnů. Nevyjádří-li se soudcovská rada v této lhůtě, platí, že s návrhem souhlasí.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=34eb8f53400745c34cc9 -->
-
 ## Hlava I — Státní správa Nejvyššího správního soudu (§ 26–30)
 
 ### § 26 — Orgány státní správy NSS
@@ -1982,56 +1210,6 @@ Při výkonu státní správy ministerstvo i předseda postupují **s přihlédn
 **Typicky rozhodné důkazy / podklady:** rozhodnutí NSS, obsah podání ministerstvu, doklad o povaze věci (správa vs. rozhodování).
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=0e426277aa5869d8e42a generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 26
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Ústředním orgánem státní správy Nejvyššího správního soudu je ministerstvo.
->
-> (2) Státní správu Nejvyššího správního soudu vykonává ministerstvo prostřednictvím předsedy Nejvyššího správního soudu.
->
-> (3) Ministerstvo a předseda Nejvyššího správního soudu vykonávají v případech stanovených tímto nebo zvláštním zákonem státní správu Nejvyššího správního soudu s přihlédnutím k vyjádření soudcovské rady.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=0e426277aa5869d8e42a -->
 
 ### § 27 — Předseda a místopředseda jako orgány státní správy
 
@@ -2100,56 +1278,6 @@ Předseda může **jednotlivými úkony** státní správy pověřit **předsedy
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=d7156c0d7a56fbf37c66 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 27
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Předseda Nejvyššího správního soudu vykonává státní správu Nejvyššího správního soudu v rozsahu stanoveném tímto zákonem.
->
-> (2) Místopředseda Nejvyššího správního soudu se podílí na výkonu státní správy Nejvyššího správního soudu v rozsahu určeném jeho předsedou.
->
-> (3) Předseda Nejvyššího správního soudu může při zachování vlastní odpovědnosti pověřit jednotlivými úkony státní správy s jejich souhlasem předsedy senátů a ostatní soudce Nejvyššího správního soudu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=d7156c0d7a56fbf37c66 -->
-
 ### § 27a — Ředitel správy soudu
 
 <!-- AUTOCITACE:§27a -->
@@ -2212,54 +1340,6 @@ Smyslem je **odbřemenit** soudce-funkcionáře od ryze hospodářsko-provozní 
 **Typicky rozhodné důkazy / podklady:** rozhodnutí ředitele, doklad o výhradě předsedy, povaha věci (soudce vs. nesoudcovský personál), jmenovací akt ředitele.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=c17cbf643a55ca2b761d generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 27a
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Ředitel správy Nejvyššího správního soudu (dále jen „ředitel správy soudu“) v rozsahu stanoveném tímto zákonem zajišťuje provoz soudu a některé další činnosti související s výkonem státní správy Nejvyššího správního soudu; odpovědnost předsedy Nejvyššího správního soudu jako orgánu státní správy soudu tím není dotčena. Předseda Nejvyššího správního soudu si může vyhradit věci, které rozhoduje přímo.
->
-> (2) Ředitele správy soudu jmenuje a odvolává1a) předseda Nejvyššího správního soudu. Funkce ředitele správy soudu je vykonávána v pracovním poměru.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=c17cbf643a55ca2b761d -->
 
 ### § 28 — Výkon státní správy ministerstvem
 
@@ -2339,68 +1419,6 @@ Ministerstvo zajišťuje **systémové a zdrojové** zabezpečení soudu. Klíč
 **Typicky rozhodné důkazy / podklady:** pokyn ministerstva, doklad o dohodě/nedohodě s předsedou, povaha kontrolované agendy.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=32f42f1cd8fdfb8a6dff generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 28
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> Ministerstvo vykonává státní správu Nejvyššího správního soudu tím, že
->
-> - a) zajišťuje chod soudu po stránce organizační, zejména každoročně po dohodě s předsedou Nejvyššího správního soudu stanoví s ohledem na množství projednávaných věcí počty soudců, asistentů soudců a dalších zaměstnanců u něj působících,
->
-> - b) zajišťuje způsobem stanoveným tímto zákonem chod soudu po stránce personální,
->
-> - c) zajišťuje chod soudu tím, že zabezpečuje financování jeho hospodaření a materiálního zabezpečení v rozsahu stanoveném zvláštními právními předpisy a provádí kontroly hospodaření,1b)
->
-> - d) řídí a kontroluje výkon státní správy Nejvyššího správního soudu prováděný jeho předsedou ve věcech majetku státu a státního rozpočtu a organizuje výkon státní správy soudu prováděný jeho předsedou v ostatních věcech,
->
-> - e) organizuje a řídí odbornou přípravu zaměstnanců působících u Nejvyššího správního soudu,
->
-> - f) usměrňuje a řídí využívání informačních technologií,
->
-> - g) organizuje, řídí a kontroluje zabezpečení úkolů obranného a civilního nouzového plánování, ochrany utajovaných informací, bezpečnosti osob a majetku, požární ochrany a úkolů bezpečnosti a ochrany zdraví při práci,
->
-> - h) plní další úkoly, stanoví-li tak tento nebo zvláštní zákon.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=32f42f1cd8fdfb8a6dff -->
 
 ### § 29 — Výkon státní správy předsedou a ředitelem správy soudu
 
@@ -2509,86 +1527,6 @@ Dělba je tedy jasná: **soudci a koncepce → předseda; provoz a nesoudcovský
 
 ---
 
-
-<!-- LEGAL-REVISION:BEGIN id=0a7639616a9717080d11 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 29
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Předseda Nejvyššího správního soudu vykonává státní správu Nejvyššího správního soudu tím, že
->
-> - a) zajišťuje chod soudu po stránce personální a organizační, zejména tím, že zajišťuje řádné obsazení Nejvyššího správního soudu soudci, asistenty soudců, odbornými a dalšími zaměstnanci a vyřizuje personální věci soudců,
->
-> - b) dbá o odbornost soudců a vytváří podmínky pro její zvyšování,
->
-> - c) pečuje o zvyšování odborné úrovně asistentů soudců a ostatních zaměstnanců působících u Nejvyššího správního soudu,
->
-> - d) dohlíží na řádný chod soudních kanceláří,
->
-> - e) zajišťuje poskytování informací soudem podle zvláštního právního předpisu,2)
->
-> - f) kontroluje činnost ředitele správy soudu,
->
-> - g) zajišťuje bezpečnost Nejvyššího správního soudu a úkoly krizového řízení,
->
-> - h) plní další úkoly, stanoví-li tak tento zákon nebo zvláštní právní předpisy.
->
-> (2) Předseda Nejvyššího správního soudu dbá o důstojnost jednání, o dodržování zásad soudcovské etiky a o plynulost řízení vedených u Nejvyššího správního soudu. K tomu účelu, a to s využitím elektronické evidence věcí, vedených u Nejvyššího správního soudu,
->
-> - a) provádí prověrky soudních spisů,
->
-> - b) dohlíží na úroveň soudního jednání,
->
-> - c) vyřizuje stížnosti.
->
-> (3) Ředitel správy soudu, s výjimkou úkonů, ke kterým je podle tohoto zákona nebo zvláštních právních předpisů oprávněn pouze předseda soudu,
->
-> - a) zajišťuje provoz soudu po stránce hospodářské, materiální a finanční,
->
-> - b) vyřizuje personální věci zaměstnanců působících u Nejvyššího správního soudu s výjimkou soudců,
->
-> - c) zajišťuje řádný chod soudních kanceláří,
->
-> - d) plní další úkoly související s výkonem státní správy Nejvyššího správního soudu podle pokynů předsedy soudu.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=0a7639616a9717080d11 -->
-
 ### § 30 — Stížnosti
 
 <!-- AUTOCITACE:§30 -->
@@ -2656,54 +1594,6 @@ a to ze strany **místopředsedy, předsedů senátů, soudců, asistentů i dal
 **Typicky rozhodné důkazy / podklady:** text stížnosti, doklad o vyřízení předsedou, podání ministerstvu, doklady o průběhu a délce řízení.
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=d35958c1937aa0633e81 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 30 — Stížnosti
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Předseda Nejvyššího správního soudu vyřizuje stížnosti na průtahy v řízení, na nevhodné chování nebo narušování důstojnosti řízení místopředsedou soudu, předsedy senátu, soudci, asistenty soudců a dalšími zaměstnanci působícími u Nejvyššího správního soudu.
->
-> (2) Podání, jejichž obsahem je nesouhlas se způsobem vyřízení stížnosti vyřizované předsedou Nejvyššího správního soudu, vyřizuje ministerstvo. Ministerstvo též vyřizuje stížnosti podle odstavce 1, jestliže si jejich vyřízení vyhradilo.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=d35958c1937aa0633e81 -->
 
 ## Hlava II — Krajské soudy (§ 31)
 
@@ -2788,56 +1678,6 @@ V **taxativně vyjmenovaných** věcech rozhoduje **specializovaný samosoudce**
 **Typicky rozhodné důkazy / podklady:** napadené rozhodnutí se složením soudu, identifikace „věci" ze správního řízení, právní kvalifikace (sazba pokuty, druh agendy).
 
 ---
-
-
-<!-- LEGAL-REVISION:BEGIN id=ed74daaaa21c18578719 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
-#### Revizní doplnění k § 31
-
-> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
->
-> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
-
-##### Znění ustanovení
-
-> (1) Krajský soud ve věcech správního soudnictví, nestanoví-li zákon jinak, rozhoduje ve specializovaných senátech složených z předsedy a dvou soudců.
->
-> (2) Specializovaný samosoudce rozhoduje o žalobách proti rozhodnutí správního orgánu, o ochraně proti nečinnosti správního orgánu a ochraně před nezákonným zásahem správního orgánu ve věcech důchodového pojištění, nemocenského pojištění, uchazečů o zaměstnání a jejich podpory v nezaměstnanosti a podpory při rekvalifikaci podle předpisů o zaměstnanosti, sociální péče, pomoci v hmotné nouzi, dávky státní sociální pomoci, státní sociální podpory, dávek pěstounské péče, náhradního výživného a ve věcech přestupků, za které zákon stanoví sazbu pokuty, jejíž horní hranice je nejvýše 100 000 Kč, bodového hodnocení porušení povinnosti evidovaného v registru řidičů, mezinárodní ochrany, neudělení krátkodobého víza, dočasné ochrany, rozhodnutí o správním vyhoštění, rozhodnutí o povinnosti opustit území nebo území členských států Evropské unie, Islandské republiky, Lichtenštejnského knížectví, Norského království a Švýcarské konfederace, rozhodnutí o zajištění cizince, rozhodnutí o prodloužení doby trvání zajištění cizince, jakož i jiných rozhodnutí, jejichž důsledkem je omezení osobní svobody cizince, žádostí o vydání oprávnění k pobytu, prodloužení a zrušení doby jeho platnosti, ukončení přechodného pobytu rodinného příslušníka a přiznání postavení osoby bez státní příslušnosti, jakož i v dalších věcech, v nichž tak stanoví zvláštní zákon.
->
-> (3) Stanoví-li tak zákon, rozhoduje a činí jednotlivé úkony předseda senátu; rozhodováním nebo činěním těchto úkonů může předseda senátu pověřit jiného člena senátu. Práva a povinnosti předsedy senátu má i specializovaný samosoudce.
-
-##### Přehled výkladu
-
-- [1] Provenience a meze automatického doplnění
-- [2] Nutná ruční právní revize
-- [3] Stav citací původního komentáře
-
-##### Souvisící ustanovení
-
-- Místní znění neobsahuje výslovný vnitřní odkaz.
-
-##### Souvisící předpisy
-
-- Místní znění neobsahuje výslovnou citaci jiného předpisu.
-
-##### Z důvodové zprávy
-
-⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
-
-##### Literatura
-
-⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
-
-##### Výklad
-
-[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
-[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
-[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
-
-##### Judikatura
-
-⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
-
-<!-- LEGAL-REVISION:END id=ed74daaaa21c18578719 -->
 
 ## Synoptická tabulka — organizace správního soudnictví (§ 11–31)
 
