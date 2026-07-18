@@ -83,6 +83,54 @@ Ustanovení filtruje, kdo smí rozhodovat správní věci, vyšší odbornou la�
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=a47203ecd3d2dce28647 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 121 — Přidělování soudců
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) K výkonu funkce ke krajskému soudu, v níž bude jednat a rozhodovat ve věcech správního soudnictví, lze soudce v souladu s jeho předchozím souhlasem přidělit, vykonával-li v oboru ústavního, správního nebo finančního práva po dobu nejméně pěti let právní praxi nebo vědeckou, popřípadě pedagogickou činnost nebo odůvodňují-li to výsledky jeho justiční zkoušky a odborné přípravy.
+>
+> (2) K výkonu funkce k Nejvyššímu správnímu soudu lze po předchozím souhlasu předsedy Nejvyššího správního soudu soudce v souladu s jeho předchozím souhlasem přidělit, vykonával-li v oboru ústavního, správního nebo finančního práva po dobu nejméně deseti let právní praxi nebo vědeckou, popřípadě pedagogickou činnost.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=a47203ecd3d2dce28647 -->
+
 ### § 122 — Překládání soudců na NSS
 
 <!-- AUTOCITACE:§122 -->
@@ -140,6 +188,52 @@ Přeložení k NSS je **vždy dobrovolné** (souhlas nebo žádost soudce), vyž
 **Typicky rozhodné důkazy / podklady:** žádost/souhlas soudce, doklad o délce praxe, hodnocení výkonu funkce, statistika rozhodovací činnosti, publikační činnost, souhlas předsedy NSS.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=def93972a001af1658bb generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 122
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> K Nejvyššímu správnímu soudu může být se svým souhlasem nebo na svou žádost přeložen soudce, který má právní praxi po dobu nejméně deseti let a který svými odbornými znalostmi a zkušenostmi dává záruky řádného výkonu této funkce.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=def93972a001af1658bb -->
 
 ### § 123 — Nucené přeložení při změně organizace soudů
 
@@ -203,6 +297,52 @@ Přeložení k NSS je **vždy dobrovolné** (souhlas nebo žádost soudce), vyž
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=eabb7d71c78b3acd507e generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 123
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> Dojde-li zákonem ke změně v organizaci soudů působících ve správním soudnictví nebo ke změně obvodů soudů a nelze-li řádný výkon soudnictví zajistit jinak, lze soudce přiděleného nebo přeloženého k výkonu funkce ke krajskému soudu i bez jeho souhlasu nebo žádosti přeložit na jiný krajský soud nebo k Nejvyššímu správnímu soudu, jsou-li splněny podmínky podle [[#§ 122|§ 122]]. Obdobně lze soudce přiděleného nebo přeloženého k výkonu funkce k Nejvyššímu správnímu soudu přeložit na krajský soud.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 122
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=eabb7d71c78b3acd507e -->
+
 ### § 124 — Souhlas předsedy NSS s přeložením
 
 <!-- AUTOCITACE:§124 -->
@@ -251,6 +391,52 @@ Každé přeložení soudce **k** NSS — dobrovolné (§ 122) i nucené (§ 123
 **Typicky rozhodné důkazy / podklady:** písemný souhlas předsedy NSS, podklady k podmínkám § 122/§ 123, doklad o personální potřebě soudu.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=0251cd2bef173a8d010a generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 124
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> K výkonu funkce k Nejvyššímu správnímu soudu lze soudce přeložit jen se souhlasem předsedy tohoto soudu.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=0251cd2bef173a8d010a -->
 
 ## Část pátá — Ustanovení přechodná a zmocňovací (§ 125–134)
 
@@ -313,6 +499,52 @@ Přechodné ustanovení dočasně (5 let, do konce r. 2007) umožnilo etablovan�
 **Typicky rozhodné důkazy / podklady:** doklady o délce a oboru praxe/pedagogické činnosti, doklady o splnění předpokladů pro funkci soudce, žádost s datem podání.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=60b2a155f80941a7d5d7 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 125 — Přechodné ustanovení k odborné justiční zkoušce
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> Po dobu pěti let od účinnosti tohoto zákona může složit odbornou justiční zkoušku ten, kdo splňuje předpoklady pro funkci soudce, s výjimkou odborné justiční zkoušky, a vykonával v oboru ústavního, správního nebo finančního práva v délce nejméně šesti let právní praxi nebo vědeckou, popřípadě pedagogickou činnost; ministerstvo mu umožní vykonat odbornou justiční zkoušku do 6 měsíců od podání žádosti o složení zkoušky.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=60b2a155f80941a7d5d7 -->
 
 ### § 126 — Přechodná ustanovení k přidělení a přeložení soudců
 
@@ -387,6 +619,58 @@ Obdobně bylo po **5 let** umožněno přeložit do správního soudnictví na k
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=0d0fd64edd9e1944630f generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 126 — Přechodná ustanovení k přidělení a přeložení soudců
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Soudci přidělení nebo přeložení k výkonu funkce k vrchním soudům, kteří ke dni účinnosti tohoto zákona podle rozvrhu práce rozhodují věci správního soudnictví, se dnem účinnosti tohoto zákona stávají soudci přeloženými k výkonu funkce k Nejvyššímu správnímu soudu, pokud s tím souhlasí.
+>
+> (2) Soudci přidělení nebo přeložení k výkonu funkce ke krajským soudům, kteří ke dni účinnosti tohoto zákona podle rozvrhu práce rozhodují věci správního soudnictví, se dnem účinnosti tohoto zákona stávají soudci specializovaných senátů krajských soudů k vyřizování věcí správního soudnictví.
+>
+> (3) Po dobu pěti let ode dne účinnosti tohoto zákona může být k výkonu funkce k Nejvyššímu správnímu soudu přeložen soudce, který svými znalostmi, zkušenostmi a dosavadním výkonem soudcovské funkce dává záruku řádného výkonu této funkce; ustanovení [[#§ 122|§ 122]] se neužije.
+>
+> (4) Po dobu pěti let ode dne účinnosti tohoto zákona může být k výkonu funkce ke krajskému soudu ve správním soudnictví přeložen soudce okresního soudu, který svými znalostmi, zkušenostmi a dosavadním výkonem soudcovské funkce dává záruku řádného výkonu této funkce; ustanovení zvláštního zákona o délce výkonu soudcovské funkce pro přeložení soudce ke krajskému soudu se neužije.24)
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 122
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=0d0fd64edd9e1944630f -->
+
 ### § 127 — Přechodné ustanovení k soudcovské radě (odklad § 25)
 
 <!-- AUTOCITACE:§127 -->
@@ -437,6 +721,52 @@ NSS jako **nově zřizovaný** soud zpočátku neměl ustavenou **soudcovskou ra
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=24e43e0eb97eaf8f374d generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 127
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> Do doby ustavení soudcovské rady se ustanovení [[#§ 25|§ 25]] nepoužije.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 25
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=24e43e0eb97eaf8f374d -->
+
 ### § 128 — Svolání prvního shromáždění soudců NSS
 
 <!-- AUTOCITACE:§128 -->
@@ -484,6 +814,52 @@ NSS jako **nově zřizovaný** soud zpočátku neměl ustavenou **soudcovskou ra
 **Typicky rozhodné důkazy / podklady:** pozvánka a zápis z prvního shromáždění soudců NSS, doklad o zvolení soudcovské rady.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=0d75212c67cdfaf6e9e2 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 128
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> První shromáždění soudců Nejvyššího správního soudu k volbě soudcovské rady svolá předseda Nejvyššího správního soudu do jednoho měsíce ode dne nabytí účinnosti tohoto zákona.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=0d75212c67cdfaf6e9e2 -->
 
 ### § 129 — Přechodná ustanovení k opravným prostředkům proti rozhodnutí správního orgánu
 
@@ -567,6 +943,58 @@ Dosavadní **odvolání** (tam, kde je OSŘ ve správních věcech připouštěl
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=74adc06a55f5a7930294 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 129 — Přechodná ustanovení k opravným prostředkům proti rozhodnutí správního orgánu
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Ve věcech správního soudnictví, v nichž zvláštní zákon svěřuje soudu rozhodování o opravných prostředcích proti rozhodnutím správních orgánů podle [[části páté hlavy třetí|části páté hlavy třetí]] [[občanského soudního řádu|občanského soudního řádu]], ve znění účinném k 31. prosinci 2002, lze ode dne nabytí účinnosti tohoto zákona podat ve lhůtě třiceti dnů od doručení rozhodnutí, nestanoví-li zvláštní zákon lhůtu jinak, žalobu podle části třetí hlavy druhé dílu prvního tohoto zákona, jsou-li splněny podmínky tam stanovené. Nestanoví-li zvláštní zákon jinak, má podání žaloby odkladný účinek.
+>
+> (2) Řízení o opravných prostředcích podaných přede dnem účinnosti tohoto zákona, o nichž soud nerozhodl do dne nabytí účinnosti tohoto zákona, se dokončí v řízení podle ustanovení části třetí hlavy druhé dílu prvního tohoto zákona; jde-li o řízení ve věcech, o nichž má jednat a rozhodnout soud v občanském soudním řízení, soud postupuje podle § 68 písm. b). Účinky procesních úkonů v těchto řízeních učiněných zůstávají zachovány a posoudí se přiměřeně podle ustanovení tohoto zákona. Ustanovení § 46 odst. 2 až 4 se užijí obdobně.
+>
+> (3) Bylo-li přede dnem účinnosti tohoto zákona podáno proti rozhodnutí soudu o opravném prostředku proti rozhodnutí správního orgánu odvolání ve věcech, v nichž to zákon připouštěl, a nebylo o něm rozhodnuto do dne nabytí účinnosti tohoto zákona, zastavuje se řízení o odvolání dnem nabytí účinnosti tohoto zákona. Účastník tohoto řízení může do 31. ledna 2003 podat proti rozhodnutí soudu o opravném prostředku kasační stížnost podle tohoto zákona.
+>
+> (4) Bylo-li přede dnem nabytí účinnosti tohoto zákona proti rozhodnutí vrchního soudu o odvolání proti rozhodnutí krajského soudu o opravném prostředku podáno dovolání, a nebylo o něm rozhodnuto do dne nabytí účinnosti tohoto zákona, dokončí řízení Nejvyšší správní soud v řízení podle ustanovení části třetí hlavy třetí dílu prvního tohoto zákona. Účinky procesních úkonů v těchto řízeních učiněných zůstávají zachovány a posoudí se přiměřeně podle ustanovení tohoto zákona.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 68, § 46
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=74adc06a55f5a7930294 -->
+
 ### § 130 — Přechodná ustanovení k ostatním neskončeným věcem
 
 <!-- AUTOCITACE:§130 -->
@@ -630,6 +1058,54 @@ Vedle „opravných prostředků" (§ 129) řešila část pátá OSŘ i **žalo
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=3880b78afc02024b09f4 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 130 — Přechodná ustanovení k ostatním neskončeným věcem
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Řízení podle [[části páté hlavy druhé|části páté hlavy druhé]] [[občanského soudního řádu|občanského soudního řádu]] účinného přede dnem nabytí účinnosti tohoto zákona, v nichž nebylo rozhodnuto do dne nabytí účinnosti tohoto zákona, se dokončí podle ustanovení části třetí hlavy druhé dílu prvního tohoto zákona; jde-li o řízení ve věcech, o nichž má jednat a rozhodnout soud v občanském soudním řízení, soud postupuje podle § 68 písm. b). Účinky procesních úkonů v těchto řízeních učiněných zůstávají zachovány a posoudí se přiměřeně podle ustanovení tohoto zákona. Ustanovení § 46 odst. 2 až 4 se užijí obdobně.
+>
+> (2) Řízení ve věcech volebního soudnictví a ve věcech politických stran a politických hnutí zahájená podle [[občanského soudního řádu|občanského soudního řádu]] a neskončená do dne nabytí účinnosti tohoto zákona projedná a dokončí soud příslušný podle dosavadních právních předpisů.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 68, § 46
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=3880b78afc02024b09f4 -->
+
 ### § 131 — Přechodné ustanovení ke kasačním stížnostem
 
 <!-- AUTOCITACE:§131 -->
@@ -686,6 +1162,52 @@ Kasační stížnost je přípustná jen proti rozhodnutím krajských soudů **
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=9a57cab6f19ce79d4ba7 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 131 — Přechodné ustanovení ke kasačním stížnostem
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> Kasační stížnost lze podat proti rozhodnutím krajských soudů vydaným po dni účinnosti tohoto zákona.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=9a57cab6f19ce79d4ba7 -->
+
 ### § 132 — Přechodné ustanovení k věcné příslušnosti soudů
 
 <!-- AUTOCITACE:§132 -->
@@ -741,6 +1263,52 @@ SŘS soustředil prvostupňové správní soudnictví **ke krajským soudům** a
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=9422722477e9a3b37105 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 132 — Přechodné ustanovení k věcné příslušnosti soudů
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> Věci správního soudnictví, v nichž nebylo rozhodnuto do dne účinnosti tohoto zákona a v nichž byla dána věcná příslušnost k řízení okresním soudům, převezme a dokončí krajský soud věcně příslušný podle tohoto zákona. Nestanoví-li tento zákon jinak, věci správního soudnictví, v nichž nebylo rozhodnuto do dne účinnosti tohoto zákona a v nichž byla dána věcná příslušnost k řízení vrchním soudům nebo Nejvyššímu soudu, převezme a dokončí Nejvyšší správní soud.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=9422722477e9a3b37105 -->
+
 ### § 133 — Přechodné ustanovení k odměně za zastoupení
 
 <!-- AUTOCITACE:§133 -->
@@ -791,6 +1359,52 @@ Odměna **advokáta nebo notáře** v řízeních **zahájených před 1. 1. 200
 **Typicky rozhodné důkazy / podklady:** doklad o datu zahájení řízení, plná moc a vyúčtování zástupce, dobové znění advokátního/notářského tarifu.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=82581aabc82e1ec9d5c4 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 133 — Přechodné ustanovení k odměně za zastoupení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> Odměna za zastupování advokátem nebo notářem v řízeních, která byla zahájena přede dnem účinnosti tohoto zákona, se stanoví podle dosavadních právních předpisů.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=82581aabc82e1ec9d5c4 -->
 
 ### § 134 — Zmocňovací ustanovení
 
@@ -848,6 +1462,52 @@ Jde o standardní **sekundární normotvorbu** v mezích zákona (čl. 79 odst. 
 **Typicky rozhodné důkazy / podklady:** text zmocnění (§ 134), návrh/znění prováděcí vyhlášky, srovnání rozsahu vyhlášky se zákonem.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=f5ea338a37a31eed596a generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 134 — Zmocňovací ustanovení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> Ministerstvo právním předpisem upraví podrobnosti pro vyřizování věcí správního soudnictví krajskými soudy, organizaci práce a úkoly jejich zaměstnanců při výkonu správního soudnictví.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f5ea338a37a31eed596a -->
 
 ## Část šestá — Účinnost (§ 135)
 
@@ -912,6 +1572,52 @@ Datum účinnosti nebylo náhodné — bylo **navázáno na odloženou vykonatel
 **Typicky rozhodné důkazy / podklady:** doklad o datu zahájení a stadiu věci, text § 135 a navazujících přechodných ustanovení, nález ÚS č. 276/2001 Sb.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=2f645993b0518d4f02f9 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 135
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> Tento zákon nabývá účinnosti dnem 1. ledna 2003.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=2f645993b0518d4f02f9 -->
 
 ## Synoptická tabulka — Části IV–VI
 

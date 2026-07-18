@@ -72,6 +72,52 @@ Navrhovatel = **žalobce**, odpůrce = **žalovaný** (§ 33 odst. 1). Tyto dvoj
 
 **Typicky rozhodné důkazy / podklady:** prezenční razítko podatelny, doručenka napadeného rozhodnutí, potvrzení o dodání do datové schránky soudu.
 
+
+<!-- LEGAL-REVISION:BEGIN id=e672892f2afc9e896183 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 32 — Zahájení řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> Řízení je zahájeno dnem, kdy návrh došel soudu; týká-li se návrh věcí uvedených v § 4 odst. 1, nazývá se návrh žalobou.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 4
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=e672892f2afc9e896183 -->
+
 ### § 33 — Účastníci řízení a jednání za ně
 
 <!-- AUTOCITACE:§33 -->
@@ -162,6 +208,66 @@ Stran je vždy dvě (navrhovatel a zákonem určený odpůrce); více navrhovate
 - [ ] za správní orgán nech jednat vedoucího nebo doloženě oprávněnou osobu (odst. 5)
 
 **Typicky rozhodné důkazy / podklady:** plné moci, vnitřní organizační řád úřadu, výpis z veřejného rejstříku, podání o zpětvzetí.
+
+
+<!-- LEGAL-REVISION:BEGIN id=296972c2fe8bdb11ddaf generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 33 — Účastníci řízení a jednání za ně
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Účastníky jsou navrhovatel (žalobce) a odpůrce (žalovaný) nebo ti, o nichž to stanoví tento zákon; odpůrcem (žalovaným) je ten, o němž to stanoví zákon.
+>
+> (2) Způsobilost být účastníkem řízení má ten, kdo má způsobilost mít práva a povinnosti, a správní orgán; jinak i ten, komu ji zákon přiznává.
+>
+> (3) Účastník je způsobilý samostatně činit v řízení úkony (dále jen „procesní způsobilost“) v tom rozsahu, v jakém má způsobilost vlastními úkony nabývat práv a brát na sebe povinnosti. Procesní způsobilost má i správní orgán a také ten, kdo je podle zákona oprávněn podat návrh.
+>
+> (4) Za právnickou osobu jedná ten, kdo je k tomu oprávněn podle zvláštního zákona. Za právnickou osobu nemůže jednat ten, jehož zájmy jsou v rozporu se zájmy právnické osoby. Kdo jedná za právnickou osobu, musí své oprávnění na výzvu soudu prokázat. V téže věci může za právnickou osobu současně jednat pouze jediná osoba.
+>
+> (5) Nestanoví-li zvláštní zákon jinak, jedná za správní orgán jeho vedoucí, popřípadě jiná osoba k tomu oprávněná podle vnitřních předpisů.
+>
+> (6) Je-li účastníkem stát, jedná za něj ten, o němž to stanoví zvláštní zákon.4)
+>
+> (7) Je-li účastníkem soud, jedná za senát, jehož se věc týká, jeho předseda.
+>
+> (8) Podá-li více osob společný návrh, jedná v řízení každý sám za sebe a s účinky jen pro svou osobu.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=296972c2fe8bdb11ddaf -->
 
 ### § 34 — Osoby zúčastněné na řízení
 
@@ -256,6 +362,60 @@ OZŘ je institut chránící přímo dotčené třetí osoby; vyžaduje dotčeno
 - [ ] pamatuj, že OZŘ nemůže disponovat předmětem řízení
 
 **Typicky rozhodné důkazy / podklady:** napadené rozhodnutí znějící na třetí osobu, výzva soudu a doručenky, oznámení o uplatnění práv OZŘ, případně usnesení podle odst. 4.
+
+
+<!-- LEGAL-REVISION:BEGIN id=dce3213b2bf4052769ac generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 34 — Osoby zúčastněné na řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Osobami zúčastněnými na řízení jsou osoby, které byly přímo dotčeny ve svých právech a povinnostech vydáním napadeného rozhodnutí nebo tím, že rozhodnutí nebylo vydáno, a ty, které mohou být přímo dotčeny jeho zrušením nebo vydáním podle návrhu výroku rozhodnutí soudu, nejsou-li účastníky a výslovně oznámily, že budou v řízení práva osob zúčastněných na řízení uplatňovat.
+>
+> (2) Navrhovatel je povinen v návrhu označit osoby, které přicházejí v úvahu jako osoby zúčastněné na řízení, jsou-li mu známy. Předseda senátu takové osoby vyrozumí o probíhajícím řízení a vyzve je, aby ve lhůtě, kterou jim k tomu současně stanoví, oznámily, zda v řízení budou uplatňovat práva osoby zúčastněné na řízení; takové oznámení lze učinit pouze v této lhůtě. Současně s vyrozuměním je poučí o jejich právech. Obdobně předseda senátu postupuje, zjistí-li se v průběhu řízení, že je tu další taková osoba. O osobních údajích, o těchto osobách uváděných, platí přiměřeně ustanovení § 37 odst. 3.
+>
+> (3) Nestanoví-li zákon jinak nebo nevylučuje-li to povaha procesního práva, má osoba zúčastněná na řízení stejná procesní práva a povinnosti jako účastník. Doručuje se jí žaloba, usnesení o přiznání odkladného účinku, usnesení o předběžném opatření a rozhodnutí, jímž se řízení u soudu končí. Osoba zúčastněná na řízení nemůže disponovat jeho předmětem.
+>
+> (4) Soud usnesením vysloví, že ten, kdo se domáhá postavení osoby zúčastněné na řízení, a podmínky pro to nesplňuje, není osobou zúčastněnou na řízení.
+>
+> (5) Je-li počet osob zúčastněných na řízení mimořádně vysoký a jednotlivým výkonem jejich práv by mohl být ohrožen rychlý průběh řízení, rozhodne soud, že osoby zúčastněné na řízení mohou svá práva v řízení uplatňovat pouze prostřednictvím společného zmocněnce, kterého si zvolí. Jestliže by celkový počet zvolených zmocněnců vzrostl na více než 10 a osoby zúčastněné na řízení se mezi sebou o výběru nedohodnou, provede výběr s přihlédnutím k zájmům osob zúčastněných na řízení soud. Společný zmocněnec vykonává práva osob zúčastněných na řízení, které zastupuje. Ustanovení § 35 odst. 2 a [[#§ 8|8]] se použijí přiměřeně.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 37, § 35, § 8
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=dce3213b2bf4052769ac -->
 
 ### § 35 — Zastoupení
 
@@ -358,6 +518,70 @@ Odměnu a hotové výdaje ustanoveného advokáta **platí stát** (navýšené 
 
 **Typicky rozhodné důkazy / podklady:** prohlášení o osobních, majetkových a výdělkových poměrech, doklad o příjmech, napadené rozhodnutí, žádost o ustanovení zástupce.
 
+
+<!-- LEGAL-REVISION:BEGIN id=b9822e3fb92886e554c3 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 35 — Zastoupení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Účastník, který nemá procesní způsobilost, musí být v řízení zastoupen zákonným zástupcem.
+>
+> (2) Nestanoví-li tento zákon jinak, účastník může být zastoupen advokátem, popřípadě jinou osobou, která vykonává specializované právní poradenství podle zvláštních zákonů, týká-li se návrh oboru činnosti v nich uvedených.5) Za zastupování náleží odměna; pro určení její výše, nestanoví-li zvláštní právní předpis jinak, se užije obdobně zvláštní právní předpis, jímž jsou stanoveny odměny a náhrady advokátům za poskytování právních služeb.
+>
+> (3) Navrhovatel může být zastoupen též odborovou organizací, jejímž je členem. Za odborovou organizaci jedná k tomu pověřený její zaměstnanec nebo člen.
+>
+> (4) Domáhá-li se soudní ochrany účastník, který tvrdí, že došlo správním orgánem k jeho diskriminaci z důvodu pohlaví, národního, sociálního nebo rasového původu, příslušnosti k národnostní nebo etnické menšině, barvy pleti, jazyka, náboženství, víry, světového názoru, politického nebo jiného smýšlení, zdravotního postižení, věku, majetku, rodu nebo jiného postavení, anebo sexuální orientace, může být zastoupen též právnickou osobou, vzniklou na základě zvláštního zákona,6) k jejímž činnostem, uvedeným ve stanovách, patří ochrana před takovou diskriminací. Za právnickou osobu jedná k tomu pověřený její zaměstnanec nebo člen.
+>
+> (5) Domáhá-li se soudní ochrany účastník žalobou ve věci mezinárodní ochrany, rozhodnutí o správním vyhoštění, rozhodnutí o povinnosti opustit území, rozhodnutí o zajištění cizince, rozhodnutí o prodloužení doby trvání zajištění cizince, jakož i jiných rozhodnutí, jejichž důsledkem je omezení osobní svobody cizince, může být zastoupen též právnickou osobou, vzniklou na základě zvláštního zákona6), k jejímž činnostem, uvedeným ve stanovách, patří poskytování právní pomoci uprchlíkům nebo cizincům. Za právnickou osobu jedná k tomu pověřený její zaměstnanec nebo člen, který má vysokoškolské právnické vzdělání, které je podle zvláštních předpisů vyžadováno pro výkon advokacie. Ustanovení tohoto odstavce o zastoupení cizince právnickou osobou se použije i v případech, ve kterých se uplatní přímo použitelný předpis Evropské unie z oblasti volného pohybu pracovníků26).
+>
+> (6) Ve věcech vyplývajících ze zákona [[o pobytu cizinců na území České republiky|o pobytu cizinců na území České republiky]] nebo zákona [[o zaměstnanosti|o zaměstnanosti]] se může dát cizinec, který na území pobývá na vízum k pobytu nad 90 dnů za účelem sezónního zaměstnání, v řízení zastupovat právnickou osobou, k jejímž činnostem uvedeným ve stanovách patří ochrana práv cizinců.
+>
+> (7) Ve věcech ochrany osobních údajů se může dát subjekt údajů v řízení zastupovat též právnickou osobou, jejíž zisk se nerozděluje a k jejímž činnostem uvedeným v zakladatelském právním jednání patří ochrana práv subjektů údajů; za právnickou osobu jedná k tomu pověřený její zaměstnanec nebo člen, který má vysokoškolské právnické vzdělání, které je podle zvláštních předpisů vyžadováno pro výkon advokacie.
+>
+> (8) Účastník se může dát zastoupit také fyzickou osobou, která má způsobilost k právním úkonům v plném rozsahu. Soud takové zastoupení usnesením nepřipustí, není-li taková osoba zřejmě způsobilá k řádnému zastupování nebo zastupuje v různých věcech opětovně.
+>
+> (9) V téže věci může mít účastník jen jednoho zástupce. Zástupce musí jednat osobně, nestanoví-li tak zvláštní zákon výslovně jinak.
+>
+> (10) Navrhovateli, u něhož jsou předpoklady, aby byl osvobozen od soudních poplatků, a je-li to nezbytně třeba k ochraně jeho práv, může předseda senátu na návrh ustanovit usnesením zástupce, jímž může být i advokát; hotové výdaje zástupce a odměnu za zastupování osoby uvedené v odstavci 2 platí v takovém případě stát. Byla-li navrhovateli ustanovena zástupcem některá z osob uvedených v odstavci 2, která je plátcem daně z přidané hodnoty (dále jen „daň“), zvyšuje se tento nárok vůči státu o částku odpovídající dani, kterou je tato osoba povinna z odměny za zastupování a z náhrad hotových výdajů odvést podle zvláštního právního předpisu6a); to samé platí i v případě, kdy osoby uvedené v odstavci 2 jsou společníky právnické osoby zřízené podle zvláštních právních předpisů upravujících výkon jejich povolání6b) a plátcem daně je tato právnická osoba. Požádá-li navrhovatel o osvobození od soudních poplatků nebo o ustanovení zástupce, po dobu od podání takové žádosti do právní moci rozhodnutí o ní neběží lhůta stanovená pro podání návrhu na zahájení řízení. Zástupce ustanovený v řízení před krajským soudem, je-li jím advokát, zastupuje navrhovatele i v řízení o kasační stížnosti.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=b9822e3fb92886e554c3 -->
+
 ### § 36 — Práva a povinnosti účastníků
 
 <!-- AUTOCITACE:§36 -->
@@ -426,6 +650,56 @@ Spolu s § 35 odst. 10 tvoří jádro garance přístupu k soudu pro nemajetné:
 **Typicky rozhodné důkazy / podklady:** prohlášení o poměrech, doklady o příjmech a majetku, protokol o jednání s účastí tlumočníka, rozhodnutí o osvobození.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=1e0dabcb31e8175f1d2d generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 36 — Práva a povinnosti účastníků
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Účastníci mají v řízení rovné postavení. Soud je povinen poskytnout jim stejné možnosti k uplatnění jejich práv a poskytnout jim poučení o jejich procesních právech a povinnostech v rozsahu nezbytném pro to, aby v řízení neutrpěli újmu.
+>
+> (2) Náklady spojené s přibráním tlumočníka7) platí stát.
+>
+> (3) Účastník, který doloží, že nemá dostatečné prostředky, může být na vlastní žádost usnesením předsedy senátu zčásti osvobozen od soudních poplatků. Přiznat účastníkovi osvobození od soudních poplatků zcela lze pouze výjimečně, jsou-li pro to zvlášť závažné důvody, a toto rozhodnutí musí být odůvodněno. Dospěje-li však soud k závěru, že návrh zjevně nemůže být úspěšný, takovou žádost zamítne. Přiznané osvobození kdykoliv za řízení odejme, popřípadě i se zpětnou účinností, jestliže se do pravomocného skončení řízení ukáže, že poměry účastníka přiznané osvobození neodůvodňují, popřípadě neodůvodňovaly. Přiznané osvobození se vztahuje i na řízení o kasační stížnosti.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=1e0dabcb31e8175f1d2d -->
 
 ## Úkony soudu a doručování (§ 37–45)
 
@@ -521,6 +795,60 @@ Podání musí být určité (čeho se týká, kdo, proti komu, petit, podpis, d
 
 **Typicky rozhodné důkazy / podklady:** záhlaví/metadata podání, výpis z evidence datových schránek, ověření elektronického podpisu, doručenka výzvy k odstranění vad.
 
+
+<!-- LEGAL-REVISION:BEGIN id=fd60b8c7bb3c7f5aefdd generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 37 — Úkony účastníků a osob zúčastněných na řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Účastníci a osoby zúčastněné na řízení mohou činit své úkony jakoukoli formou, pokud zákon pro některé úkony určitou formu nestanoví. Předseda senátu může vždy uložit, aby úkon byl proveden písemně nebo ústně do protokolu.
+>
+> (2) Podání obsahující úkon, jímž se disponuje řízením nebo jeho předmětem, včetně příloh lze provést písemně v listinné nebo elektronické podobě. Činí-li takový úkon kolektivní orgán nebo osoba, za niž podle zvláštního zákona nebo na jeho základě jedná kolektivní orgán, musí k němu být připojen opis usnesení takového orgánu, jímž byl s obsahem podání vysloven souhlas. Má-li osoba nebo její zástupce podle zvláštního zákona zpřístupněnu datovou schránku, která se zřizuje bez žádosti, činí tato osoba nebo její zástupce podání včetně příloh v elektronické podobě; není-li v odůvodněných případech možné takto učinit podání nebo takto zaslat přílohy, lze tak s uvedením důvodu učinit v listinné podobě.
+>
+> (3) Z každého podání musí být zřejmé, čeho se týká, kdo jej činí, proti komu směřuje, co navrhuje, a musí být podepsáno a datováno. Je-li podání ve věci samé činěno v elektronické podobě, je náležitost podpisu splněna jakýmkoliv způsobem, se kterým zvláštní zákon spojuje účinky vlastnoručního podpisu8); to platí i pro jiná podání učiněná v elektronické podobě, stanoví-li to předseda senátu. Ten, kdo činí podání, (dále jen „podatel“) v podání uvede o své osobě jméno, příjmení, datum narození a bydliště, je-li fyzickou osobou, nebo obchodní firmu nebo název, sídlo a identifikační číslo, bylo-li přiděleno, je-li právnickou osobou. Jiné osobní údaje uvede fyzická osoba jen tehdy, je-li toho třeba s ohledem na povahu věci, která má být soudem projednána. K podání musí být připojeny listiny, kterých se podatel dovolává. Podání v listinné podobě, které je třeba doručit ostatním účastníkům a osobám na řízení zúčastněným, musí být předloženo v potřebném počtu stejnopisů.
+>
+> (4) Navrhovatel může vzít svůj návrh zcela nebo zčásti zpět, dokud o něm soud nerozhodl.
+>
+> (5) Předseda senátu usnesením vyzve podatele k opravě nebo odstranění vad podání a stanoví k tomu lhůtu. Nebude-li podání v této lhůtě doplněno nebo opraveno a v řízení nebude možno pro tento nedostatek pokračovat, soud podání usnesením odmítne, nestanoví-li zákon jiný procesní důsledek. O tom musí být podatel ve výzvě poučen.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=fd60b8c7bb3c7f5aefdd -->
+
 ### § 38 — Předběžné opatření
 
 <!-- AUTOCITACE:§38 -->
@@ -594,6 +922,58 @@ Předběžné opatření zatímně upravuje poměry při hrozící vážné újm
 
 **Typicky rozhodné důkazy / podklady:** návrh na PO s vylíčením hrozící újmy, harmonogram/oznámení o úkonu odpůrce, znalecký odhad škody, vyjádření ostatních účastníků.
 
+
+<!-- LEGAL-REVISION:BEGIN id=cd3309d6c4aad0369299 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 38 — Předběžné opatření
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Byl-li podán návrh na zahájení řízení a je potřeba zatímně upravit poměry účastníků pro hrozící vážnou újmu, může usnesením soud na návrh předběžným opatřením účastníkům uložit něco vykonat, něčeho se zdržet nebo něco snášet. Ze stejných důvodů může soud uložit takovou povinnost i třetí osobě, lze-li to po ní spravedlivě žádat.
+>
+> (2) K návrhu na předběžné opatření si soud podle potřeby vyžádá vyjádření ostatních účastníků.
+>
+> (3) O návrhu na předběžné opatření rozhodne soud bez zbytečného odkladu; není-li tu nebezpečí z prodlení, rozhodne do 30 dnů od jeho podání. Usnesení o návrhu na předběžné opatření musí být vždy odůvodněno.
+>
+> (4) Soud může rozhodnutí o předběžném opatření zrušit nebo změnit, změní-li se poměry, a to i bez návrhu. Předběžné opatření zaniká nejpozději dnem, kdy se rozhodnutí soudu, jímž se řízení končí, stalo vykonatelným.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=cd3309d6c4aad0369299 -->
+
 ### § 39 — Spojení a vyloučení věcí
 
 <!-- AUTOCITACE:§39 -->
@@ -646,6 +1026,54 @@ O obojím rozhoduje **předseda senátu usnesením**; jde o opatření vedení �
 - [ ] zohledni dopad na náklady řízení (§ 60)
 
 **Typicky rozhodné důkazy / podklady:** jednotlivé žaloby, napadená rozhodnutí, spisové přehledy umožňující posoudit totožnost/souvislost věcí.
+
+
+<!-- LEGAL-REVISION:BEGIN id=13fe6c1a1926cc5c3c68 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 39 — Spojení a vyloučení věcí
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Samostatné žaloby směřující proti témuž rozhodnutí anebo proti rozhodnutím, která spolu skutkově souvisejí, může předseda senátu usnesením spojit ke společnému projednání.
+>
+> (2) Směřuje-li jedna žaloba proti více rozhodnutím, může předseda senátu usnesením každé takové rozhodnutí vyloučit k samostatnému projednání, není-li společné řízení možné nebo vhodné.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=13fe6c1a1926cc5c3c68 -->
 
 ### § 40 — Lhůty
 
@@ -730,6 +1158,62 @@ Nemá-li zvláštní zákon stanovící lhůtu k podání návrhu vlastní úpra
 
 **Typicky rozhodné důkazy / podklady:** doručenka napadeného rozhodnutí (počátek lhůty), podací lístek pošty / potvrzení datové schránky (zachování lhůty).
 
+
+<!-- LEGAL-REVISION:BEGIN id=f8ef5ed73ab0c236ee88 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 40 — Lhůty
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Lhůta stanovená tímto zákonem, výzvou nebo rozhodnutím soudu počíná běžet počátkem dne následujícího poté, kdy došlo ke skutečnosti určující její počátek. To neplatí o lhůtách stanovených podle hodin.
+>
+> (2) Lhůta určená podle týdnů, měsíců nebo roků končí uplynutím dne, který se svým označením shoduje s dnem, který určil počátek lhůty. Není-li takový den v měsíci, končí lhůta uplynutím posledního dne tohoto měsíce.
+>
+> (3) Připadne-li poslední den lhůty na sobotu, neděli nebo svátek, je posledním dnem lhůty nejblíže následující pracovní den. To neplatí o lhůtách stanovených podle hodin.
+>
+> (4) Lhůta je zachována, bylo-li podání v poslední den lhůty předáno soudu nebo jemu zasláno prostřednictvím držitele poštovní licence, popřípadě zvláštní poštovní licence anebo předáno orgánu, který má povinnost je doručit, nestanoví-li tento zákon jinak.
+>
+> (5) Nestanoví-li zákon jinak, může předseda senátu z vážných omluvitelných důvodů na žádost zmeškání lhůty k provedení úkonu prominout. Žádost je třeba podat do dvou týdnů po odpadnutí překážky a je třeba s ní spojit zmeškaný úkon. Lhůtu určenou soudem může obdobně předseda senátu také prodloužit.
+>
+> (6) Nemá-li zvláštní zákon, jímž se stanoví lhůty k podání návrhu k soudu, ustanovení o počítání a běhu lhůt, platí ustanovení odstavců 1 až 4 obdobně.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f8ef5ed73ab0c236ee88 -->
+
 ### § 41 — Zvláštní ustanovení o běhu některých lhůt
 
 <!-- AUTOCITACE:§41 -->
@@ -787,6 +1271,52 @@ Toto ustanovení řeší zásadní praktický problém: kdyby **prekluzivní lh�
 - [ ] u námitky prekluze ověř dobu, po niž lhůta neběžela
 
 **Typicky rozhodné důkazy / podklady:** rozhodnutí o deliktu a jeho právní moc, datum zahájení a pravomocného skončení soudního řízení, výpočet běhu a zbytku lhůty.
+
+
+<!-- LEGAL-REVISION:BEGIN id=9b7c2e6e790fd9580ac2 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 41 — Zvláštní ustanovení o běhu některých lhůt
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> Stanoví-li zvláštní zákon ve věcech přestupků, kárných nebo disciplinárních nebo jiných správních deliktů (dále jen „správní delikt“) lhůty pro zánik odpovědnosti, popřípadě pro výkon rozhodnutí, tyto lhůty po dobu řízení před soudem podle tohoto zákona neběží. To platí obdobně o lhůtách pro zánik práva ve věcech daní, cel, poplatků, odvodů, záloh na tyto příjmy a odvodů za porušení rozpočtové kázně, které jsou příjmem státního rozpočtu, státních finančních aktiv nebo rezervních fondů organizačních složek státu, rozpočtů územních samosprávných celků, nebo státních fondů nebo Národního fondu, a o promlčecích dobách ve věci náhrady škody nebo nemajetkové újmy způsobené při výkonu veřejné moci podle zvláštního zákona.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=9b7c2e6e790fd9580ac2 -->
 
 ### § 42 — Doručování
 
@@ -864,6 +1394,60 @@ Má-li účastník zástupce, doručuje se zástupci; má-li účastník něco o
 
 **Typicky rozhodné důkazy / podklady:** plná moc, doručenky (zástupci i účastníkovi), předvolání s vyznačením povinnosti osobní účasti, log datové schránky.
 
+
+<!-- LEGAL-REVISION:BEGIN id=f6ef50a4be362929ac3d generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 42 — Doručování
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Soud doručuje písemnosti do datové schránky8a), není-li možné doručit písemnost tímto způsobem, doručuje ji soud soudním doručovatelem, prostřednictvím držitele poštovní licence, popřípadě zvláštní poštovní licence nebo prostřednictvím veřejné datové sítě. Ukáže-li se toho potřeba, může soud požádat o doručení i jiný státní orgán.
+>
+> (2) Má-li účastník nebo osoba zúčastněná na řízení zástupce, doručuje se pouze zástupci. Má-li však účastník nebo osoba zúčastněná na řízení něco osobně vykonat, doručí se i jim.
+>
+> (3) Je-li podání účastníka ve věci samé činěno v elektronické podobě a nelze-li z podání zjistit údaje potřebné k doručování, soud doručí výzvu k odstranění vady podání na elektronickou adresu, ze které takové podání soudu došlo. Za okamžik doručení výzvy se považuje desátý den od jejího odeslání soudem, není-li prokázáno dřívější doručení.
+>
+> (4) Je-li zřejmé, že doručování osobám zúčastněným na řízení bude neúměrně zdlouhavé, nákladné, administrativně náročné anebo nemožné, zejména pro jejich velký počet nebo proto, že je nelze jednotlivě určit, lze jim na základě opatření předsedy senátu doručit vyvěšením rozhodnutí nebo jiné písemnosti na úřední desce soudu. Soud může též uveřejnit své rozhodnutí nebo jinou písemnost způsobem umožňujícím dálkový přístup anebo na úřední desce obecního úřadu.
+>
+> (5) Nestanoví-li tento zákon jinak, užijí se pro způsob doručování obdobně předpisy platné pro doručování v občanském soudním řízení.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f6ef50a4be362929ac3d -->
+
 ### § 43 — Předvolání a předvedení
 
 <!-- AUTOCITACE:§43 -->
@@ -917,6 +1501,54 @@ Nedostaví-li se předvolaný **bez řádné omluvy** a **byl o možnosti předv
 - [ ] zvaž souběžnou pořádkovou pokutu (§ 44)
 
 **Typicky rozhodné důkazy / podklady:** doručenka předvolání s poučením, protokol/prezenční listina o nedostavení, posouzení omluvy, příkaz k předvedení.
+
+
+<!-- LEGAL-REVISION:BEGIN id=1004c58f478debaa6ab4 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 43 — Předvolání a předvedení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Soud předvolává písemně nebo při jednání přítomné ústně. V naléhavých případech může předvolání učinit také telefonicky, telegraficky, popřípadě elektronicky.
+>
+> (2) Nedostavil-li se ten, kdo byl předvolán, bez řádné omluvy, může být na příkaz předsedy senátu předveden, byl-li o možnosti předvedení poučen. Předvedení zajistí na náklady předváděného podle žádosti předsedy senátu orgán Policie České republiky nebo, má-li být předveden příslušník ozbrojeného sboru, velitel nebo náčelník tohoto sboru.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=1004c58f478debaa6ab4 -->
 
 ### § 44 — Pořádková pokuta
 
@@ -977,6 +1609,54 @@ Postup podle **daňového řádu**; vymáhá **celní úřad**.
 - [ ] u zneužití práva zvaž i odmítnutí návrhu (§ 46 odst. 1 písm. e)
 
 **Typicky rozhodné důkazy / podklady:** text závadných podání, výzva soudu a její doručení, usnesení o pokutě, případná žádost o prominutí.
+
+
+<!-- LEGAL-REVISION:BEGIN id=0d57975994e6c31f5dc1 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 44 — Pořádková pokuta
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Tomu, kdo neuposlechne výzvy soudu nebo učiní urážlivé podání či přednes, nebo učiní podání, které sleduje zjevné zneužití práva, může být usnesením uložena jako pořádkové opatření pořádková pokuta do výše 50 000 Kč, která je příjmem státního rozpočtu. Pokuta může být uložena i opakovaně a může být na odůvodněnou žádost podanou do právní moci rozhodnutí, jímž se řízení končí, usnesením zčásti nebo zcela prominuta.
+>
+> (2) Při správě placení pořádkové pokuty se postupuje podle daňového řádu. Pořádkovou pokutu vymáhá celní úřad.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=0d57975994e6c31f5dc1 -->
 
 ### § 45 — Nahlížení do spisu
 
@@ -1054,6 +1734,64 @@ Pravidla platí **přiměřeně** i pro přehrávání zvukových/obrazových **
 **Typicky rozhodné důkazy / podklady:** soudní a správní spis s označením chráněných částí, osvědčení pro příslušný stupeň utajení, protokol o poučení, žádost třetí osoby s doložením právního zájmu.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=5d196309b2b4ab9683bb generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 45 — Nahlížení do spisu
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Účastníci, jejich zástupci a osoby zúčastněné na řízení mají právo nahlížet do soudního spisu a jeho příloh, s výjimkou protokolu o hlasování, a pořizovat si z něj kopie, výpisy a opisy nebo žádat, aby jim byla taková kopie, výpis nebo opis vydán, a to i v elektronické podobě.
+>
+> (2) Jiným osobám může povolit nahlédnutí předseda senátu, prokáží-li právní zájem nebo vážný důvod a není-li to v rozporu s právy nebo právem chráněnými zájmy některého z účastníků.
+>
+> (3) Při předložení spisu správní orgán vždy označí ty části spisu, které obsahují utajované informace chráněné zvláštním zákonem10) nebo jiné informace chráněné podle zvláštních zákonů. Předseda senátu tyto části spisu vyloučí z nahlížení; to platí i o písemnostech nebo záznamech, které byly v řízení před správním orgánem uchovávány odděleně mimo spis. To platí přiměřeně i o spisech soudu.
+>
+> (4) Z nahlížení nelze vyloučit části spisu uvedené v odstavci 3, jimiž byl nebo bude prováděn důkaz soudem. Z nahlížení nelze dále vyloučit ani ty části spisu, do nichž měl účastník právo nahlížet v řízení před správním orgánem. Písemnosti nebo záznamy, které byly v řízení před správním orgánem uchovávány odděleně mimo spis a na něž se nevztahovala ustanovení o nahlížení do spisu, lze poskytnout k nahlížení jen tehdy, pokud předseda senátu rozhodne, že tím nemůže dojít k ohrožení nebo vážnému narušení činnosti zpravodajských služeb nebo policie. Před rozhodnutím si předseda senátu vyžádá vyjádření orgánu, který informace obsažené v těchto písemnostech nebo záznamech poskytl.
+>
+> (5) Do částí spisu uvedených v odstavci 3, které podle odstavce 4 z nahlížení nebyly vyloučeny, smí nahlížet pouze účastník a jeho zástupce, popřípadě též osoba, která se prokáže osvědčením pro příslušný stupeň utajení projednávaných skutečností chráněných zvláštním zákonem,10) prokáže-li na nahlížení právní zájem.
+>
+> (6) Před nahlédnutím do spisu, který obsahuje informace uvedené v odstavci 3, poučí předseda senátu nahlížející osoby podle zvláštního zákona11) a o trestních následcích porušení tajnosti utajovaných informací. Podpisem protokolu o tomto poučení se poučené osoby stávají osobami určenými v rozsahu potřeby k seznámení s utajovanou informací. Stejnopis protokolu po jeho vyhotovení zašle Národnímu bezpečnostnímu úřadu.
+>
+> (7) Odstavce 1 až 6 platí přiměřeně pro přehrávání zvukových nebo zvukově obrazových záznamů (dále jen „záznam“) a poskytování jejich kopií nebo pro jiné způsoby zachycení obsahu listiny.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=5d196309b2b4ab9683bb -->
 
 ## Rozhodnutí soudu o vedení řízení (§ 46–51)
 
@@ -1154,6 +1892,70 @@ Podal-li navrhovatel žalobu proto, že se řídil **nesprávným poučením** s
 
 **Typicky rozhodné důkazy / podklady:** napadené rozhodnutí a jeho poučení, doklad o (ne)podání opravných prostředků, údaje o žalobní lhůtě, případné dřívější rozhodnutí civilního soudu.
 
+
+<!-- LEGAL-REVISION:BEGIN id=436198a659fa9a4fd9c6 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 46 — Odmítnutí návrhu
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Nestanoví-li tento zákon jinak, soud usnesením odmítne návrh, jestliže
+>
+> - a) soud o téže věci již rozhodl nebo o téže věci již řízení u soudu probíhá nebo nejsou-li splněny jiné podmínky řízení a tento nedostatek je neodstranitelný nebo přes výzvu soudu nebyl odstraněn, a nelze proto v řízení pokračovat,
+>
+> - b) návrh byl podán předčasně nebo opožděně,
+>
+> - c) návrh byl podán osobou k tomu zjevně neoprávněnou,
+>
+> - d) návrh je podle zákona nepřípustný,
+>
+> - e) návrh sleduje zjevné zneužití práva.
+>
+> (2) Soud návrh odmítne také tehdy, domáhá-li se navrhovatel rozhodnutí ve sporu nebo v jiné právní věci, o které má jednat a rozhodnout soud v občanském soudním řízení, anebo domáhá-li se návrhem přezkoumání rozhodnutí, jímž správní orgán rozhodl v mezích své zákonné pravomoci v soukromoprávní věci.12) V usnesení o odmítnutí návrhu musí být navrhovatel poučen o tom, že do jednoho měsíce od právní moci usnesení může podat žalobu a ke kterému věcně příslušnému soudu.
+>
+> (3) Podle ustanovení odstavce 2 se nepostupuje, zastavil-li již dříve v téže věci soud v občanském soudním řízení pravomocně řízení proto, že věc má být vyřízena ve správním soudnictví.13) V takovém případě soud navrhne senátu, zřízenému podle zvláštního zákona,14) aby rozhodl kompetenční spor o věcnou příslušnost.
+>
+> (4) Je-li mezi specializovaným senátem krajského soudu pro věci správního soudnictví a jiným senátem téhož krajského soudu sporné, zda jde o věc, kterou má soud projednat a rozhodnout o ní podle [[občanského soudního řádu|občanského soudního řádu]], postupuje se podle zvláštního zákona;14) ustanovení odstavce 2 se nepoužije.
+>
+> (5) Podal-li navrhovatel návrh proto, že se řídil nesprávným poučením správního orgánu o tom, že proti jeho rozhodnutí není přípustný opravný prostředek, soud z tohoto důvodu tento návrh odmítne a věc postoupí k vyřízení opravného prostředku správnímu orgánu k tomu příslušnému. Byl-li návrh podán včas u soudu, platí, že opravný prostředek byl podán včas.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=436198a659fa9a4fd9c6 -->
+
 ### § 47 — Zastavení řízení
 
 <!-- AUTOCITACE:§47 -->
@@ -1211,6 +2013,58 @@ Podal-li navrhovatel žalobu proto, že se řídil **nesprávným poučením** s
 - [ ] odliš zastavení od odmítnutí návrhu (§ 46)
 
 **Typicky rozhodné důkazy / podklady:** podání o zpětvzetí, sdělení o uspokojení a nové rozhodnutí odpůrce, výzva k zaplacení soudního poplatku a doklad o (ne)zaplacení.
+
+
+<!-- LEGAL-REVISION:BEGIN id=ee650853ee749dfe6e8c generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 47 — Zastavení řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> Soud řízení usnesením zastaví,
+>
+> - a) vzal-li navrhovatel svůj návrh zpět; šlo-li však o společný návrh více osob, vezme předseda senátu toliko zpětvzetí návrhu jedním z navrhovatelů usnesením na vědomí,
+>
+> - b) prohlásí-li navrhovatel, že byl po podání návrhu postupem správního orgánu plně uspokojen ([[#§ 62|§ 62]]),
+>
+> - c) stanoví-li tak tento nebo zvláštní zákon.15)
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 62
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=ee650853ee749dfe6e8c -->
 
 ### § 48 — Přerušení řízení
 
@@ -1305,6 +2159,84 @@ Po dobu přerušení **se nekonají jednání** a **neběží lhůty** podle s. 
 - [ ] po odpadnutí překážky vyslov pokračování i bez návrhu (odst. 6)
 
 **Typicky rozhodné důkazy / podklady:** znění sporné unijní a vnitrostátní normy, odůvodnění nezbytnosti předložení, usnesení o přerušení a o pokračování.
+
+
+<!-- LEGAL-REVISION:BEGIN id=d51e4cae1e09ee182b48 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 48 — Přerušení řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Soud řízení usnesením přeruší, jestliže
+>
+> - a) ve věci byl předložen Ústavnímu soudu návrh podle [[čl. 95 odst. 2|čl. 95 odst. 2]] [[Ústavy|Ústavy]],
+>
+> - b) rozhodl, že požádá Soudní dvůr Evropské unie o rozhodnutí o předběžné otázce15a).
+>
+> (2) Předseda senátu řízení usnesením přeruší, jestliže
+>
+> - a) účastník ztratil procesní způsobilost a není zastoupen,
+>
+> - b) nelze v řízení bez zbytečného odkladu pokračovat s právním nástupcem účastníka,
+>
+> - c) rozhodnutí závisí na otázce, kterou není v tomto řízení soud oprávněn řešit,
+>
+> - d) stanoví tak tento zákon.
+>
+> (3) Předseda senátu řízení usnesením může přerušit, jestliže
+>
+> - a) zjistí, že ve věci byl podán zákonem připouštěný podnět nebo návrh na změnu nebo zrušení rozhodnutí nebo takové řízení bylo zahájeno,
+>
+> - b) zákonný zástupce navrhovatele zemřel nebo ztratil procesní způsobilost,
+>
+> - c) navrhovatel je neznámého pobytu nebo sídla nebo se nemůže řízení účastnit pro překážku trvalejší povahy,
+>
+> - d) zjistí, že probíhá jiné řízení, jehož výsledek může mít vliv na rozhodování soudu o věci samé nebo takové řízení sám vyvolá.
+>
+> (4) Soud může řízení přerušit i na základě návrhu České národní banky podle zákona upravujícího ozdravné postupy a řešení krize na finančním trhu.
+>
+> (5) Je-li řízení přerušeno, nekonají se jednání a neběží lhůty podle tohoto zákona.
+>
+> (6) Po odpadnutí překážky předseda senátu i bez návrhu usnesením vysloví, že se v řízení pokračuje.
+>
+> (7) Jestliže je řízení přerušeno podle odstavce 4, soud pokračuje v řízení po uplynutí doby, na kterou bylo řízení přerušeno.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=d51e4cae1e09ee182b48 -->
 
 ### § 49 — Jednání
 
@@ -1410,6 +2342,74 @@ Při jednání soud **provádí dokazování**; soudci kladou otázky, účastn�
 
 **Typicky rozhodné důkazy / podklady:** předvolání a doručenky (lhůta k přípravě), protokol/záznam z jednání, označení obchodního tajemství/utajení, konečné návrhy účastníků.
 
+
+<!-- LEGAL-REVISION:BEGIN id=2ef652dccb1c004aab58 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 49 — Jednání
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) K projednání věci samé nařídí předseda senátu jednání a předvolá k němu účastníky tak, aby měli čas k přípravě přiměřený povaze věci, alespoň však 10 dnů; kratší čas k přípravě lze stanovit v řízeních, v nichž je soud povinen rozhodnout ve lhůtách počítaných na dny. O jednání vyrozumí osoby zúčastněné na řízení.
+>
+> (2) Jednání je veřejné. Veřejnost může předseda senátu vyloučit, a to i pro určitou část jednání, jen z důvodu ochrany utajovaných informací, obchodního tajemství, mravnosti nebo veřejného pořádku. V takovém případě na žádost účastníka povolí účast na jednání dvěma jeho důvěrníkům, nemá-li tím být zjevně zmařen účel vyloučení veřejnosti, a poučí je o následcích porušení povinnosti mlčenlivosti. Mají-li být probírány utajované informace, musí se důvěrník prokázat osvědčením pro příslušný stupeň utajení projednávaných informací chráněných zvláštním zákonem.10) Předseda senátu může také z jednací síně vykázat každého, kdo narušuje pořádek a důstojný průběh jednání.
+>
+> (3) Neúčast řádně předvolaných účastníků nebrání projednání a skončení věci, nejsou-li důvody pro odročení podle [[#§ 50|§ 50]].
+>
+> (4) Jednání zahajuje a řídí předseda senátu. O námitkách proti opatření předsedy senátu při řízení jednání rozhoduje usnesením senát. Předseda senátu vede účastníky k tomu, aby se vyjádřili i o těch skutkových a právních otázkách, které podle mínění soudu jsou pro rozhodnutí určující, i když v dřívějších podáních účastníků uplatněny nebyly.
+>
+> (5) Při jednání soud provádí dokazování. V průběhu jednání mohou soudci a se souhlasem předsedy senátu účastníci a osoby zúčastněné na řízení klást otázky účastníkům, popřípadě svědkům a znalcům anebo je vyzvat k vyjádření k věci.
+>
+> (6) Jsou-li projednávány utajované informace, postupuje předseda senátu obdobně podle § 45 odst. 6.
+>
+> (7) Jsou-li projednávány skutečnosti, které jsou částí spisu, která je vyloučena z nahlížení, projednávání se mohou zúčastnit pouze osoby, kterým jsou tyto skutečnosti známy, ostatní osoby předseda senátu usnesením pro určitou část jednání vyloučí.
+>
+> (8) Zjistí-li soud při jednání, že tu jsou důvody pro přerušení nebo zastavení řízení, popřípadě odmítnutí návrhu, rozhodne o tom usnesením.
+>
+> (9) Na závěr jednání musí být uděleno účastníkům slovo ke konečným návrhům.
+>
+> (10) Není-li možné vyhlásit rozsudek po skončení jednání, které mu předcházelo, vyhlásí jej soud do deseti dnů po skončení tohoto jednání. Bude-li rozsudek vyhlašován ústně, oznámí předseda senátu na konci jednání účastníkům den a hodinu vyhlášení.
+>
+> (11) Jednání a další úkony, při nichž soud jedná s účastníky nebo provádí dokazování, se zaznamenávají ve formě záznamu. Záznam je součástí spisu. Není-li pořízení záznamu možné nebo stanoví-li tak zákon, sepisuje se o úkonech, při nichž soud jedná s účastníky, provádí dokazování, nebo vyhlašuje rozhodnutí, protokol. Předseda senátu může určit, že bude současně s pořízením záznamu sepsán o úkonu protokol. Nejsou-li při úkonu přítomni účastníci, zástupci ani veřejnost a soud provádí pouze listinné důkazy, postačí pořízení protokolu. V případě rozporu protokolu a záznamu má přednost záznam. Osobní údaje se v protokolu uvádějí jen v nezbytně nutném rozsahu.
+>
+> (12) Podrobnosti o průběhu jednání, porady, hlasování a sepisování protokolu stanoví jednací řád.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 50, § 45
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=2ef652dccb1c004aab58 -->
+
 ### § 50 — Odročení jednání
 
 <!-- AUTOCITACE:§50 -->
@@ -1460,6 +2460,52 @@ Odročení je opatřením vedení řízení; navazuje na § 49 odst. 3 (neúčas
 - [ ] soud: vyrozuměj účastníky o novém termínu
 
 **Typicky rozhodné důkazy / podklady:** žádost o odročení, lékařská zpráva či jiný doklad důležitého důvodu, shodný návrh účastníků, doručenky předvolání.
+
+
+<!-- LEGAL-REVISION:BEGIN id=9378e2c0946fdc5b235f generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 50 — Odročení jednání
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> Z důležitých důvodů může být jednání odročeno. Předseda senátu může odročit jednání též tehdy, jestliže to účastníci shodně navrhnou.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=9378e2c0946fdc5b235f -->
 
 ### § 51 — Rozhodování bez nařízení jednání
 
@@ -1521,6 +2567,54 @@ V dalších případech soud rozhoduje bez jednání, **stanoví-li tak zákon**
 **Typicky rozhodné důkazy / podklady:** výzva podle § 51 odst. 1 s poučením, doručenky, vyjádření (souhlas/nesouhlas) účastníků, správní spis a listinné důkazy.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=4ebf45e5f6da7b1ce384 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 51 — Rozhodování bez nařízení jednání
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Soud může rozhodnout o věci samé bez jednání, jestliže lze ve věci rozhodnout jen na základě listinných důkazů, k nimž měli účastníci možnost se vyjádřit nebo které jsou jim známy, a účastníci to shodně navrhli nebo s tím souhlasí. Má se za to, že souhlas je udělen také tehdy, nevyjádří-li účastník do dvou týdnů od doručení výzvy předsedy senátu svůj nesouhlas s takovým projednáním věci; o tom musí být ve výzvě poučen.
+>
+> (2) Stanoví-li tak tento zákon, rozhoduje soud bez jednání o věci samé i v dalších případech.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=4ebf45e5f6da7b1ce384 -->
 
 ## Dokazování a rozhodnutí soudu (§ 52–56)
 
@@ -1598,6 +2692,56 @@ Soud **může** určit **okamžik** (rozhodný den), do kterého lze uvádět **
 
 **Typicky rozhodné důkazy / podklady:** správní spis, návrhy důkazů s odůvodněním, listinné a znalecké důkazy, pravomocná rozhodnutí o předběžných otázkách (trestní rozsudek, rozhodnutí o osobním stavu).
 
+
+<!-- LEGAL-REVISION:BEGIN id=80db72622fbd0c8de28c generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 52 — Dokazování
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Soud rozhodne, které z navržených důkazů provede, a může provést i důkazy jiné.
+>
+> (2) Soud je vázán rozhodnutím soudů o tom, že byl spáchán trestný čin a kdo jej spáchal, jakož i rozhodnutím soudu o osobním stavu. O jiných otázkách si soud učiní úsudek sám; je-li tu však rozhodnutí o nich, soud z něj vychází, popřípadě tam, kde o nich náleží rozhodovat soudu, může uložit účastníku řízení, aby takové rozhodnutí vlastním návrhem vyvolal.
+>
+> (3) Soud může určit s ohledem na konkrétní okolnosti řízení a jeho průběh okamžik, do kterého nejpozději mohou účastníci uvést nová tvrzení a označit důkazy k jejich prokázání. K později uvedeným tvrzením a označeným důkazům smí soud přihlédnout jen tehdy, jestliže nastaly po rozhodném dni nebo jestliže je účastník bez své viny nemohl včas uvést.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=80db72622fbd0c8de28c -->
+
 ### § 53 — Rozhodnutí
 
 <!-- AUTOCITACE:§53 -->
@@ -1656,6 +2800,56 @@ Princip **enumerace opravných prostředků** — proti rozhodnutí soudu jsou p
 - [ ] pamatuj na princip enumerace opravných prostředků (odst. 3)
 
 **Typicky rozhodné důkazy / podklady:** žaloba a její petit, protokol o jednání, znění rozhodnutí soudu s poučením o opravném prostředku.
+
+
+<!-- LEGAL-REVISION:BEGIN id=b8d6a6666d1656736abc generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 53 — Rozhodnutí
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Ve věci samé rozhoduje soud rozsudkem; usnesením jen tam, kde to zákon stanoví.
+>
+> (2) V jiných věcech soud rozhoduje usnesením.
+>
+> (3) Proti rozhodnutí soudu jsou opravné prostředky přípustné, jen stanoví-li tak tento zákon.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=b8d6a6666d1656736abc -->
 
 ### § 54 — Rozsudek
 
@@ -1758,6 +2952,68 @@ Předseda senátu i bez návrhu opraví **chyby v psaní, počtech a jiné zjevn
 
 **Typicky rozhodné důkazy / podklady:** písemné vyhotovení rozsudku, doručenky účastníkům (právní moc), protokol o jednání a vyhlášení, nové rozhodnutí správního orgánu po vrácení věci.
 
+
+<!-- LEGAL-REVISION:BEGIN id=f54af855ee034e2b49e0 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 54 — Rozsudek
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Na rozsudku se usnáší senát nadpoloviční většinou hlasů v neveřejné poradě, při níž kromě členů senátu a zapisovatele nesmí být nikdo přítomen. Rozsudek musí být vyhlášen jménem republiky a veřejně. Jakmile soud vyhlásí rozsudek, je jím vázán.
+>
+> (2) Rozsudek soud vyhlašuje ústně nebo vyvěšením jeho plného nebo zkráceného znění na úřední desce soudu po dobu čtrnácti dnů; den vyhlášení se na písemném vyhotovení rozsudku poznamená. Ve zkráceném znění soud uvede alespoň výrok a nosné důvody rozsudku. K ústnímu vyhlášení rozsudku není nutné ustanovit tlumočníka a účastníci se o něm nevyrozumívají samostatnými přípisy.
+>
+> (3) Obsahuje-li rozsudek vyhlašovaný na úřední desce soudu zvláštní kategorii osobních údajů nebo je-li tento rozsudek vyhlašován ve věci mezinárodní ochrany, soud osobní údaje pro účely vyvěšení anonymizuje nebo učiní jiná vhodná opatření k jejich ochraně.
+>
+> (4) Rozsudek musí být písemně vyhotoven, musí obsahovat označení soudu, jména všech soudců, kteří ve věci rozhodli, označení účastníků, jejich zástupců, projednávané věci, výrok, odůvodnění, poučení o opravném prostředku a den a místo vyhlášení. Rozsudek podepisuje předseda senátu, a nemůže-li tak učinit, jiný člen senátu. O osobních údajích, v rozsudku uváděných, platí přiměřeně ustanovení § 37 odst. 3.
+>
+> (5) Soud vyhotoví rozsudek nejpozději do jednoho měsíce od vyhlášení a učiní potřebná opatření k doručení stejnopisu rozsudku účastníkům do vlastních rukou a k doručení osobám na řízení zúčastněným. Tuto lhůtu může předseda soudu ze závažných důvodů prodloužit, nejvýše však o dva měsíce. V řízeních, v nichž je soud povinen rozhodnout ve lhůtách počítaných na dny, provede úkony podle věty první bez zbytečného odkladu.
+>
+> (6) Předseda senátu opraví v rozsudku i bez návrhu chyby v psaní a počtech, jakož i jiné zjevné nesprávnosti. Týká-li se oprava výroku, vydá o tom opravné usnesení a může odložit vykonatelnost rozsudku do doby, dokud opravné usnesení nenabude právní moci.
+>
+> (7) Rozsudek, který byl doručen účastníkům, je v právní moci.
+>
+> (8) Výrok pravomocného rozsudku je závazný pro účastníky, osoby na řízení zúčastněné a pro orgány veřejné moci.
+>
+> (9) Rozsudek je vykonatelný, jakmile uplyne lhůta k plnění, kterou soud ve výroku stanovil, a není-li vyslovena povinnost k plnění, nebo není-li stanovena lhůta k plnění, jeho právní mocí.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 37
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f54af855ee034e2b49e0 -->
+
 ### § 55 — Usnesení
 
 <!-- AUTOCITACE:§55 -->
@@ -1831,6 +3087,60 @@ Jinak platí o usnesení **přiměřeně** ustanovení o rozsudku (§ 54) — v�
 
 **Typicky rozhodné důkazy / podklady:** znění usnesení, protokol o jednání (vyhlášení), doručenky účastníkům, vymezení povahy usnesení (vedení řízení × hmotné účinky).
 
+
+<!-- LEGAL-REVISION:BEGIN id=2e802c3cc1e2eb261dc9 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 55 — Usnesení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Usnesení se vyhlašuje veřejně, je-li učiněno při jednání. Usnesení, které není třeba doručovat a není součástí protokolu nebo záznamu o jednání, obsahuje pouze stručné označení věci, výrok a údaj o dni vydání.
+>
+> (2) Soud je vázán usnesením, jakmile je vyhlásil, a nevyhlašuje-li se, doručením. Soud však není vázán usnesením, jímž se toliko upravuje vedení řízení.
+>
+> (3) Písemné vyhotovení usnesení se doručuje účastníkům jen tehdy, končí-li se jím řízení nebo je-li jím rozhodnuto o návrhu na přiznání odkladného účinku nebo o návrhu na předběžné opatření, jinak jen tomu, komu se jím ukládá povinnost nebo je-li to nutné pro vedení řízení.
+>
+> (4) Usnesení, jímž se řízení nekončí a jímž se nikomu neukládá povinnost, nemusí obsahovat odůvodnění.
+>
+> (5) O usnesení platí přiměřeně ustanovení o rozsudku.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=2e802c3cc1e2eb261dc9 -->
+
 ### § 55a — Odlišné stanovisko
 
 <!-- AUTOCITACE:§55a -->
@@ -1883,6 +3193,52 @@ Jinak platí o usnesení **přiměřeně** ustanovení o rozsudku (§ 54) — v�
 - [ ] na úrovni krajských soudů disent neuplatňuj (zákon jej nepřipouští)
 
 **Typicky rozhodné důkazy / podklady:** protokol o hlasování, doklad o složení senátu, písemné vyhotovení rozhodnutí s připojeným odlišným stanoviskem.
+
+
+<!-- LEGAL-REVISION:BEGIN id=b339a1862bed80b7a4a6 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 55a — Odlišné stanovisko
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> Člen senátu Nejvyššího správního soudu ve složení podle § 16 odst. 2 písm. a) a odst. 3, který s rozhodnutím senátu nebo s jeho odůvodněním nesouhlasí, má právo, aby jeho odlišné stanovisko bylo uvedeno v protokolu o hlasování a aby byly důvody jeho nesouhlasu připojeny k vyhotovení písemného rozhodnutí s uvedením jeho jména.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 16
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=b339a1862bed80b7a4a6 -->
 
 ### § 56 — Pořadí projednávání a rozhodování věcí
 
@@ -1950,6 +3306,56 @@ Vždy přednostně:
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=4ea92d1335fb12ec557c generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 56 — Pořadí projednávání a rozhodování věcí
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Soud projednává a rozhoduje věci podle pořadí, v jakém k němu došly; to neplatí, jsou-li u věci dány závažné důvody pro přednostní projednávání a rozhodování věci.
+>
+> (2) Soud projednává a rozhoduje přednostně návrhy na osvobození od soudních poplatků a návrhy na ustanovení zástupce.
+>
+> (3) Soud projednává a rozhoduje přednostně žaloby proti nečinnosti správního orgánu a žaloby proti nezákonnému zásahu, pokynu nebo donucení správního orgánu, není-li předmětem řízení pouze určení jejich nezákonnosti, návrhy a žaloby ve věcech mezinárodní ochrany, rozhodnutí o správním vyhoštění, rozhodnutí o povinnosti opustit území, rozhodnutí o zajištění cizince, rozhodnutí o prodloužení doby trvání zajištění cizince, jakož i jiných rozhodnutí, jejichž důsledkem je omezení osobní svobody cizince, ledaže omezení osobní svobody již netrvá, rozhodnutí o ukončení zvláštní ochrany a pomoci svědkům a dalším osobám v souvislosti s trestním řízením, jakož i další věci, stanoví-li tak zvláštní zákon.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=4ea92d1335fb12ec557c -->
+
 ## Náklady řízení (§ 57–61)
 
 > Náklady řízení uzavírají systém obecných ustanovení. Klíčem je **zásada úspěchu ve věci** (§ 60 odst. 1) s řadou výjimek chránících slabší stranu (zejm. odst. 2 ve věcech sociálního zabezpečení). Pro správní soudnictví je charakteristické, že **úspěšnému správnímu orgánu se náhrada zpravidla nepřiznává** za náklady, které jsou součástí jeho běžné činnosti.
@@ -2013,6 +3419,54 @@ Je-li zástupcem **advokát-plátce DPH**, patří k nákladům i **částka odp
 
 **Typicky rozhodné důkazy / podklady:** vyúčtování nákladů, doklad o plátcovství DPH, doklady o hotových výdajích a soudním poplatku, výpočet odměny podle advokátního tarifu.
 
+
+<!-- LEGAL-REVISION:BEGIN id=f04dc23ef6bc0d21c54b generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 57
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Náklady řízení jsou zejména hotové výdaje účastníků a jejich zástupců, soudní poplatky, ušlý výdělek účastníků a jejich zákonných zástupců, náklady spojené s dokazováním, odměna zástupce, jeho hotové výdaje a tlumočné.
+>
+> (2) Je-li zástupcem účastníka advokát, který je plátcem daně, patří k nákladům řízení rovněž částka, která odpovídá příslušné sazbě daně, vypočtená z odměny za zastupování a z náhrad určených podle § 35 odst. 2 věty druhé; to samé platí i v případě, kdy advokát je společníkem právnické osoby zřízené podle zvláštních právních předpisů upravujících výkon advokacie15b) a plátcem daně je tato právnická osoba.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 35
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=f04dc23ef6bc0d21c54b -->
+
 ### § 58 — Náhrady svědků, znalců, tlumočníků
 
 <!-- AUTOCITACE:§58 -->
@@ -2067,6 +3521,56 @@ Znalec a tlumočník mají právo na **náhradu hotových výdajů a odměnu** (
 
 **Typicky rozhodné důkazy / podklady:** protokol s poučením svědka, doklady o cestovném a ušlém výdělku, znalecký/tlumočnický účet, usnesení předsedy senátu o náhradě.
 
+
+<!-- LEGAL-REVISION:BEGIN id=5a554982e3beaf766d17 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 58
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Svědek má právo na náhradu hotových výdajů a ušlého výdělku. Toto právo zaniká, není-li uplatněno do tří dnů od výslechu nebo ode dne, kdy bylo svědku oznámeno, že k výslechu nedojde. O tom musí soud svědka poučit. Stejná práva má také osoba, které soud při dokazování uložil povinnost.
+>
+> (2) Znalec a tlumočník mají právo na náhradu hotových výdajů a odměny za znaleckou a tlumočnickou činnost. Výši této odměny stanoví zvláštní právní předpis.
+>
+> (3) O náhradách podle odstavců 1 a [[#§ 2|2]] rozhoduje předseda senátu.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 2
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=5a554982e3beaf766d17 -->
+
 ### § 59 — Placení nákladů řízení
 
 <!-- AUTOCITACE:§59 -->
@@ -2120,6 +3624,54 @@ Každý účastník a OZŘ **platí náklady, které vzniknou jemu nebo jeho zá
 - [ ] náklady dokazování jinak nese stát (svědečné, znalečné, tlumočné)
 
 **Typicky rozhodné důkazy / podklady:** usnesení o uložení zálohy s poučením, doklad o (ne)složení zálohy, rozhodnutí o osvobození od poplatků, doklady o nákladech dokazování.
+
+
+<!-- LEGAL-REVISION:BEGIN id=def98e15803bd6fdf922 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 59 — Placení nákladů řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Každý z účastníků a osob zúčastněných na řízení platí náklady, které vzniknou jemu nebo jeho zástupci.
+>
+> (2) Stát platí náklady vynaložené na svědečné, znalečné, tlumočné a jiné náklady spojené s dokazováním. Předseda senátu však může účastníkovi, který nebyl osvobozen od soudních poplatků, usnesením uložit, aby složil zálohu na náklady provedení důkazu, který navrhl. Nebude-li záloha složena, nemusí soud návrhu na provedení důkazu vyhovět; o tom musí být účastník poučen.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=def98e15803bd6fdf922 -->
 
 ### § 60 — Náhrada nákladů řízení
 
@@ -2227,6 +3779,68 @@ Pohledávky státu z náhrady nákladů (vůči osobám podle odst. 4 a 6) se sp
 
 **Typicky rozhodné důkazy / podklady:** vyúčtování nákladů, plná moc a doklad o zastoupení advokátem, posouzení účelnosti a složitosti věci, vymezení povahy věci (sociální agenda).
 
+
+<!-- LEGAL-REVISION:BEGIN id=3dc4c81d4ce040d25979 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 60 — Náhrada nákladů řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Nestanoví-li tento zákon jinak, má účastník, který měl ve věci plný úspěch, právo na náhradu nákladů řízení před soudem, které důvodně vynaložil, proti účastníkovi, který ve věci úspěch neměl. Měl-li úspěch jen částečný, přizná mu soud právo na náhradu poměrné části nákladů.
+>
+> (2) Ustanovení odstavce 1 neplatí, mělo-li by být právo přiznáno správnímu orgánu ve věcech důchodového pojištění, nemocenského pojištění, pomoci v hmotné nouzi a sociální péče.
+>
+> (3) Žádný z účastníků nemá právo na náhradu nákladů řízení, bylo-li řízení zastaveno nebo žaloba odmítnuta. Vzal-li však navrhovatel podaný návrh zpět pro pozdější chování odpůrce nebo bylo-li řízení zastaveno pro uspokojení navrhovatele, má navrhovatel proti odpůrci právo na náhradu nákladů řízení, ledaže se navrhovatel tohoto práva v zájmu uspokojení vzdal.
+>
+> (4) Stát má proti neúspěšnému účastníkovi právo na náhradu nákladů řízení, které platil, není-li tento účastník osvobozen od soudních poplatků.
+>
+> (5) Osoba zúčastněná na řízení má právo na náhradu nákladů řízení vůči neúspěšnému žalobci, pokud bránila své právo, které jí vyplývalo z rozhodnutí nebo jiného úkonu napadeného žalobou. V ostatních případech má právo na náhradu jen těch nákladů, které jí vznikly v souvislosti s plněním povinnosti, kterou jí soud uložil. Z důvodů zvláštního zřetele hodných může jí soud na návrh přiznat právo na náhradu dalších nákladů řízení.
+>
+> (6) Soud může uložit účastníkovi, svědkovi, znalci, tlumočníkovi nebo osobě, která měla při dokazování nějakou povinnost, aby státu nebo druhému účastníkovi nahradila náklady, které vznikly jejím zaviněním.
+>
+> (7) Jsou-li pro to důvody zvláštního zřetele hodné, může soud výjimečně rozhodnout, že se náhrada nákladů účastníkům nebo státu zcela nebo zčásti nepřiznává.
+>
+> (8) Jsou-li pro to důvody zvláštního zřetele hodné, může soud přiznat účastníkovi, který měl ve věci alespoň částečný úspěch, právo na náhradu nákladů řízení i v těch případech, kdy tento zákon stanoví, že žádný z účastníků nemá na náhradu nákladů řízení právo.
+>
+> (9) Při správě placení pohledávek státu vzniklých z důvodu práva na náhradu nákladů řízení vůči osobám uvedeným v odstavcích 4 a [[#§ 6|6]] ve výši státem placených nákladů řízení se postupuje podle [[daňového řádu|daňového řádu]]. Tyto pohledávky vymáhá celní úřad.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 6
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=3dc4c81d4ce040d25979 -->
+
 ### § 61 — Výrok o náhradě nákladů řízení
 
 <!-- AUTOCITACE:§61 -->
@@ -2279,6 +3893,54 @@ Pohledávky státu z náhrady nákladů (vůči osobám podle odst. 4 a 6) se sp
 **Typicky rozhodné důkazy / podklady:** konečné rozhodnutí s nákladovým výrokem, vyúčtování nákladů, výpočet odměny podle advokátního tarifu, doklady o poplatku a hotových výdajích.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=5946b4c2f00ae54f969e generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 61 — Výrok o náhradě nákladů řízení
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) O povinnosti nahradit náklady řízení rozhodne soud zpravidla v rozsudku nebo usnesení, jímž se řízení končí.
+>
+> (2) Určit výši nákladů může předseda senátu až v písemném vyhotovení rozsudku nebo usnesení.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=5946b4c2f00ae54f969e -->
 
 ## Uspokojení navrhovatele, výkon rozhodnutí a subsidiarita o. s. ř. (§ 62–64)
 
@@ -2365,6 +4027,62 @@ Předseda senátu může **poučit odpůrce** o možnosti uspokojit navrhovatele
 
 **Typicky rozhodné důkazy / podklady:** sdělení odpůrce o záměru, nové rozhodnutí/opatření, souhlas dotčených třetích osob, vyjádření navrhovatele o uspokojení.
 
+
+<!-- LEGAL-REVISION:BEGIN id=e9d3f57f46703809bc17 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 62 — Uspokojení navrhovatele
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> (1) Dokud soud nerozhodl, může odpůrce vydat nové rozhodnutí nebo opatření, popřípadě provést jiný úkon, jimiž navrhovatele uspokojí, nezasáhne-li tímto postupem práva nebo povinnosti třetích osob, ledaže s tím tyto osoby vyslovily souhlas. Svůj záměr navrhovatele uspokojit sdělí správní orgán soudu a vyžádá si správní spisy, pokud je již soudu předložil.
+>
+> (2) Předseda senátu stanoví lhůtu, v níž je třeba rozhodnutí vydat, opatření nebo úkon provést a oznámit je navrhovateli i soudu; uplyne-li tato lhůta marně, pokračuje soud v řízení.
+>
+> (3) Dojde-li oznámení odpůrce podle odstavce 2 soudu, vyzve předseda senátu navrhovatele, aby se ve stanovené lhůtě vyjádřil, zda je postupem správního orgánu uspokojen. Zmeškání této lhůty nelze prominout.
+>
+> (4) Soud řízení usnesením zastaví, sdělí-li navrhovatel, že je uspokojen. Soud řízení zastaví i tehdy, nevyjádří-li se takto navrhovatel ve stanovené lhůtě, jestliže ze všech okolností případu je zřejmé, že k jeho uspokojení došlo.
+>
+> (5) Rozhodnutí, opatření nebo úkon podle odstavce 1 nabývá právní moci nebo obdobných právních účinků dnem právní moci rozhodnutí soudu o zastavení řízení.
+>
+> (6) Předseda senátu může poučit odpůrce o možnosti uspokojit navrhovatele. Přitom jej upozorní na právní úpravu a na rozhodnutí Nejvyššího správního soudu týkající se projednávané věci. Předseda senátu může také poučit navrhovatele o tom, že se může v zájmu uspokojení vzdát práva na náhradu nákladů řízení.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=e9d3f57f46703809bc17 -->
+
 ### § 63 — Výkon rozhodnutí
 
 <!-- AUTOCITACE:§63 -->
@@ -2426,6 +4144,58 @@ Ustanovení řeší, **kdo** je při výkonu rozhodnutí soudu **povinen** splni
 - [ ] pamatuj na závaznost výroku pro orgány veřejné moci (§ 54 odst. 8)
 
 **Typicky rozhodné důkazy / podklady:** pravomocné rozhodnutí soudu s uloženou povinností, identifikace správního orgánu a jeho zařazení, doklad o (ne)splnění povinnosti.
+
+
+<!-- LEGAL-REVISION:BEGIN id=5ebd1364bedad0f6cb60 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 63 — Výkon rozhodnutí
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> Při výkonu rozhodnutí soudu, které bylo vydáno podle tohoto zákona, platí, že je-li uložena povinnost správnímu orgánu, který je
+>
+> - a) orgánem moci výkonné, je povinna ji splnit za stát jeho příslušná organizační složka,16)
+>
+> - b) fyzickou nebo právnickou osobou, na kterou byl zákonem přenesen výkon státní správy, je povinna ji splnit tato osoba,
+>
+> - c) orgánem veřejnoprávní korporace, je povinnou veřejnoprávní korporace.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=5ebd1364bedad0f6cb60 -->
 
 ### § 64 — Použití občanského soudního řádu
 
@@ -2491,3 +4261,48 @@ Ustanovení řeší, **kdo** je při výkonu rozhodnutí soudu **povinen** splni
 - [ ] u hraničních případů zohledni judikaturu NSS a rozšířeného senátu k limitu přiměřenosti
 
 **Typicky rozhodné důkazy / podklady:** procesní situace ze soudního spisu, znění chybějící úpravy v s. ř. s. a odpovídajícího ustanovení o. s. ř., judikatura k mezím přiměřeného použití.
+
+<!-- LEGAL-REVISION:BEGIN id=e3accdea9ea0611952f5 generator=2026-07-17.4 source_sha256=062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d -->
+#### Revizní doplnění k § 64 — Použití [[občanského soudního řádu|občanského soudního řádu]]
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 1. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/2002/150-2002 Zákon soudní řád správní.md`; identifikátor verze: `SB-2002-00150_2026-01-01`; SHA-256: `062bfd94d79e6fe640a889c5b248848a37db55147b336566cc3ec5c1a6bc009d`.
+
+##### Znění ustanovení
+
+> Nestanoví-li tento zákon jinak, použijí se pro řízení ve správním soudnictví přiměřeně ustanovení [[prvé|prvé]] a[[třetí části|třetí části]] [[občanského soudního řádu|občanského soudního řádu]].
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=e3accdea9ea0611952f5 -->
